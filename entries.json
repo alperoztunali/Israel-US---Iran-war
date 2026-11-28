@@ -1,5 +1,82 @@
 [
   {
+    "id": "0dd276d5e21b",
+    "source": "Al Jazeera",
+    "date": "2026-11-28T20:41",
+    "headline": "Afghan school rocked by deadly blast",
+    "excerpt": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-11-28T21:45:21.621222+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss"
+  },
+  {
+    "id": "51e6ae54ddd5",
+    "source": "Al Jazeera",
+    "date": "2026-11-28T18:48",
+    "headline": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+    "excerpt": "Prime ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
+    "category": "Naval",
+    "location": "Israel",
+    "addedAt": "2026-11-28T21:45:21.621257+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss"
+  },
+  {
+    "id": "00629bec46dc",
+    "source": "Al Jazeera",
+    "date": "2026-11-28T18:27",
+    "headline": "US civil rights group challenges ICE subpoenas as attack on speech",
+    "excerpt": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-11-28T21:45:21.621290+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss"
+  },
+  {
+    "id": "5ac73e2600b1",
+    "source": "Al Jazeera",
+    "date": "2026-11-28T18:06",
+    "headline": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+    "excerpt": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-11-28T21:45:21.621320+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
+  },
+  {
+    "id": "1181c00597ec",
+    "source": "Al Jazeera",
+    "date": "2026-11-28T17:29",
+    "headline": "Dozens reported killed in series of Myanmar air attacks",
+    "excerpt": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+    "category": "Airstrike",
+    "location": "Unknown",
+    "addedAt": "2026-11-28T21:45:21.621337+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
+  },
+  {
+    "id": "dad3c7b92b45",
+    "source": "Al Jazeera",
+    "date": "2026-11-28T16:43",
+    "headline": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+    "excerpt": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-11-28T21:45:21.621365+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss"
+  },
+  {
+    "id": "80432ef168ee",
+    "source": "Al Jazeera",
+    "date": "2026-11-28T15:59",
+    "headline": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+    "excerpt": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
+    "category": "Airstrike",
+    "location": "Unknown",
+    "addedAt": "2026-11-28T21:45:21.621386+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+  },
+  {
     "id": "7cf1d7cadda1",
     "source": "Al Jazeera",
     "date": "2026-11-28T13:42",
@@ -5421,82 +5498,5 @@
     "location": "Israel",
     "addedAt": "2026-11-10T16:17:14.178543+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/10/israeli-soldiers-are-also-settlers-in-west-bank-al-jazeera-investigation?traffic_source=rss"
-  },
-  {
-    "id": "7a355532c9dd",
-    "source": "Al Jazeera",
-    "date": "2026-11-10T06:37",
-    "headline": "Palestine Weekly: West Bank on fire – and Gaza’s tents under water",
-    "excerpt": "More than 2,000 Gaza buildings risk collapse amid floods, with 400,000 displaced in vulnerable zones, says government.",
-    "category": "Other",
-    "location": "Gaza",
-    "addedAt": "2026-11-10T07:46:42.881429+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/10/palestine-weekly-west-bank-on-fire-and-gazas-tents-under?traffic_source=rss"
-  },
-  {
-    "id": "19fb96ebce61",
-    "source": "Al Jazeera",
-    "date": "2026-11-10T06:22",
-    "headline": "Khor Mor drone attack raises fears over Iraq’s energy security",
-    "excerpt": "Drone strike disrupts electricity supply in Iraq&#039;s semi-autonomous Kurdish region, renewing concerns about armed groups.",
-    "category": "Missile/Drone",
-    "location": "Iraq",
-    "addedAt": "2026-11-10T07:46:42.881475+00:00",
-    "link": "https://www.aljazeera.com/news-analysis/2026/11/10/khor-mor-drone-attack-raises-fears-over-iraqs-energy-security?traffic_source=rss"
-  },
-  {
-    "id": "e6257ead5302",
-    "source": "Al Jazeera",
-    "date": "2026-11-10T05:39",
-    "headline": "Firms tied to West Bank settlements win $15m UK deals despite sanctions",
-    "excerpt": "Former Labour leader Jeremy Corbyn called the findings ‘outrageous and frankly insulting to the public’.",
-    "category": "Diplomatic",
-    "location": "Unknown",
-    "addedAt": "2026-11-10T07:46:42.881519+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/10/firms-tied-to-west-bank-settlements-win-15m-uk-deals-despite-sanctions?traffic_source=rss"
-  },
-  {
-    "id": "50f2b52f04f2",
-    "source": "Al Jazeera",
-    "date": "2026-11-10T05:23",
-    "headline": "Israeli forces kill 14-year-old Palestinian boy in occupied West Bank",
-    "excerpt": "Israel&#039;s military says its soldiers opened fire to prevent Palestinians from throwing stones at vehicles in Burqa.",
-    "category": "Movement",
-    "location": "Israel",
-    "addedAt": "2026-11-10T07:46:42.881550+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/10/israeli-forces-kill-14-year-old-palestinian-boy-in-occupied-west-bank?traffic_source=rss"
-  },
-  {
-    "id": "6fdef4da6a0e",
-    "source": "Al Jazeera",
-    "date": "2026-11-10T05:02",
-    "headline": "European diplomats press Rubio for a role in Russia-Ukraine talks",
-    "excerpt": "G7 foreign ministers are meeting in Paris ahead of the US-mediated Russia-Ukraine talks in Abu Dhabi.",
-    "category": "Diplomatic",
-    "location": "Abu Dhabi",
-    "addedAt": "2026-11-10T07:46:42.881580+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/10/europe-belongs-at-this-table-germany-tells-us-before-ukraine-talks?traffic_source=rss"
-  },
-  {
-    "id": "2443258bdcbd",
-    "source": "Al Jazeera",
-    "date": "2026-11-10T03:17",
-    "headline": "Saudi Arabia downs missiles fired at Riyadh after Houthi attack on pipeline",
-    "excerpt": "Saudi forces intercept two missiles fired towards Riyadh, hours after reporting damage to key East-West pipeline.",
-    "category": "Missile/Drone",
-    "location": "Saudi Arabia",
-    "addedAt": "2026-11-10T07:46:42.881607+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/10/saudi-arabia-downs-missiles-fired-at-riyadh-after-houthi-attack-on-pipeline?traffic_source=rss"
-  },
-  {
-    "id": "78e8ed5f9fc7",
-    "source": "PressTV",
-    "date": "2026-11-10T07:46",
-    "headline": "China calls for political solution to end US-Israeli war on Iran",
-    "excerpt": "Iran and China stress diplomacy and political solutions to end US-Israeli aggression and restore stability across West Asia.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-10T07:46:46.991147+00:00",
-    "link": "https://presstv.co.uk/Detail/2026/11/09/780340/china-iran-stress-importance-of-political-solution-for-regions-conflicts"
   }
 ]
