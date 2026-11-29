@@ -1,5 +1,49 @@
 [
   {
+    "id": "8aab62afae80",
+    "source": "Al Jazeera",
+    "date": "2026-11-29T00:49",
+    "headline": "Can the US regain influence in the Sahel?",
+    "excerpt": "Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-11-29T02:54:45.688386+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss"
+  },
+  {
+    "id": "343859da7673",
+    "source": "Al Jazeera",
+    "date": "2026-11-29T00:00",
+    "headline": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+    "excerpt": "Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-11-29T02:54:45.688427+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
+  },
+  {
+    "id": "56f765f9dd4b",
+    "source": "Al Jazeera",
+    "date": "2026-11-28T23:57",
+    "headline": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+    "excerpt": "Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-11-29T02:54:45.688462+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss"
+  },
+  {
+    "id": "21fc3451f5ee",
+    "source": "Al Jazeera",
+    "date": "2026-11-28T22:52",
+    "headline": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+    "excerpt": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-11-29T02:54:45.688488+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss"
+  },
+  {
     "id": "0dd276d5e21b",
     "source": "Al Jazeera",
     "date": "2026-11-28T20:41",
@@ -5454,49 +5498,5 @@
     "location": "Iran",
     "addedAt": "2026-11-10T16:17:14.178448+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/10/what-is-shahid-kaveh-%e2%81%a0the-iran-cyber-unit-tied-to-frances-fridge-hacking?traffic_source=rss"
-  },
-  {
-    "id": "abc05e220cd2",
-    "source": "Al Jazeera",
-    "date": "2026-11-10T14:03",
-    "headline": "Iraq bars Iranian football team’s plane from landing in Basra: Report",
-    "excerpt": "Decision by the Iraqi Civil Aviation Authority reportedly related to ⁠US sanctions imposed on Iranian airlines.",
-    "category": "Diplomatic",
-    "location": "Iran",
-    "addedAt": "2026-11-10T16:17:14.178479+00:00",
-    "link": "https://www.aljazeera.com/sports/2026/11/10/iraq-bars-iranian-football-teams-plane-from-landing-in-basra-report?traffic_source=rss"
-  },
-  {
-    "id": "760b0068904e",
-    "source": "Al Jazeera",
-    "date": "2026-11-10T14:01",
-    "headline": "FIA chief says Qatar and Abu Dhabi Grand Prix to go ahead despite tensions",
-    "excerpt": "This year&#039;s Saudi Arabian Grand Prix was scrapped following the outbreak of the US and Israel&#039;s war with Iran.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-10T16:17:14.178508+00:00",
-    "link": "https://www.aljazeera.com/sports/2026/11/10/fia-chief-says-qatar-and-abu-dhabi-grand-prix-to-go-ahead-despite-tensions?traffic_source=rss"
-  },
-  {
-    "id": "b02a352f94bb",
-    "source": "Al Jazeera",
-    "date": "2026-11-10T13:39",
-    "headline": "Attacks escalate between Saudi-led forces and Yemen’s Iran-backed Houthis",
-    "excerpt": "Saudi Arabia says it intercepted missiles fired by the Iran-backed Houthis in Yemen as attacks between them escalate.",
-    "category": "Missile/Drone",
-    "location": "Iran",
-    "addedAt": "2026-11-10T16:17:14.178523+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/10/attacks-escalate-between-saudi-led-forces-and-yemens-iran-backed-houthis?traffic_source=rss"
-  },
-  {
-    "id": "8318a397fc1e",
-    "source": "Al Jazeera",
-    "date": "2026-11-10T13:34",
-    "headline": "Israeli soldiers are also settlers in West Bank: Al Jazeera investigation",
-    "excerpt": "Blurred lines between Israeli soldiers and settlers fuel systematic West Bank violence and mass displacement.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-10T16:17:14.178543+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/10/israeli-soldiers-are-also-settlers-in-west-bank-al-jazeera-investigation?traffic_source=rss"
   }
 ]
