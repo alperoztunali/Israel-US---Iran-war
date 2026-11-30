@@ -1,5 +1,82 @@
 [
   {
+    "id": "dd9cc2566cee",
+    "source": "Al Jazeera",
+    "date": "2026-11-30T00:02",
+    "headline": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+    "excerpt": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-11-30T01:38:35.431847+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
+  },
+  {
+    "id": "d2dcca0707d0",
+    "source": "Al Jazeera",
+    "date": "2026-11-30T00:00",
+    "headline": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+    "excerpt": "Araghchi says &#039;no new development&#039; in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
+    "category": "Diplomatic",
+    "location": "Tehran",
+    "addedAt": "2026-11-30T01:38:35.431894+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss"
+  },
+  {
+    "id": "8b23ce9f5ff0",
+    "source": "Al Jazeera",
+    "date": "2026-11-29T23:08",
+    "headline": "Formula 1 fans say it’s ‘worthwhile spending the money’",
+    "excerpt": "Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.",
+    "category": "Other",
+    "location": "Qatar",
+    "addedAt": "2026-11-30T01:38:35.431935+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss"
+  },
+  {
+    "id": "b743a881d8c4",
+    "source": "Al Jazeera",
+    "date": "2026-11-29T21:14",
+    "headline": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+    "excerpt": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-11-30T01:38:35.431973+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss"
+  },
+  {
+    "id": "893a2e304672",
+    "source": "Al Jazeera",
+    "date": "2026-11-29T20:55",
+    "headline": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+    "excerpt": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix.",
+    "category": "Other",
+    "location": "Qatar",
+    "addedAt": "2026-11-30T01:38:35.432008+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss"
+  },
+  {
+    "id": "f0c07380f29a",
+    "source": "Al Jazeera",
+    "date": "2026-11-29T20:16",
+    "headline": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+    "excerpt": "Two hold a &#039;businesslike&#039; meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-11-30T01:38:35.432045+00:00",
+    "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss"
+  },
+  {
+    "id": "0b21908e7d9b",
+    "source": "Al Jazeera",
+    "date": "2026-11-29T19:32",
+    "headline": "Where things stand after Eisenkot-Netanyahu coalition talks",
+    "excerpt": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
+    "category": "Diplomatic",
+    "location": "Israel",
+    "addedAt": "2026-11-30T01:38:35.432078+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss"
+  },
+  {
     "id": "8c806056b64e",
     "source": "Al Jazeera",
     "date": "2026-11-29T19:14",
@@ -5421,82 +5498,5 @@
     "location": "Yemen",
     "addedAt": "2026-11-11T09:03:53.590810+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/11/yemeni-forces-houthis-exchange-attacks-claim-to-inflict-heavy-losses?traffic_source=rss"
-  },
-  {
-    "id": "48e99bc9d459",
-    "source": "Al Jazeera",
-    "date": "2026-11-11T05:01",
-    "headline": "US charges three men for allegedly plotting attack on UK base",
-    "excerpt": "The US has charged three men over alleged involvement in a plot to attack a Royal Air Force Base in Fairford, UK.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-11T09:03:53.590844+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/11/us-charges-three-men-for-allegedly-plotting-attack-on-uk-base?traffic_source=rss"
-  },
-  {
-    "id": "56a606b26e51",
-    "source": "Al Jazeera",
-    "date": "2026-11-11T04:34",
-    "headline": "Russia, Ukraine exchange strikes as Baltic nations issue drone alerts",
-    "excerpt": "Attacks also reported in Russia&#039;s northwest as US-mediated talks continue in Abu Dhabi.",
-    "category": "Missile/Drone",
-    "location": "Abu Dhabi",
-    "addedAt": "2026-11-11T09:03:53.590875+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/11/russia-claims-interception-of-146-drones-in-leningrad-region?traffic_source=rss"
-  },
-  {
-    "id": "68ed11b9ad64",
-    "source": "Al Jazeera",
-    "date": "2026-11-11T04:04",
-    "headline": "Netanyahu heckled by Bennett at Knesset opening session",
-    "excerpt": "Former Israeli Prime Minister Naftali Bennett repeatedly heckled caretaker PM Benjamin Netanyahu.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-11T09:03:53.590903+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/11/netanyahu-heckled-by-bennett-at-knesset-opening-session?traffic_source=rss"
-  },
-  {
-    "id": "c95ebe0190b4",
-    "source": "Al Jazeera",
-    "date": "2026-11-11T03:48",
-    "headline": "Section 219: the future of US-Israeli defence partnership",
-    "excerpt": "US President Donald Trump has announced plans to end the billions of dollars in annual US military aid to Israel.",
-    "category": "Naval",
-    "location": "Israel",
-    "addedAt": "2026-11-11T09:03:53.590925+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/11/aje-onl-nf_the-future-of-us-israeli-defence-partnership-101126?traffic_source=rss"
-  },
-  {
-    "id": "eb6684b795f8",
-    "source": "Al Jazeera",
-    "date": "2026-11-11T03:21",
-    "headline": "Iran opens training camp for women in readiness for war",
-    "excerpt": "Iran has opened its first all-women military training camp amid fears of renewed US attacks.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-11T09:03:53.590949+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/11/aje-onl-nf_iran-opens-training-camp-for-women-101126?traffic_source=rss"
-  },
-  {
-    "id": "6b64d01287fa",
-    "source": "Al Jazeera",
-    "date": "2026-11-11T00:01",
-    "headline": "Iran war live: Hegseth survives impeachment bid; Iran denies US talks",
-    "excerpt": "Despite bipartisan opposition to the war, a bid to impeach Hegseth fails as Iran denies talks with US.",
-    "category": "Diplomatic",
-    "location": "Iran",
-    "addedAt": "2026-11-11T01:46:11.768849+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/11/iran-war-live-hegseth-survives-impeachment-bid-iran-denies-us-talks?traffic_source=rss"
-  },
-  {
-    "id": "f907ee4658cf",
-    "source": "Al Jazeera",
-    "date": "2026-11-10T23:38",
-    "headline": "Fire contained on platform in Iran’s South Pars gas field",
-    "excerpt": "Officials are considering a gas leak or an operational mishap as possible causes of the fire, Fars news agency said.",
-    "category": "Statement",
-    "location": "Iran",
-    "addedAt": "2026-11-11T01:46:11.768886+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/10/fire-contained-on-platform-in-irans-south-pars-gas-field?traffic_source=rss"
   }
 ]
