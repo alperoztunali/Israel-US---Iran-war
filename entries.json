@@ -1,5 +1,104 @@
 [
   {
+    "id": "7b4f5e4d994d",
+    "source": "Al Jazeera",
+    "date": "2026-12-01T11:28",
+    "headline": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
+    "excerpt": "Former adviser to Bashar al-Assad wanted by France over alleged role in chemical weapons attacks in Syria in 2013.",
+    "category": "Other",
+    "location": "Lebanon",
+    "addedAt": "2026-12-01T12:19:20.005347+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss"
+  },
+  {
+    "id": "24aa755e4320",
+    "source": "Al Jazeera",
+    "date": "2026-12-01T11:15",
+    "headline": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
+    "excerpt": "The strikes hit just after President Zelenskyy put cities on high alert, and roads and bridges are closed.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-01T12:19:20.005406+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss"
+  },
+  {
+    "id": "00684dc8c401",
+    "source": "Al Jazeera",
+    "date": "2026-12-01T10:55",
+    "headline": "Palestine weekly: Israel kills Gaza officials; settlers run amok",
+    "excerpt": "Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-01T12:19:20.005442+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss"
+  },
+  {
+    "id": "4e8161ce3898",
+    "source": "Al Jazeera",
+    "date": "2026-12-01T09:43",
+    "headline": "Israeli settlers target churches in attacks on Palestinian villages",
+    "excerpt": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-01T12:19:20.005475+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss"
+  },
+  {
+    "id": "0d1d453ce5cc",
+    "source": "Al Jazeera",
+    "date": "2026-12-01T09:17",
+    "headline": "UN investigation says Israel committed war crimes in Lebanon",
+    "excerpt": "Report details violations including intentional killings, enforced disappearances and the razing of whole villages.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-01T12:19:20.005506+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss"
+  },
+  {
+    "id": "d5adc19cd660",
+    "source": "Al Jazeera",
+    "date": "2026-12-01T07:53",
+    "headline": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
+    "excerpt": "The US military says it killed six people in a strike on a suspected drug trafficking boat in the Caribbean Sea.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-01T12:19:20.005544+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss"
+  },
+  {
+    "id": "0f48a04250d4",
+    "source": "Al Jazeera",
+    "date": "2026-12-01T07:49",
+    "headline": "Israel’s Eisenkot speaks with Trump amid push to form government",
+    "excerpt": "The former military chief discusses Iran in first known conversation with the US president.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-12-01T12:19:20.005581+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss"
+  },
+  {
+    "id": "8333dc96648d",
+    "source": "Al Jazeera",
+    "date": "2026-12-01T06:44",
+    "headline": "An Iran-US deal is still possible",
+    "excerpt": "But it needs concerted international effort and persuasion to materialise.",
+    "category": "Diplomatic",
+    "location": "Iran",
+    "addedAt": "2026-12-01T12:19:20.005617+00:00",
+    "link": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss"
+  },
+  {
+    "id": "e1753612fd4e",
+    "source": "Al Jazeera",
+    "date": "2026-12-01T06:30",
+    "headline": "Cosmetics a luxury for Palestinians in Gaza as shortages bite",
+    "excerpt": "As prices soar and supplies dwindle, women in Gaza struggle to afford cosmetics once part of their daily routines.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-01T12:19:20.005648+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/1/cosmetics-a-luxury-for-palestinians-in-gaza-as-shortages-bite?traffic_source=rss"
+  },
+  {
     "id": "67e41d663ad0",
     "source": "Al Jazeera",
     "date": "2026-11-30T22:21",
@@ -5399,104 +5498,5 @@
     "location": "Israel",
     "addedAt": "2026-11-12T04:05:47.109348+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/12/us-election-results-could-be-positive-for-lebanon-hezbollah-chief-says?traffic_source=rss"
-  },
-  {
-    "id": "407460a5ca21",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T00:00",
-    "headline": "Iran war live: Iran warns of Europe retaliation, Israel attacks Gaza",
-    "excerpt": "Israel orders military to step up preparations for possible attack on Iran as Tehran says it will retaliate if attacked.",
-    "category": "Other",
-    "location": "Tehran",
-    "addedAt": "2026-11-12T04:05:47.109375+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/12/iran-war-live-tehran-warns-of-wider-retaliation-israel-kills-in-gaza?traffic_source=rss"
-  },
-  {
-    "id": "171bf7de7e9f",
-    "source": "Al Jazeera",
-    "date": "2026-11-11T23:50",
-    "headline": "Barcelona erupts in violence after general strike",
-    "excerpt": "Protesters hurled fireworks at police and set rubbish bins ablaze in Barcelona after Spain’s general strike.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-12T04:05:47.109407+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/11/barcelona-erupts-in-violence-after-general-strike?traffic_source=rss"
-  },
-  {
-    "id": "fc7bd4299476",
-    "source": "Al Jazeera",
-    "date": "2026-11-11T22:55",
-    "headline": "Israeli strikes hit medical complex as nine killed across Gaza",
-    "excerpt": "Nasser Medical Complex in Khan Younis attacked as UN appeals for urgent aid to deal with heavy rains in the enclave.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-11-12T04:05:47.109423+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/11/israeli-strikes-hit-tent-camp-as-five-killed-in-gaza?traffic_source=rss"
-  },
-  {
-    "id": "51d40000b4d7",
-    "source": "Al Jazeera",
-    "date": "2026-11-11T22:55",
-    "headline": "Israeli strikes hit tent camp as five killed in Gaza",
-    "excerpt": "Tent camp attacked as UN appeals for urgent aid to deal with heavy rains in the enclave.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-11-11T23:28:54.667614+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/11/israeli-strikes-hit-tent-camp-as-five-killed-in-gaza?traffic_source=rss"
-  },
-  {
-    "id": "04ee2f0179aa",
-    "source": "Al Jazeera",
-    "date": "2026-11-11T22:34",
-    "headline": "Iran designates Argentinian navy, air force as ‘terrorist organisations’",
-    "excerpt": "The move comes months after the government of Javier Milei designated Iran&#039;s IRGC as a &#039;terrorist organisation&#039;.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-11T23:28:54.667665+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/11/iran-designates-argentinian-navy-air-force-as-terrorist?traffic_source=rss"
-  },
-  {
-    "id": "c65a852c8c6d",
-    "source": "Al Jazeera",
-    "date": "2026-11-11T21:03",
-    "headline": "Hormuz Strait will ‘never return’ to pre-war status, Iran’s Ghalibaf says",
-    "excerpt": "Iran&#039;s parliament speaker and top negotiator says Tehran is waiting for an official US response to its seven conditions.",
-    "category": "Other",
-    "location": "Tehran",
-    "addedAt": "2026-11-11T23:28:54.667702+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/11/strait-of-hormuz-will-never-return-to-pre-war-status-ghalibaf?traffic_source=rss"
-  },
-  {
-    "id": "e6ada417c842",
-    "source": "Al Jazeera",
-    "date": "2026-11-11T20:45",
-    "headline": "Oil production nears pre-Iran war levels, OPEC says",
-    "excerpt": "Saudi Arabia reports oil outputs soared to highest levels in months despite continued shipping disruptions.",
-    "category": "Naval",
-    "location": "Iran",
-    "addedAt": "2026-11-11T23:28:54.667727+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/11/oil-production-near-pre-iran-war-levels-opec-says?traffic_source=rss"
-  },
-  {
-    "id": "46aaa472fc81",
-    "source": "Al Jazeera",
-    "date": "2026-11-11T20:44",
-    "headline": "Gaza goalkeeper killed in Israeli attack",
-    "excerpt": "Palestinian footballer Mahmoud Abdel-Malek was killed in an Israeli strike days after the Thousand Martyrs Cup.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-11-11T23:28:54.667748+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/11/gaza-goalkeeper-killed-in-israeli-attack?traffic_source=rss"
-  },
-  {
-    "id": "60086a1daae7",
-    "source": "Al Jazeera",
-    "date": "2026-11-11T20:39",
-    "headline": "Trump’s White House calls Democratic plans for congressional probes ‘abuse’",
-    "excerpt": "Democratic lawmaker Robert Garcia denounced a White House letter as an unconstitutional attack on legislative branch.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-11T23:28:54.667795+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/11/trumps-white-house-calls-democratic-plans-for-congressional-probes-abuse?traffic_source=rss"
   }
 ]
