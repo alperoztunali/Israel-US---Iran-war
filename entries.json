@@ -1,5 +1,104 @@
 [
   {
+    "id": "b8af0aa83965",
+    "source": "Al Jazeera",
+    "date": "2026-12-02T10:36",
+    "headline": "Nvidia’s Huang denies sharing secrets: Key takeaways from Congress hearing",
+    "excerpt": "Jensen Huang denies allegations of knowingly leaking Nvidia secrets amid US-China tensions over chip technology access.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-02T11:07:53.811705+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss"
+  },
+  {
+    "id": "50998c5a402a",
+    "source": "Al Jazeera",
+    "date": "2026-12-02T10:10",
+    "headline": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+    "excerpt": "Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-02T11:07:53.811744+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss"
+  },
+  {
+    "id": "56ddb6c77e3a",
+    "source": "Al Jazeera",
+    "date": "2026-12-02T09:08",
+    "headline": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
+    "excerpt": "At least three people died in the overnight strikes, one of Kyiv&#039;s biggest assaults in the nearly five-year war.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-02T11:07:53.811768+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss"
+  },
+  {
+    "id": "c6c1c8dc8fc4",
+    "source": "Al Jazeera",
+    "date": "2026-12-02T08:59",
+    "headline": "UAE withdraws from Quad group set up to end war in Sudan",
+    "excerpt": "The four-country Quad ⁠group set up to end the war in Sudan also included the US, Saudi Arabia, and Egypt.",
+    "category": "Other",
+    "location": "Saudi Arabia",
+    "addedAt": "2026-12-02T11:07:53.811793+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss"
+  },
+  {
+    "id": "013a1303d2eb",
+    "source": "Al Jazeera",
+    "date": "2026-12-02T08:33",
+    "headline": "Jerusalem bishop fears ‘religious war’ after church attacks",
+    "excerpt": "A bishop in Jerusalem is warning that Israeli settlers are threatening ‘religious war’ against Christians.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-02T11:07:53.811831+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss"
+  },
+  {
+    "id": "948591ea8e90",
+    "source": "Al Jazeera",
+    "date": "2026-12-02T07:42",
+    "headline": "Gaza storm live: Enclave facing worsening humanitarian situation",
+    "excerpt": "A winter storm deepens Gaza&#039;s crisis, leaving displaced families struggling with tents amid relentless war impacts.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-02T11:07:53.811858+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss"
+  },
+  {
+    "id": "f0570499235a",
+    "source": "Al Jazeera",
+    "date": "2026-12-02T06:51",
+    "headline": "Baghdad, Erbil reach agreement on three of four longstanding issues",
+    "excerpt": "A joint committee will oversee the implementation of the agreement and follow up on the unresolved issues.",
+    "category": "Diplomatic",
+    "location": "Baghdad",
+    "addedAt": "2026-12-02T11:07:53.811881+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss"
+  },
+  {
+    "id": "d83cb832190f",
+    "source": "Al Jazeera",
+    "date": "2026-12-02T06:28",
+    "headline": "Israeli forces launch West Bank settlements operation after church attacks",
+    "excerpt": "The operation targeting &#039;flashpoints of violence&#039; comes a day after Israeli settlers attacked two Christian churches.",
+    "category": "Movement",
+    "location": "Israel",
+    "addedAt": "2026-12-02T11:07:53.811908+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss"
+  },
+  {
+    "id": "5651183b9c42",
+    "source": "Al Jazeera",
+    "date": "2026-12-02T06:02",
+    "headline": "Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
+    "excerpt": "Iran&#039;s currency has hit an all-time low while people struggle to cope with the rising cost of basic goods.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-12-02T11:07:53.811933+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered?traffic_source=rss"
+  },
+  {
     "id": "7b4f5e4d994d",
     "source": "Al Jazeera",
     "date": "2026-12-01T11:28",
@@ -5399,104 +5498,5 @@
     "location": "Oman",
     "addedAt": "2026-11-12T12:45:52.935068+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/12/china-says-us-fabricating-nvidia-spy-claims-to-justify-tech-blockade?traffic_source=rss"
-  },
-  {
-    "id": "324eff6b7a97",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T09:38",
-    "headline": "From the UK to the Gulf, are US overseas bases becoming liabilities?",
-    "excerpt": "For decades, these bases allowed the US to wage faraway wars. Now, Iran has changed that calculation.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-12T12:45:52.935105+00:00",
-    "link": "https://www.aljazeera.com/news-analysis/2026/11/12/from-the-uk-to-the-gulf-are-us-overseas-bases-becoming-liabilities?traffic_source=rss"
-  },
-  {
-    "id": "e968eeac2570",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T09:01",
-    "headline": "US envoys arrive in Moscow for Russia-Ukraine talks with Putin",
-    "excerpt": "The meeting with Kushner and Witkoff comes after two days of trilateral talks in the UAE yielded no breakthrough.",
-    "category": "Diplomatic",
-    "location": "Uae",
-    "addedAt": "2026-11-12T12:45:52.935126+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/12/us-envoys-arrive-in-moscow-for-russia-ukraine-talks-with-putin?traffic_source=rss"
-  },
-  {
-    "id": "8a6b23d06117",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T08:40",
-    "headline": "India bypasses own rules to buy Israeli phone-hacking tech",
-    "excerpt": "India&#039;s expansive surveillance capabilities extend beyond cloning phones to accessing cloud-based data of tech giants.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-12T12:45:52.935157+00:00",
-    "link": "https://www.aljazeera.com/features/2026/11/12/india-bypasses-own-rules-to-buy-israeli-phone-hacking-tech?traffic_source=rss"
-  },
-  {
-    "id": "1ed96715d3a1",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T08:35",
-    "headline": "Ten police officers, 18 fighters killed in northwest Pakistan attack",
-    "excerpt": "Officers were returning from a mine in Kohat district when fighters opened fire on them, authorities say.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-11-12T12:45:52.935173+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/12/ten-police-officers-18-fighters-killed-in-northwest-pakistan-attack?traffic_source=rss"
-  },
-  {
-    "id": "161fd570e058",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T08:01",
-    "headline": "Photos: Protesters clash with police after housing cost rallies in Spain",
-    "excerpt": "Anger over housing affordability and purchasing power leads to clashes amid Spain&#039;s first general strike in 14 years.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-12T12:45:52.935201+00:00",
-    "link": "https://www.aljazeera.com/gallery/2026/11/12/photos-protesters-clash-with-police-after-housing-cost-rallies-in-spain?traffic_source=rss"
-  },
-  {
-    "id": "88bc8f1b33af",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T07:38",
-    "headline": "Iran open to deal if US ‘refrains from excessive demands’, says Ghalibaf",
-    "excerpt": "Iran’s chief negotiator says Iran is open to a deal if the US refrains from creating distrust and excessive demands.",
-    "category": "Diplomatic",
-    "location": "Iran",
-    "addedAt": "2026-11-12T12:45:52.935225+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/12/iran-open-to-deal-if-us-refrains-from-excessive-demands-says-ghalibaf?traffic_source=rss"
-  },
-  {
-    "id": "e60dbc5639c8",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T06:49",
-    "headline": "Netanyahu’s legacy: Personality politics reshapes Israeli democracy",
-    "excerpt": "Netanyahu&#039;s fight for political survival turns the parliament&#039;s opening into a scene of insults and acrimony.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-12T12:45:52.935258+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/12/netanyahus-legacy-personality-politics-reshapes-israeli-democracy?traffic_source=rss"
-  },
-  {
-    "id": "851bbfb6b854",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T01:20",
-    "headline": "Israel strikes intensive care at Gaza’s Nasser Hospital",
-    "excerpt": "Gaza&#039;s Civil Defence says an Israeli strike on Nasser Hospital has killed at least six people.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-11-12T04:05:47.109311+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/12/israel-strikes-intensive-care-at-gazas-nasser-hospital?traffic_source=rss"
-  },
-  {
-    "id": "84e081dd5fec",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T00:06",
-    "headline": "US election results could be positive for Lebanon, Hezbollah chief says",
-    "excerpt": "Naim Qassem says Republican losses and Israel&#039;s election result could help Lebanon maintain sovereignty.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-12T04:05:47.109348+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/12/us-election-results-could-be-positive-for-lebanon-hezbollah-chief-says?traffic_source=rss"
   }
 ]
