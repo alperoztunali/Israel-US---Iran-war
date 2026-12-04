@@ -1,5 +1,71 @@
 [
   {
+    "id": "ce8cc49a1239",
+    "source": "Al Jazeera",
+    "date": "2026-12-04T07:57",
+    "headline": "Indonesian police report at least 62 people killed in Papua unrest",
+    "excerpt": "Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-04T08:21:32.179338+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss"
+  },
+  {
+    "id": "988d93e1c9fe",
+    "source": "Al Jazeera",
+    "date": "2026-12-04T06:48",
+    "headline": "Israeli settlers want to rid the Holy Land of Christians",
+    "excerpt": "Backed by the Israeli state and emboldened by international inaction, settlers have turned their attention to churches.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-04T08:21:32.179376+00:00",
+    "link": "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss"
+  },
+  {
+    "id": "e8664a01e554",
+    "source": "Al Jazeera",
+    "date": "2026-12-04T06:14",
+    "headline": "Quail farming becoming a lifeline for families in Gaza Strip",
+    "excerpt": "Gaza quail breeders are rebuilding their flocks to feed their families and make a living.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-04T08:21:32.179402+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss"
+  },
+  {
+    "id": "7ac5d0775e83",
+    "source": "Al Jazeera",
+    "date": "2026-12-04T05:22",
+    "headline": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+    "excerpt": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-12-04T08:21:32.179421+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss"
+  },
+  {
+    "id": "6d8804957c31",
+    "source": "Al Jazeera",
+    "date": "2026-12-04T04:36",
+    "headline": "Taybeh lights Christmas tree days after Israeli settlers torch church",
+    "excerpt": "Taybeh, the only entirely Christian village in the occupied West Bank, put on a Christmas tree-lighting event.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-04T08:21:32.179443+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss"
+  },
+  {
+    "id": "c4202df989b0",
+    "source": "Al Jazeera",
+    "date": "2026-12-04T03:27",
+    "headline": "Moscow warns of reciprocal action unless US frees Russian reporter",
+    "excerpt": "Journalist Mikhail Akinchenko, who works for sanctioned TV network Channel One, has been taken into custody by ICE.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-04T08:21:32.179474+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss"
+  },
+  {
     "id": "a45985d14718",
     "source": "Al Jazeera",
     "date": "2026-12-03T12:47",
@@ -5432,71 +5498,5 @@
     "location": "Oman",
     "addedAt": "2026-11-13T01:29:52.638111+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/12/russian-court-jails-rights-lawyer-for-12-years-on-treason-charge?traffic_source=rss"
-  },
-  {
-    "id": "ddc84c6af3e4",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T21:18",
-    "headline": "Deadly shooting in Washington DC",
-    "excerpt": "Police in the US capital are investigating a shooting around a mile from the White House that led to one person killed",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-11-13T01:29:52.638132+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/12/deadly-shooting-in-washington-dc?traffic_source=rss"
-  },
-  {
-    "id": "f1b05e5bbdab",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T20:25",
-    "headline": "What’s at stake in the renewed tensions over the Falkland Islands?",
-    "excerpt": "Argentina and the UK are in a legal battle over an offshore oil-drilling project.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-13T01:29:52.638163+00:00",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/11/12/whats-at-stake-in-the-renewed-tensions-over-the-falkland-islands?traffic_source=rss"
-  },
-  {
-    "id": "f0616183ea33",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T20:15",
-    "headline": "Qatar Under-17 World Cup is on despite US pull out",
-    "excerpt": "The Under-17 World Cup in Qatar will kick off as scheduled next week despite the United States’ decision to withdraw",
-    "category": "Other",
-    "location": "Qatar",
-    "addedAt": "2026-11-12T20:42:34.202495+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/12/qatar-under-17-world-cup-is-on-despite-us-pull-out?traffic_source=rss"
-  },
-  {
-    "id": "3a2f7a4d0996",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T20:12",
-    "headline": "Regional security dominates European talks in Dublin amid hybrid attacks",
-    "excerpt": "European nations discuss security collaboration and an envoy for Ukraine peace talks during the summit in Ireland.",
-    "category": "Diplomatic",
-    "location": "Unknown",
-    "addedAt": "2026-11-12T20:42:34.202537+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/12/regional-security-dominates-european-talks-in-dublin-amid-hybrid-attacks?traffic_source=rss"
-  },
-  {
-    "id": "783671b1261b",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T19:56",
-    "headline": "Palestinian baby dies from cold in Gaza amid Israeli restrictions on aid",
-    "excerpt": "The baby&#039;s father said he died of hypothermia overnight in their family&#039;s tent in southern Gaza.",
-    "category": "Statement",
-    "location": "Israel",
-    "addedAt": "2026-11-12T20:42:34.202563+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/12/palestinian-baby-dies-from-cold-in-gaza-amid-israeli-restrictions-on-aid?traffic_source=rss"
-  },
-  {
-    "id": "02533b86fd95",
-    "source": "Al Jazeera",
-    "date": "2026-11-12T19:38",
-    "headline": "Iranian men guilty of spying on British journalists",
-    "excerpt": "Two Iranian men were convicted under Britain&#039;s National Security Act for spying on dissident journalists.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-12T20:42:34.202586+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/12/iranian-men-guilty-of-spying-on-british-journalists?traffic_source=rss"
   }
 ]
