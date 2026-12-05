@@ -1,5 +1,71 @@
 [
   {
+    "id": "ad8b861693dc",
+    "source": "Al Jazeera",
+    "date": "2026-12-04T23:47",
+    "headline": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+    "excerpt": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-05T00:03:14.240712+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss"
+  },
+  {
+    "id": "a3b4ba71a1a6",
+    "source": "Al Jazeera",
+    "date": "2026-12-04T21:30",
+    "headline": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+    "excerpt": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-05T00:03:14.240749+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss"
+  },
+  {
+    "id": "3d7215488d6c",
+    "source": "Al Jazeera",
+    "date": "2026-12-04T21:12",
+    "headline": "Colombia arrests three linked to bombing attacks on media outlets",
+    "excerpt": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
+    "category": "Airstrike",
+    "location": "Unknown",
+    "addedAt": "2026-12-05T00:03:14.240770+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss"
+  },
+  {
+    "id": "0187ebc4b9e2",
+    "source": "Al Jazeera",
+    "date": "2026-12-04T21:04",
+    "headline": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+    "excerpt": "The government’s willingness to challenge Hezbollah is growing, but enforcing its decisions remains a test.",
+    "category": "Other",
+    "location": "Lebanon",
+    "addedAt": "2026-12-05T00:03:14.240796+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss"
+  },
+  {
+    "id": "eca724598cb8",
+    "source": "Al Jazeera",
+    "date": "2026-12-04T20:21",
+    "headline": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+    "excerpt": "Intense negotiations to form a coalition government continue.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-05T00:03:14.240820+00:00",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss"
+  },
+  {
+    "id": "7160f8eb06bd",
+    "source": "Al Jazeera",
+    "date": "2026-12-04T20:05",
+    "headline": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+    "excerpt": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
+    "category": "Naval",
+    "location": "Tehran",
+    "addedAt": "2026-12-05T00:03:14.240841+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss"
+  },
+  {
     "id": "b1b82ea46a54",
     "source": "Al Jazeera",
     "date": "2026-12-04T16:16",
@@ -5432,71 +5498,5 @@
     "location": "Israel",
     "addedAt": "2026-11-13T16:46:11.661846+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/13/will-democrats-try-to-strip-us-israel-initiative-from-pentagon-funding?traffic_source=rss"
-  },
-  {
-    "id": "a67ba18a46d9",
-    "source": "Al Jazeera",
-    "date": "2026-11-13T14:16",
-    "headline": "Can Netanyahu launch a strike on Iran before he leaves?",
-    "excerpt": "PM&#039;s caretaker government can legally go to war, though it would likely inflame domestic divisions.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-13T16:46:11.661875+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/13/can-netanyahu-launch-a-strike-on-iran-before-he-leaves?traffic_source=rss"
-  },
-  {
-    "id": "b74a9eb14dd2",
-    "source": "Al Jazeera",
-    "date": "2026-11-13T14:15",
-    "headline": "Ukraine claims record 3,000 Russian casualties in one day as war drags on",
-    "excerpt": "Meanwhile, Russia appears to suggest it has control of half of unoccupied Donbas.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-11-13T16:46:11.661908+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/13/russias-demands-come-from-different-reality-as-war-efforts-stagnates?traffic_source=rss"
-  },
-  {
-    "id": "e0f6350c0aad",
-    "source": "Al Jazeera",
-    "date": "2026-11-13T13:19",
-    "headline": "UK accused of ‘silencing’ pro-Palestine voices through entry bans",
-    "excerpt": "A Palestinian American activist has been refused entry to the UK to attend his charity’s annual Gaza fundraiser.",
-    "category": "Other",
-    "location": "Gaza",
-    "addedAt": "2026-11-13T16:46:11.661946+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/13/uk-accused-of-silencing-pro-palestine-voices-through-entry-bans?traffic_source=rss"
-  },
-  {
-    "id": "8912d7ec877d",
-    "source": "Al Jazeera",
-    "date": "2026-11-13T12:57",
-    "headline": "France slams Israel’s ‘demagogic’ ban on opposition leader Melenchon",
-    "excerpt": "Israel&#039;s move came after France banned a prominent Israeli settler from entering the country.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-13T16:46:11.661991+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/13/france-slams-israels-demagogic-ban-on-left-wing-leader-melenchon?traffic_source=rss"
-  },
-  {
-    "id": "75fe7ede2316",
-    "source": "Al Jazeera",
-    "date": "2026-11-13T12:06",
-    "headline": "Why is Ukraine attacking Russian warships in the Baltic Sea amid talks?",
-    "excerpt": "Finland says Ukraine struck a Russian warship near its coast as Kyiv and Moscow held US-brokered talks in Abu Dhabi.",
-    "category": "Naval",
-    "location": "Abu Dhabi",
-    "addedAt": "2026-11-13T16:46:11.662018+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/13/why-is-ukraine-attacking-russian-warships-in-the-baltic-sea-amid-talks?traffic_source=rss"
-  },
-  {
-    "id": "df239c6e220e",
-    "source": "Al Jazeera",
-    "date": "2026-11-13T11:59",
-    "headline": "Pakistan military reports it killed 74 ‘terrorists’ during raids",
-    "excerpt": "Increased attacks on the border with Afghanistan have caused tensions between the neighbours.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-11-13T16:46:11.662050+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/13/pakistan-military-reports-it-killed-74-terrorists-during-raids?traffic_source=rss"
   }
 ]
