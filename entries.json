@@ -1,5 +1,71 @@
 [
   {
+    "id": "3522a8827021",
+    "source": "Al Jazeera",
+    "date": "2026-12-05T05:28",
+    "headline": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+    "excerpt": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-05T07:52:07.928001+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
+  },
+  {
+    "id": "21876d505a33",
+    "source": "Al Jazeera",
+    "date": "2026-12-05T04:16",
+    "headline": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+    "excerpt": "US President Trump confirmed an F-16 pilot was safely rescued after the fighter jet crashed off the coast of Oman.",
+    "category": "Airstrike",
+    "location": "Strait Of Hormuz",
+    "addedAt": "2026-12-05T07:52:07.928036+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss"
+  },
+  {
+    "id": "b28938e0b3dd",
+    "source": "Al Jazeera",
+    "date": "2026-12-05T03:10",
+    "headline": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+    "excerpt": "The separatist Balochistan Liberation Front (BLF) claims responsibility for the attack.",
+    "category": "Airstrike",
+    "location": "Unknown",
+    "addedAt": "2026-12-05T07:52:07.928065+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss"
+  },
+  {
+    "id": "d5057a808b84",
+    "source": "Al Jazeera",
+    "date": "2026-12-05T02:14",
+    "headline": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+    "excerpt": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+    "category": "Airstrike",
+    "location": "Strait Of Hormuz",
+    "addedAt": "2026-12-05T07:52:07.928086+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss"
+  },
+  {
+    "id": "b4c561203430",
+    "source": "Al Jazeera",
+    "date": "2026-12-05T01:21",
+    "headline": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+    "excerpt": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-05T07:52:07.928117+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss"
+  },
+  {
+    "id": "92634a41b6a7",
+    "source": "Al Jazeera",
+    "date": "2026-12-05T00:00",
+    "headline": "Iran war live: Tehran claims another F-16 shot down US F-16 jet near Hormuz",
+    "excerpt": "Iran&#039;s military command says data from its air defence systems shows another F-16 shot down US F-16 jet near Hormuz.",
+    "category": "Airstrike",
+    "location": "Tehran",
+    "addedAt": "2026-12-05T07:52:07.928137+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
+  },
+  {
     "id": "ad8b861693dc",
     "source": "Al Jazeera",
     "date": "2026-12-04T23:47",
@@ -5432,71 +5498,5 @@
     "location": "Israel",
     "addedAt": "2026-11-13T22:25:49.401950+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/13/eisenkot-slams-netanyahus-racist-campaign-against-palestinian-israelis?traffic_source=rss"
-  },
-  {
-    "id": "eac2f8120bf3",
-    "source": "Al Jazeera",
-    "date": "2026-11-13T16:44",
-    "headline": "Car bombings in Russia kill military officer, injure ex-Ukraine PM adviser",
-    "excerpt": "Moscow blames Kyiv for a series of car bombings that have targeted people linked to the war with Ukraine.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-11-13T22:25:49.401964+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/13/car-bombings-in-russia-kill-military-officer-injure-ex-ukraine-pm-adviser?traffic_source=rss"
-  },
-  {
-    "id": "3423a0c65315",
-    "source": "Al Jazeera",
-    "date": "2026-11-13T16:34",
-    "headline": "Jerusalem Daily: Baby dies from cold in Gaza",
-    "excerpt": "A baby dies from the cold in Gaza as 53 countries urge Israel to allow aid in.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-13T22:25:49.401989+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/13/jerusalem-daily-baby-dies-from-cold-in-gaza?traffic_source=rss"
-  },
-  {
-    "id": "677e92bc4503",
-    "source": "Al Jazeera",
-    "date": "2026-11-13T16:22",
-    "headline": "US Treasury warns against rate hikes during US-Iran war energy ‘shock’",
-    "excerpt": "Despite Treasury&#039;s Scott Bessent&#039;s remarks, financial tracker CME Fed Watch forecasts rate hike in December likely.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-13T16:46:11.661724+00:00",
-    "link": "https://www.aljazeera.com/economy/2026/11/13/us-treasury-warns-against-rate-hikes-during-us-iran-war-energy-shock?traffic_source=rss"
-  },
-  {
-    "id": "9b1f0fa48a54",
-    "source": "Al Jazeera",
-    "date": "2026-11-13T16:01",
-    "headline": "Truck and bus crash in India’s Assam state kills at least 24 people",
-    "excerpt": "Several children and the bus driver were among those killed, officials said, with the death toll expected to rise.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-11-13T16:46:11.661773+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/13/truck-and-bus-crash-in-indias-assam-state-kills-at-least-24-people?traffic_source=rss"
-  },
-  {
-    "id": "a7ed9e660f81",
-    "source": "Al Jazeera",
-    "date": "2026-11-13T15:49",
-    "headline": "Turkiye and Qatar sign mutual defence agreement",
-    "excerpt": "The pact was signed after ​President met Qatari Emir Sheikh Tamim ‌bin Hamad ​al-Thani in Istanbul on ⁠Friday.",
-    "category": "Diplomatic",
-    "location": "Qatar",
-    "addedAt": "2026-11-13T16:46:11.661812+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/13/turkiye-and-qatar-sign-mutual-defence-agreement?traffic_source=rss"
-  },
-  {
-    "id": "fb7e74ff88d0",
-    "source": "Al Jazeera",
-    "date": "2026-11-13T15:02",
-    "headline": "Will Democrats try to strip US-Israel initiative from Pentagon funding?",
-    "excerpt": "Midterm gains give party room to overhaul NDAA funding, including provision to integrate US-Israeli military industries.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-13T16:46:11.661846+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/13/will-democrats-try-to-strip-us-israel-initiative-from-pentagon-funding?traffic_source=rss"
   }
 ]
