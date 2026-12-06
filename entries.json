@@ -1,5 +1,137 @@
 [
   {
+    "id": "65f5d6af3e70",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T21:05",
+    "headline": "Eisenkot announces new government in Israel",
+    "excerpt": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
+    "category": "Statement",
+    "location": "Israel",
+    "addedAt": "2026-12-06T21:18:48.087027+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss"
+  },
+  {
+    "id": "f8e626c5337c",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T20:24",
+    "headline": "Houthi drone strikes iconic Riyadh tower",
+    "excerpt": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
+    "category": "Missile/Drone",
+    "location": "Sanaa",
+    "addedAt": "2026-12-06T21:18:48.087069+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
+  },
+  {
+    "id": "378c4b7874b1",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T19:50",
+    "headline": "Massive car bomb used in Pakistani mining camp attack, officials say",
+    "excerpt": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
+    "category": "Airstrike",
+    "location": "Unknown",
+    "addedAt": "2026-12-06T21:18:48.087099+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss"
+  },
+  {
+    "id": "0319dee5e1ea",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T19:37",
+    "headline": "Israel coalition live: Eisenkot reaches agreement to form new government",
+    "excerpt": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament&#039;s approval to unseat Benjamin Netanyahu.",
+    "category": "Diplomatic",
+    "location": "Israel",
+    "addedAt": "2026-12-06T21:18:48.087130+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss"
+  },
+  {
+    "id": "80f8203173a6",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T19:30",
+    "headline": "Schumer’s victory: The Establishment Strikes Back",
+    "excerpt": "Chuck Schumer holds on as Democratic leader, but the left’s media is a rising force.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-06T21:18:48.087171+00:00",
+    "link": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back?traffic_source=rss"
+  },
+  {
+    "id": "706d02236bb3",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T19:28",
+    "headline": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+    "excerpt": "Gadi Eisenkot had been tasked by Israel&#039;s president to form a new government after the election in October.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-06T21:18:48.087209+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss"
+  },
+  {
+    "id": "7a2628105093",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T18:00",
+    "headline": "Iran grants women motorcycle licences, requires hijab",
+    "excerpt": "Female officers and instructors to train and test women for new licenses.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-12-06T21:18:48.087239+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss"
+  },
+  {
+    "id": "1efda03aa23c",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T16:40",
+    "headline": "Iran’s ski resort where you can hit the slopes before work",
+    "excerpt": "Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.",
+    "category": "Other",
+    "location": "Tehran",
+    "addedAt": "2026-12-06T21:18:48.087284+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss"
+  },
+  {
+    "id": "87639f62e93c",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T16:35",
+    "headline": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+    "excerpt": "Qatar’s Prime Minister and Foreign Minister said that “having a partnership” with the US can’t justify Iranian attacks.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-12-06T21:18:48.087315+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss"
+  },
+  {
+    "id": "94360931b69e",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T16:31",
+    "headline": "One killed, 28 wounded in Somalia clashes",
+    "excerpt": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
+    "category": "Airstrike",
+    "location": "Unknown",
+    "addedAt": "2026-12-06T21:18:48.087339+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss"
+  },
+  {
+    "id": "11568ea05b50",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T16:06",
+    "headline": "Jerusalem Daily: Eisenkot poised to announce government",
+    "excerpt": "Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.",
+    "category": "Other",
+    "location": "Jerusalem",
+    "addedAt": "2026-12-06T21:18:48.087370+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss"
+  },
+  {
+    "id": "0685e0e7c977",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T15:49",
+    "headline": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+    "excerpt": "Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.",
+    "category": "Diplomatic",
+    "location": "Iran",
+    "addedAt": "2026-12-06T21:18:48.087403+00:00",
+    "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss"
+  },
+  {
     "id": "b52c9b8e533a",
     "source": "Al Jazeera",
     "date": "2026-12-06T12:49",
@@ -5366,137 +5498,5 @@
     "location": "Gaza",
     "addedAt": "2026-11-15T14:46:49.733181+00:00",
     "link": "https://www.aljazeera.com/features/2026/11/15/gaza-families-bury-bodies-of-loved-ones-trapped-for-years-under-rubble?traffic_source=rss"
-  },
-  {
-    "id": "479e6af2a00b",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T13:43",
-    "headline": "Explosive attack targets investigative journalist’s home in Panama",
-    "excerpt": "An investigative journalist’s home in Panama was attacked in a suspected bombing.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-11-15T14:46:49.733200+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/15/explosive-attack-targets-investigative-journalists-home-in-panama?traffic_source=rss"
-  },
-  {
-    "id": "aff503513138",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T13:37",
-    "headline": "Starshield restrictions help Russia’s energy attacks on Ukraine: Zelenskyy",
-    "excerpt": "Starlink has recently denied restricting internet speeds, but Elon Musk suggested the US military could be behind it.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-15T14:46:49.733228+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/15/starshield-restrictions-help-russias-energy-attacks-on-ukraine-zelenskyy?traffic_source=rss"
-  },
-  {
-    "id": "8e4f272ac63e",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T12:36",
-    "headline": "Bahrain accuses Iran of attacking its territory to ‘settle’ score with US",
-    "excerpt": "Tehran says its air attacks on countries cooperating with the US are justified under international law.",
-    "category": "Other",
-    "location": "Tehran",
-    "addedAt": "2026-11-15T14:46:49.733249+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/15/bahrain-accuses-iran-of-attacking-its-territory-to-settle-score-with-us?traffic_source=rss"
-  },
-  {
-    "id": "85914e4d7d84",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T12:15",
-    "headline": "Iran targets US military radar in Bahrain in ‘retaliatory’ drone strikes",
-    "excerpt": "Iran’s IRGC says six drones were launched at a US radar installation at an air base in Bahrain.",
-    "category": "Missile/Drone",
-    "location": "Iran",
-    "addedAt": "2026-11-15T14:46:49.733264+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/15/iran-targets-us-military-radar-in-bahrain-in-retaliatory-drone-strikes?traffic_source=rss"
-  },
-  {
-    "id": "47f42f3e9f78",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T12:02",
-    "headline": "Siege on Hebron’s Beit Ula industrial zone threatens Palestinian economy",
-    "excerpt": "Israel takes measures to crush Palestinian business in the occupied West Bank.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-15T14:46:49.733285+00:00",
-    "link": "https://www.aljazeera.com/economy/2026/11/15/siege-on-hebrons-beit-ula-industrial-zone-threatens-palestinian-economy?traffic_source=rss"
-  },
-  {
-    "id": "768f68a833c6",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T11:56",
-    "headline": "Israel coalition talks put Arab party leader under pressure over Hamas",
-    "excerpt": "Mansour Abbas faces mounting pressure from Israel’s change bloc to denounce Hamas as a prerequisite for coalition role.",
-    "category": "Diplomatic",
-    "location": "Israel",
-    "addedAt": "2026-11-15T14:46:49.733311+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/15/israel-coalition-talks-put-arab-party-leader-under-pressure-over-hamas?traffic_source=rss"
-  },
-  {
-    "id": "0beb5d7f9816",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T11:33",
-    "headline": "MMA fighters jailed after Abu Dhabi hotel lobby brawl",
-    "excerpt": "Ten people have been convicted by the Abu Dhabi Criminal Court over a brawl in a hotel lobby.",
-    "category": "Airstrike",
-    "location": "Abu Dhabi",
-    "addedAt": "2026-11-15T14:46:49.733323+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/15/mma-fighters-jailed-after-abu-dhabi-hotel-lobby-brawl?traffic_source=rss"
-  },
-  {
-    "id": "37f5a3972b54",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T04:44",
-    "headline": "New York Democratic Socialists urge Ocasio-Cortez to run for US president",
-    "excerpt": "Delegates at NYC-DSA convention pass resolution formally calling on Congresswoman AOC to run in 2028 presidential race.",
-    "category": "Other",
-    "location": "Oman",
-    "addedAt": "2026-11-15T07:00:51.305587+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/15/new-york-democratic-socialists-urge-ocasio-cortez-to-run-for-us-president?traffic_source=rss"
-  },
-  {
-    "id": "fd9ea031363e",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T03:39",
-    "headline": "Monkey attacks woman inside residential complex in India",
-    "excerpt": "A woman was attacked and repeatedly bitten by a monkey at a residential apartment complex in India’s Gujarat state.",
-    "category": "Other",
-    "location": "Oman",
-    "addedAt": "2026-11-15T07:00:51.305644+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/15/monkey-attacks-woman-inside-residential-complex-in-india?traffic_source=rss"
-  },
-  {
-    "id": "69b8fdd5fd41",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T03:30",
-    "headline": "Italian artist reimagines Madonna paintings to expose Gaza’s pain",
-    "excerpt": "Italian artist Eduardo Castaldo has unveiled an artwork titled ‘Holy Mothers of Gaza’ inside Naples’ Pappacoda Chapel.",
-    "category": "Other",
-    "location": "Gaza",
-    "addedAt": "2026-11-15T07:00:51.305686+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/15/aje-onl-nf_italian-artist-rips-madonna-painting-to-reveal-gaza-141126?traffic_source=rss"
-  },
-  {
-    "id": "035f9a92414c",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T02:59",
-    "headline": "Saudi-led coalition intercepts suspected Houthi missiles and drones",
-    "excerpt": "Fighting escalates in Yemen&#039;s Marib and al-Jawf, as UN agency says more than 340,000 Yemenis displaced since August.",
-    "category": "Missile/Drone",
-    "location": "Yemen",
-    "addedAt": "2026-11-15T07:00:51.305712+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/15/saudi-led-coalition-intercepts-two-missiles-two-drones-in-riyadh?traffic_source=rss"
-  },
-  {
-    "id": "e90df11d6a0b",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T01:54",
-    "headline": "Iraq PM sacks nine officials over oil smuggling in pro-Iran stronghold",
-    "excerpt": "Dismissals follow probe that uncovered illegal oil refineries and smuggling in a region run by Kataib Hezbollah.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-15T07:00:51.305743+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/15/iraq-pm-sacks-nine-officials-over-oil-smuggling-in-pro-iran-stronghold?traffic_source=rss"
   }
 ]
