@@ -1,5 +1,104 @@
 [
   {
+    "id": "b52c9b8e533a",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T12:49",
+    "headline": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+    "excerpt": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-06T13:05:02.854478+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss"
+  },
+  {
+    "id": "ce9dfb326fe6",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T12:19",
+    "headline": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+    "excerpt": "Attacks near Oman&#039;s Khasab have surged since October, with Iranian craft reportedly hiding among smugglers&#039; speedboats.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-12-06T13:05:02.854524+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss"
+  },
+  {
+    "id": "2ecf99e8f3d0",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T11:50",
+    "headline": "New Yorkers demand justice after Chinese chef dies from subway attack",
+    "excerpt": "New Yorkers demand justice after Chinese chef dies from subway attack",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-06T13:05:02.854563+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss"
+  },
+  {
+    "id": "95d50da7f53b",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T11:33",
+    "headline": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
+    "excerpt": "Busch is a vocal supporter of Israel and previously advocated for recognising Jerusalem as Israel&#039;s capital.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-06T13:05:02.854601+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss"
+  },
+  {
+    "id": "b54a9b40327b",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T10:25",
+    "headline": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+    "excerpt": "President urges protesters to show restraint after Hezbollah calls for &#039;open-ended&#039; demonstrations.",
+    "category": "Other",
+    "location": "Lebanon",
+    "addedAt": "2026-12-06T13:05:02.854635+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss"
+  },
+  {
+    "id": "2dea01e2b95a",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T10:23",
+    "headline": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+    "excerpt": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.",
+    "category": "Airstrike",
+    "location": "Iran",
+    "addedAt": "2026-12-06T13:05:02.854657+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss"
+  },
+  {
+    "id": "42a007fc29d3",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T09:54",
+    "headline": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+    "excerpt": "Russia&#039;s Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-06T13:05:02.854686+00:00",
+    "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss"
+  },
+  {
+    "id": "491a35bba198",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T07:14",
+    "headline": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+    "excerpt": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-06T13:05:02.854725+00:00",
+    "link": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss"
+  },
+  {
+    "id": "a221655a2cff",
+    "source": "Al Jazeera",
+    "date": "2026-12-06T06:17",
+    "headline": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+    "excerpt": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
+    "category": "Casualties",
+    "location": "Israel",
+    "addedAt": "2026-12-06T13:05:02.854746+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss"
+  },
+  {
     "id": "7bbffcac19c1",
     "source": "Al Jazeera",
     "date": "2026-12-06T02:28",
@@ -5399,104 +5498,5 @@
     "location": "Iran",
     "addedAt": "2026-11-15T07:00:51.305743+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/15/iraq-pm-sacks-nine-officials-over-oil-smuggling-in-pro-iran-stronghold?traffic_source=rss"
-  },
-  {
-    "id": "8e1bb6eceb05",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T01:00",
-    "headline": "Israeli air strike kills senior Hamas commander in Gaza",
-    "excerpt": "Hamas confirms the death of Rafah brigade commander Samir Abu Younis in an attack on Khan Younis on Saturday.",
-    "category": "Airstrike",
-    "location": "Israel",
-    "addedAt": "2026-11-15T07:00:51.305767+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/15/israeli-air-strike-kills-senior-hamas-commander-in-gaza?traffic_source=rss"
-  },
-  {
-    "id": "54fc51ae948f",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T00:00",
-    "headline": "Iran war live: Saudi-led coalition strikes down 3 drones",
-    "excerpt": "Saudi-led coalition says it shot down three Houthi drones in as many hours; Iran says it targeted US base in Bahrain.",
-    "category": "Missile/Drone",
-    "location": "Iran",
-    "addedAt": "2026-11-15T07:00:51.305790+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/15/iran-war-live-israel-vows-gaza-offensive-policy-despite-caretaker-status?traffic_source=rss"
-  },
-  {
-    "id": "1b9995a102ef",
-    "source": "Al Jazeera",
-    "date": "2026-11-15T00:00",
-    "headline": "Iran war live: Israel vows Gaza ‘offensive policy’ despite caretaker status",
-    "excerpt": "Israel has pledged to continue its &#039;offensive policy&#039; on Gaza as fighting in Yemen grips the region.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-15T00:23:40.674466+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/15/iran-war-live-israel-vows-gaza-offensive-policy-despite-caretaker-status?traffic_source=rss"
-  },
-  {
-    "id": "62dca90fcc44",
-    "source": "Al Jazeera",
-    "date": "2026-11-14T23:34",
-    "headline": "Iraq PM targets powerful militia stronghold in $30m oil smuggling probe",
-    "excerpt": "Iraq’s PM has dismissed nine senior security officials over an alleged oil smuggling network worth up to $30m monthly.",
-    "category": "Other",
-    "location": "Iraq",
-    "addedAt": "2026-11-15T00:23:40.674518+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/14/aje-onl-nf_iraq-pm-targets-militia-stronghold-in-oil-smuggling-141126?traffic_source=rss"
-  },
-  {
-    "id": "26737ac96d48",
-    "source": "Al Jazeera",
-    "date": "2026-11-14T23:01",
-    "headline": "Netanyahu says only a unity government can guarantee Israel’s security",
-    "excerpt": "Eisenkot, in charge of forming a government, dismisses the appeal as ‘tricks’ as talks and a Knesset speaker vote loom.",
-    "category": "Diplomatic",
-    "location": "Israel",
-    "addedAt": "2026-11-15T00:23:40.674553+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/14/netanyahu-says-only-a-unity-government-can-guarantee-israels-security?traffic_source=rss"
-  },
-  {
-    "id": "0fb5646ddc2b",
-    "source": "Al Jazeera",
-    "date": "2026-11-14T22:43",
-    "headline": "Explosion near Syria’s capital kills father and child",
-    "excerpt": "Syria’s Internal Security Forces have launched an investigation into a suspected bomb attack in a suburb of Damascus.",
-    "category": "Airstrike",
-    "location": "Syria",
-    "addedAt": "2026-11-15T00:23:40.674574+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/14/explosion-near-syrias-capital-kills-father-and-child?traffic_source=rss"
-  },
-  {
-    "id": "e4b87a0df8d9",
-    "source": "Al Jazeera",
-    "date": "2026-11-14T19:46",
-    "headline": "Deadly car bomb blast kills two near Syria’s capital",
-    "excerpt": "At least two people, a man and a girl, have been killed in a car bomb blast in Jaramana, near Syria&#039;s capital Damascus.",
-    "category": "Airstrike",
-    "location": "Syria",
-    "addedAt": "2026-11-14T20:44:12.085740+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/14/deadly-car-bomb-blast-kills-two-near-syrias-capital?traffic_source=rss"
-  },
-  {
-    "id": "f038e313f1f2",
-    "source": "Al Jazeera",
-    "date": "2026-11-14T16:13",
-    "headline": "Myanmar airstrike kills 12 at displacement camp in Rakhine state",
-    "excerpt": "A Myanmar military airstrike on a displacement camp in Rakhine state killed 12 people.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-11-14T20:44:12.085779+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/14/myanmar-airstrike-displacement-camp-rakhine?traffic_source=rss"
-  },
-  {
-    "id": "d6e543496f6a",
-    "source": "Al Jazeera",
-    "date": "2026-11-14T15:57",
-    "headline": "EU calls for immediate humanitarian access to Gaza",
-    "excerpt": "The EU said that “Israel must enable the work of the UN and its agencies&quot; after the group was blocked access into Gaza.",
-    "category": "Statement",
-    "location": "Israel",
-    "addedAt": "2026-11-14T16:00:40.713170+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/14/eu-calls-for-immediate-humanitarian-access-to-gaza?traffic_source=rss"
   }
 ]
