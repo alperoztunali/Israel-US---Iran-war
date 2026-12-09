@@ -1,5 +1,93 @@
 [
   {
+    "id": "0bbbd7dec1c3",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T00:02",
+    "headline": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
+    "excerpt": "Emirati investments and security partnerships are reshaping alliances and raising questions over national sovereignty.",
+    "category": "Naval",
+    "location": "Uae",
+    "addedAt": "2026-12-09T00:43:54.545322+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss"
+  },
+  {
+    "id": "04153487d7bf",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T00:00",
+    "headline": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+    "excerpt": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh.",
+    "category": "Missile/Drone",
+    "location": "Iran",
+    "addedAt": "2026-12-09T00:43:54.545359+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
+  },
+  {
+    "id": "43f332d312d6",
+    "source": "Al Jazeera",
+    "date": "2026-12-08T23:49",
+    "headline": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
+    "excerpt": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears.",
+    "category": "Diplomatic",
+    "location": "Unknown",
+    "addedAt": "2026-12-09T00:43:54.545403+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss"
+  },
+  {
+    "id": "1dadd722cd16",
+    "source": "Al Jazeera",
+    "date": "2026-12-08T22:23",
+    "headline": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
+    "excerpt": "An activist from People Against Genocide used a hammer on a rope to smash the windows of the London factory.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-09T00:43:54.545433+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss"
+  },
+  {
+    "id": "7fa7f01499cb",
+    "source": "Al Jazeera",
+    "date": "2026-12-08T21:09",
+    "headline": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+    "excerpt": "Macron wants to reduce France&#039;s dependence on fossil fuels, but the first new reactor is more than a decade away.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-09T00:43:54.545475+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss"
+  },
+  {
+    "id": "562c6d79acd8",
+    "source": "Al Jazeera",
+    "date": "2026-12-08T20:32",
+    "headline": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+    "excerpt": "After Iran&#039;s attack on Qatar’s LNG carrier, analyst Abdulla Al-Otaibi warns hardliners are gaining.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-12-09T00:43:54.545506+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss"
+  },
+  {
+    "id": "f5eb8b538762",
+    "source": "Al Jazeera",
+    "date": "2026-12-08T20:29",
+    "headline": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+    "excerpt": "The group calls for protests on Wednesday after President Joseph Aoun says there is ‘no going back’ on court decision.",
+    "category": "Other",
+    "location": "Lebanon",
+    "addedAt": "2026-12-09T00:43:54.545540+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss"
+  },
+  {
+    "id": "e29d31478cf2",
+    "source": "Al Jazeera",
+    "date": "2026-12-08T19:08",
+    "headline": "Syrians celebrate two years since ouster of Assad dynasty",
+    "excerpt": "Syrians face poverty as international promises of investment remain unfulfilled.",
+    "category": "Other",
+    "location": "Syria",
+    "addedAt": "2026-12-09T00:43:54.545578+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss"
+  },
+  {
     "id": "00b05bf66032",
     "source": "Al Jazeera",
     "date": "2026-12-08T13:43",
@@ -5410,93 +5498,5 @@
     "location": "Unknown",
     "addedAt": "2026-11-17T17:32:55.476523+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/17/unprecedented-ukraine-attack-on-crimean-bridge?traffic_source=rss"
-  },
-  {
-    "id": "50ae1b4cbf36",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T07:35",
-    "headline": "Bahrain thwarts drone attack, Iran claims targeting US military radar",
-    "excerpt": "This is a breaking news story.",
-    "category": "Missile/Drone",
-    "location": "Iran",
-    "addedAt": "2026-11-17T07:58:06.634288+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/bahrain-thwarts-drone-attack-iran-claims-targeting-us-military-radar?traffic_source=rss"
-  },
-  {
-    "id": "f6aea3947acb",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T06:53",
-    "headline": "Will Netanyahu lose this time?",
-    "excerpt": "The Israeli prime minister has manoeuvred out of tough situations to retain power. But he may find it hard this time.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-17T07:58:06.634337+00:00",
-    "link": "https://www.aljazeera.com/opinions/2026/11/17/will-netanyahu-finally-lose?traffic_source=rss"
-  },
-  {
-    "id": "bb552f66624e",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T06:06",
-    "headline": "Palestine Weekly: Israel’s political reshuffle as the occupation grinds on",
-    "excerpt": "As Eisenkot’s bloc moves to form a government and courts the ultra-Orthodox, Gaza genocide and settler pogroms continue.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-17T07:58:06.634370+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/palestine-weekly-israels-political-reshuffle-as-the-occupation-grinds-on?traffic_source=rss"
-  },
-  {
-    "id": "1636b97595eb",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T05:50",
-    "headline": "Stories of survival and pain: Children amid Israel’s war on south Lebanon",
-    "excerpt": "The ongoing Israeli assault continues to have disastrous consequences for the people of southern Lebanon.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-17T07:58:06.634398+00:00",
-    "link": "https://www.aljazeera.com/features/2026/11/17/stories-of-survival-and-pain-children-amid-israels-war-on-south-lebanon?traffic_source=rss"
-  },
-  {
-    "id": "9e15fe60aa71",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T04:00",
-    "headline": "Gunfire erupts in occupied West Bank settler attack",
-    "excerpt": "Israeli settlers opened fire in the village of al Duyuk near Jericho killing one woman and injuring several others.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-17T07:58:06.634421+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/17/gunfire-erupts-in-occupied-west-bank-settler-attack?traffic_source=rss"
-  },
-  {
-    "id": "18c89b520917",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T03:12",
-    "headline": "Tankers hit in Strait of Hormuz as drone raises alarm at Iraq gas field",
-    "excerpt": "Iran reports tanker mine strikes as a drone alert in Iraq and the arrival of a US aircraft carrier raise tensions.",
-    "category": "Missile/Drone",
-    "location": "Iran",
-    "addedAt": "2026-11-17T07:58:06.634441+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/tankers-hit-in-strait-of-hormuz-as-drone-raises-alarm-at-iraq-gas-field?traffic_source=rss"
-  },
-  {
-    "id": "d0f386926b91",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T01:38",
-    "headline": "Yemeni army reports 661 attacks on Houthis as group advances towards Aden",
-    "excerpt": "Yemen&#039;s army reports 173 Houthi fighters killed or wounded as government forces reposition to defend Aden.",
-    "category": "Airstrike",
-    "location": "Yemen",
-    "addedAt": "2026-11-17T07:58:06.634456+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/yemen-army-reports-661-attacks-on-houthis-amid-houthi-push-towards-aden?traffic_source=rss"
-  },
-  {
-    "id": "ff778bb3be81",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T01:19",
-    "headline": "Irish court jails man for life over Dublin knife attack that sparked riots",
-    "excerpt": "Three children and a woman were injured in the attack outside a central Dublin school in 2023.",
-    "category": "Casualties",
-    "location": "Oman",
-    "addedAt": "2026-11-17T07:58:06.634484+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/irish-court-jails-man-for-life-over-dublin-knife-attack-that-sparked-riots?traffic_source=rss"
   }
 ]
