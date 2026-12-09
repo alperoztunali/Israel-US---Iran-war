@@ -1,5 +1,126 @@
 [
   {
+    "id": "e9943cfd30b8",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T11:49",
+    "headline": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
+    "excerpt": "This is a breaking news story.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-09T12:03:21.294346+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss"
+  },
+  {
+    "id": "8b7ef52b40b3",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T11:41",
+    "headline": "Beirut roads reopen after ninth and largest day of Hezbollah protests",
+    "excerpt": "Wednesday marks the largest day of action since the start of demonstrations by Hezbollah supporters last week.",
+    "category": "Other",
+    "location": "Beirut",
+    "addedAt": "2026-12-09T12:03:21.294388+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests?traffic_source=rss"
+  },
+  {
+    "id": "dc191aa5b3eb",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T11:33",
+    "headline": "Putin says Russia will take all of Zaporizhia, Donetsk regions",
+    "excerpt": "Top military commander tells Putin that Russian troops are near Zaporizhzhia city and are preparing to storm it.",
+    "category": "Movement",
+    "location": "Unknown",
+    "addedAt": "2026-12-09T12:03:21.294416+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss"
+  },
+  {
+    "id": "e383be680a42",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T11:23",
+    "headline": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
+    "excerpt": "Iraq&#039;s foreign minister is visiting Baghdad and Erbil for talks with Iraqi and Kurdish officials.",
+    "category": "Diplomatic",
+    "location": "Iran",
+    "addedAt": "2026-12-09T12:03:21.294441+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss"
+  },
+  {
+    "id": "6c67dc824253",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T10:49",
+    "headline": "RSF warns 20-year low in journalist deaths hides growing global risks",
+    "excerpt": "Press freedom NGO says decline highlights &#039;staggering&#039; number of journalists killed in Gaza in previous years.",
+    "category": "Casualties",
+    "location": "Gaza",
+    "addedAt": "2026-12-09T12:03:21.294458+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss"
+  },
+  {
+    "id": "c27bfe1ff766",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T10:46",
+    "headline": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+    "excerpt": "Washington has identified a shipping network it says smuggled Iranian oil past its blockade.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-12-09T12:03:21.294483+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss"
+  },
+  {
+    "id": "713b9e2eaffa",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T10:33",
+    "headline": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+    "excerpt": "Riyadh’s landmark Kingdom Tower has been damaged in an overnight missile attack by Yemen’s Houthis.",
+    "category": "Missile/Drone",
+    "location": "Yemen",
+    "addedAt": "2026-12-09T12:03:21.294502+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss"
+  },
+  {
+    "id": "97c3a067e98b",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T09:51",
+    "headline": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
+    "excerpt": "Thursday&#039;s vote could come down to a single member amid days of tense negotiations across parties.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-09T12:03:21.294535+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss"
+  },
+  {
+    "id": "c7d6840f911f",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T09:23",
+    "headline": "Lebanon in crisis: Do escalating protests mark a point of no return?",
+    "excerpt": "Hezbollah has shut down the capital in its latest show of force against the political leadership.",
+    "category": "Naval",
+    "location": "Lebanon",
+    "addedAt": "2026-12-09T12:03:21.294555+00:00",
+    "link": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss"
+  },
+  {
+    "id": "c263d9958f36",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T09:15",
+    "headline": "Iran’s Araghchi visits Iraq amid US war: Why it matters",
+    "excerpt": "Araghchi in Baghdad seeks to push back against US pressure on Iraq over border trade and armed groups.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-12-09T12:03:21.294580+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss"
+  },
+  {
+    "id": "b3354f266adf",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T09:06",
+    "headline": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
+    "excerpt": "Ankara sees opportunity in a stronger Baghdad, while Tehran fears losing influence to Washington.",
+    "category": "Other",
+    "location": "Tehran",
+    "addedAt": "2026-12-09T12:03:21.294603+00:00",
+    "link": "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss"
+  },
+  {
     "id": "0bbbd7dec1c3",
     "source": "Al Jazeera",
     "date": "2026-12-09T00:02",
@@ -5377,126 +5498,5 @@
     "location": "Unknown",
     "addedAt": "2026-11-17T23:58:30.478095+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/17/moment-russian-military-plane-crashes-in-siberia-killing-19?traffic_source=rss"
-  },
-  {
-    "id": "9ed134400e6d",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T21:14",
-    "headline": "Whistleblower: Deadly drone strike in Kuwait could’ve been avoided",
-    "excerpt": "Whistleblower accuses military of dismissing advanced security warnings of drone strike that killed six US soldiers.",
-    "category": "Missile/Drone",
-    "location": "Kuwait",
-    "addedAt": "2026-11-17T23:58:30.478118+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/whistleblower-deadly-drone-strike-in-kuwait-couldve-been-avoided?traffic_source=rss"
-  },
-  {
-    "id": "333b521cf9ec",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T20:57",
-    "headline": "US Navy chief says Iran war has put ‘strain’ on maritime forces",
-    "excerpt": "Lawmakers hound Hung Cao over expanding war, opaque leadership shake-ups, and low crew morale at confirmation hearing.",
-    "category": "Naval",
-    "location": "Iran",
-    "addedAt": "2026-11-17T23:58:30.478146+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/us-navy-chief-says-iran-war-has-put-strain-on-maritime-forces?traffic_source=rss"
-  },
-  {
-    "id": "d93f1e76458c",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T20:40",
-    "headline": "Tensions rise over draft climate deal at COP31",
-    "excerpt": "Publication of the IPCC’s seventh assessment report becomes a sticking point at UN climate talks",
-    "category": "Diplomatic",
-    "location": "Unknown",
-    "addedAt": "2026-11-17T23:58:30.478186+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/tensions-rise-over-draft-climate-deal-at-cop31?traffic_source=rss"
-  },
-  {
-    "id": "9ea298464905",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T16:53",
-    "headline": "Yemeni parliament approves law designating Houthis as ‘terrorists’",
-    "excerpt": "The law targets the group&#039;s financing and activities as Houthis make advances in southwestern Yemen.",
-    "category": "Other",
-    "location": "Yemen",
-    "addedAt": "2026-11-17T17:32:55.476367+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/yemeni-parliament-approves-law-designating-houthis-as-terrorists?traffic_source=rss"
-  },
-  {
-    "id": "d3d26ae3c9aa",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T16:39",
-    "headline": "Photos: Tens of thousands rally in France over living standards and wages",
-    "excerpt": "France witnesses its third major public sector strike since September, as protests highlight wage and service concerns.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-17T17:32:55.476404+00:00",
-    "link": "https://www.aljazeera.com/gallery/2026/11/17/photos-tens-of-thousands-rally-in-france-over-living-standards-and-wages?traffic_source=rss"
-  },
-  {
-    "id": "6eee59fd6df5",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T15:49",
-    "headline": "Jerusalem Daily: Deadly settler pogroms persist",
-    "excerpt": "A Palestinian woman was killed in a settler shooting near Jericho, while Arab MPs in Israel seek Netanyahu probe.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-11-17T17:32:55.476419+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/17/jerusalem-daily-deadly-settler-pogroms-persist?traffic_source=rss"
-  },
-  {
-    "id": "0451bbce903c",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T15:26",
-    "headline": "Houthi advance on Aden may spur resurgence of Yemen’s southern separatists",
-    "excerpt": "Southern separatists try to regain power to defend Aden as Saudi Arabia reshuffles its military command against Houthis.",
-    "category": "Other",
-    "location": "Yemen",
-    "addedAt": "2026-11-17T17:32:55.476444+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/houthi-advance-on-aden-sparks-resurgence-of-yemens-southern-separatists?traffic_source=rss"
-  },
-  {
-    "id": "3d8e6c18ea0b",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T15:13",
-    "headline": "Trump warns Iran over reported ‘dirty bomb’ threat plans against Washington",
-    "excerpt": "President Donald Trump responded to a CNN report that Iran was working on plans to attack Washington, DC",
-    "category": "Airstrike",
-    "location": "Iran",
-    "addedAt": "2026-11-17T17:32:55.476456+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/17/trump-warns-iran-over-reported-dirty-bomb-threat-plans-against-washington?traffic_source=rss"
-  },
-  {
-    "id": "80e2b55284be",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T14:59",
-    "headline": "Is Iran plotting a ‘dirty bomb’ attack in the US? What we know",
-    "excerpt": "A CNN report quoting unnamed US officials alleges Tehran is developing plans for an attack on officials in Washington.",
-    "category": "Airstrike",
-    "location": "Tehran",
-    "addedAt": "2026-11-17T17:32:55.476470+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/is-iran-plotting-a-dirty-bomb-attack-in-the-us-what-we-know?traffic_source=rss"
-  },
-  {
-    "id": "b9d13bb5453e",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T14:09",
-    "headline": "UK sanctions eight Israeli construction firms over West Bank settlements",
-    "excerpt": "Settler group also sanctioned for blocking Gaza aid as foreign secretary calls for &#039;protecting the two-state solution&#039;.",
-    "category": "Diplomatic",
-    "location": "Israel",
-    "addedAt": "2026-11-17T17:32:55.476489+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/uk-sanctions-8-israeli-firms-over-occupied-west-bank-settlements-gaza-aid?traffic_source=rss"
-  },
-  {
-    "id": "1756a7810439",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T13:29",
-    "headline": "‘Unprecedented’ Ukraine attack on Crimean bridge",
-    "excerpt": "Ukraine has struck the Kerch Bridge linking Russia to Russian-annexed Crimea for a second day.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-17T17:32:55.476523+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/17/unprecedented-ukraine-attack-on-crimean-bridge?traffic_source=rss"
   }
 ]
