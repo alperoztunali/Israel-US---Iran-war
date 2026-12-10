@@ -1,5 +1,82 @@
 [
   {
+    "id": "3709f85fdb4b",
+    "source": "Al Jazeera",
+    "date": "2026-12-10T02:36",
+    "headline": "Iraq bans Grand Theft Auto VI",
+    "excerpt": "The country&#039;s media regulator says society and children must be protected from &#039;harmful&#039; content.",
+    "category": "Other",
+    "location": "Iraq",
+    "addedAt": "2026-12-10T03:08:19.644062+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss"
+  },
+  {
+    "id": "fc0e4d275072",
+    "source": "Al Jazeera",
+    "date": "2026-12-10T02:00",
+    "headline": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+    "excerpt": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
+    "category": "Diplomatic",
+    "location": "Uae",
+    "addedAt": "2026-12-10T03:08:19.644093+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss"
+  },
+  {
+    "id": "3895cd1576d6",
+    "source": "Al Jazeera",
+    "date": "2026-12-10T01:16",
+    "headline": "Hezbollah supporters clash with riot police on ninth day of protests",
+    "excerpt": "Hezbollah supporters clashed overnight with riot police near Beirut&#039;s Grand Serail, the official HQ of Lebanon&#039;s PM.",
+    "category": "Other",
+    "location": "Lebanon",
+    "addedAt": "2026-12-10T03:08:19.644114+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss"
+  },
+  {
+    "id": "34b70dc4ada9",
+    "source": "Al Jazeera",
+    "date": "2026-12-10T00:06",
+    "headline": "Who are the foreign military contractors operating in eastern DRC?",
+    "excerpt": "UN experts have documented the involvement of foreign contractors in military operations alongside Congolese forces.",
+    "category": "Movement",
+    "location": "Unknown",
+    "addedAt": "2026-12-10T03:08:19.644134+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss"
+  },
+  {
+    "id": "260c4102fc12",
+    "source": "Al Jazeera",
+    "date": "2026-12-10T00:00",
+    "headline": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
+    "excerpt": "US President Trump says US is &quot;winning the war with Iran&quot; and cannot &quot;bring home the troops and quit&quot;.",
+    "category": "Movement",
+    "location": "Iran",
+    "addedAt": "2026-12-10T03:08:19.644153+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss"
+  },
+  {
+    "id": "f42fa9df8cc6",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T22:26",
+    "headline": "One killed in drone attack that Colombian president says targeted him",
+    "excerpt": "Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
+    "category": "Missile/Drone",
+    "location": "Oman",
+    "addedAt": "2026-12-10T03:08:19.644171+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
+  },
+  {
+    "id": "84496107ab46",
+    "source": "Al Jazeera",
+    "date": "2026-12-09T22:10",
+    "headline": "Haiti gang violence drives families from their homes in Carrefour",
+    "excerpt": "Gang attacks and clashes with security forces have driven residents out of Carrefour, near Haiti’s capital.",
+    "category": "Movement",
+    "location": "Unknown",
+    "addedAt": "2026-12-10T03:08:19.644197+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss"
+  },
+  {
     "id": "e9943cfd30b8",
     "source": "Al Jazeera",
     "date": "2026-12-09T11:49",
@@ -5421,82 +5498,5 @@
     "location": "Gaza",
     "addedAt": "2026-11-18T07:09:38.025463+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/18/board-of-peace-warns-gaza-ceasefire-faces-imminent-collapse-without-action?traffic_source=rss"
-  },
-  {
-    "id": "17f3ca6f45c1",
-    "source": "Al Jazeera",
-    "date": "2026-11-18T01:04",
-    "headline": "Ecuadorian fishermen sue Trump administration over drone strike",
-    "excerpt": "Crew say their boat was attacked by drones launched from US-operated vessel as part of &#039;manifestly unlawful&#039; campaign.",
-    "category": "Missile/Drone",
-    "location": "Unknown",
-    "addedAt": "2026-11-18T07:09:38.025484+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/18/ecuadorian-fishermen-sue-trump-administration-over-drone-strike?traffic_source=rss"
-  },
-  {
-    "id": "59bad38772f4",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T23:38",
-    "headline": "Kuwait reports drone attacks as Iran, US trade attacks on Qeshm and Bahrain",
-    "excerpt": "Kuwait&#039;s military says its air defence was repelling drones as Iran and the US hit out at each other across the Gulf.",
-    "category": "Missile/Drone",
-    "location": "Iran",
-    "addedAt": "2026-11-17T23:58:30.477941+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/kuwait-reports-drone-attacks-as-iran-us-trade-attacks-on-qeshm-and-bahrain?traffic_source=rss"
-  },
-  {
-    "id": "2298643604f1",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T23:28",
-    "headline": "Israel parliament elects Gadi Eisenkot ally Matan Kahana as new speaker",
-    "excerpt": "Eisenkot’s bloc has pledged to undo some of Netanyahu’s most contentious domestic policies following Kahana’s election.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-17T23:58:30.477984+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/israel-parliament-elects-gadi-eisenkot-ally-matan-kahana-as-new-speaker?traffic_source=rss"
-  },
-  {
-    "id": "851f3368dad1",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T22:21",
-    "headline": "Russian military plane crash in Siberia kills 19",
-    "excerpt": "Russia&#039;s Defence Ministry says preliminary findings for the crash point to equipment failure.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-17T23:58:30.478014+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/russian-military-plane-crash-in-siberia-kills-19?traffic_source=rss"
-  },
-  {
-    "id": "1e1e59400041",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T21:35",
-    "headline": "UK hands NATO-assigned US soldier accused of Russia spying to US military",
-    "excerpt": "UK authorities have passed the investigation to the US &#039;in line with existing international protocols&#039;.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-17T23:58:30.478043+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/17/uk-hands-nato-assigned-us-soldier-accused-of-russia-spying-to-us-military?traffic_source=rss"
-  },
-  {
-    "id": "6ce9379ef28d",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T21:28",
-    "headline": "UK sanctions Israeli settlement firms to protect two-state solution",
-    "excerpt": "The UK has imposed new sanctions on eight Israeli companies supporting illegal settlements in the occupied West Bank.",
-    "category": "Diplomatic",
-    "location": "Israel",
-    "addedAt": "2026-11-17T23:58:30.478065+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/17/aje-onl-nf_uk-sanctions-eight-israeli-settlement-firms-171126?traffic_source=rss"
-  },
-  {
-    "id": "47210a25589d",
-    "source": "Al Jazeera",
-    "date": "2026-11-17T21:25",
-    "headline": "Moment Russian military plane crashes in Siberia, killing 19",
-    "excerpt": "Footage captures the moment a Russian military transport aircraft crashes in the Kemerovo region",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-17T23:58:30.478095+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/17/moment-russian-military-plane-crashes-in-siberia-killing-19?traffic_source=rss"
   }
 ]
