@@ -1,5 +1,82 @@
 [
   {
+    "id": "bc09702609cd",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T22:00",
+    "headline": "Indonesia military helicopter crash kills six soldiers, injures another",
+    "excerpt": "Preliminary information indicates the helicopter deployed to support a training exercise.",
+    "category": "Movement",
+    "location": "Unknown",
+    "addedAt": "2026-12-13T22:53:09.693312+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss"
+  },
+  {
+    "id": "fb22897606b2",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T21:55",
+    "headline": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
+    "excerpt": "David Alston, is being remembered as a hero after being shot dead in an attack on a Milwaukee mosque.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-13T22:53:09.693352+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss"
+  },
+  {
+    "id": "d99fe6f791e2",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T19:30",
+    "headline": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
+    "excerpt": "Incoming Prime Minister Gadi Eisenkot is being cast as Israel&#039;s redemption.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-13T22:53:09.693387+00:00",
+    "link": "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss"
+  },
+  {
+    "id": "090537d6c0f9",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T16:55",
+    "headline": "India and Canada strike landmark trade deal after years of tensions",
+    "excerpt": "India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.",
+    "category": "Diplomatic",
+    "location": "Unknown",
+    "addedAt": "2026-12-13T22:53:09.693418+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss"
+  },
+  {
+    "id": "96fa390c1003",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T16:41",
+    "headline": "Iran’s FM makes historic Libya visit in push for African ties",
+    "excerpt": "Iran’s Foreign Minister Abbas Araghchi is visiting Libya and Niger as Tehran seeks new markets amid a US naval blockade.",
+    "category": "Naval",
+    "location": "Tehran",
+    "addedAt": "2026-12-13T22:53:09.693442+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss"
+  },
+  {
+    "id": "d78c5de585e0",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T16:39",
+    "headline": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+    "excerpt": "The foreign minister also denied Israeli apartheid, genocide and the establishment of a Palestinian state.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-13T22:53:09.693478+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss"
+  },
+  {
+    "id": "d4b507611553",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T16:32",
+    "headline": "Jerusalem Daily: Israelis protest new government",
+    "excerpt": "Ousted politician Itamar Ben-Gvir was among Israelis protesting Eisenkot’s new government.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-13T22:53:09.693507+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss"
+  },
+  {
     "id": "f87a1cb1a024",
     "source": "Al Jazeera",
     "date": "2026-12-13T06:28",
@@ -5421,82 +5498,5 @@
     "location": "Unknown",
     "addedAt": "2026-11-20T02:40:03.458704+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/19/haiti-police-say-at-least-34-suspected-gang-members-killed-in-raid?traffic_source=rss"
-  },
-  {
-    "id": "39c4c7325aa1",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T21:09",
-    "headline": "Ten killed in Pakistan as bus crashes into gas tanker",
-    "excerpt": "Ten people were killed and at least 27 more injured after a passenger bus collided with an LPG tanker in Pakistan.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-11-19T21:44:17.246901+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/19/ten-killed-in-pakistan-as-bus-crashes-into-gas-tanker?traffic_source=rss"
-  },
-  {
-    "id": "8af2d7f466bc",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T20:58",
-    "headline": "Jerusalem Daily: Israel launches ground offensive in Gaza",
-    "excerpt": "Israel launches its first major ground offensive in central Gaza, pushing beyond the ‘Yellow Line’ it controls",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-19T21:44:17.246945+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/19/jerusalem-daily-israel-launches-ground-offensive-in-gaza-2?traffic_source=rss"
-  },
-  {
-    "id": "7c5ca77ccca6",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T20:30",
-    "headline": "Senate Republicans in US reject measure to limit Trump’s war powers in Iran",
-    "excerpt": "The resolution was defeated 51-48. Three Republicans broke rank, voting for the measure.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-19T21:44:17.246974+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/19/senate-republicans-in-us-reject-measure-to-limit-trumps-war-powers-in-iran?traffic_source=rss"
-  },
-  {
-    "id": "8d4eba06338e",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T19:23",
-    "headline": "Save the Children: Gaza’s children face ‘unmatched dangers’",
-    "excerpt": "Aid group says one third of violations against children worldwide were in occupied Palestinian territory.",
-    "category": "Other",
-    "location": "Gaza",
-    "addedAt": "2026-11-19T21:44:17.247001+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/19/save-the-children-gazas-children-face-unmatched-dangers?traffic_source=rss"
-  },
-  {
-    "id": "2e9b12c03d40",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T19:01",
-    "headline": "Families flee Gaza’s Bureij camp as Israel launches new offensive",
-    "excerpt": "Families flee Gaza’s Bureij camp as Israel launches new offensive",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-19T21:44:17.247024+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/19/families-flee-gazas-bureij-camp-as-israel-launches-new-offensive?traffic_source=rss"
-  },
-  {
-    "id": "a12f63472cee",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T12:11",
-    "headline": "What is a ‘nuclear briefcase’, spotted at the APEC summit?",
-    "excerpt": "Vladimir Putin&#039;s special briefcase - thought to carry access to nuclear weapons - made a rare appearance in Shenzhen.",
-    "category": "Diplomatic",
-    "location": "Unknown",
-    "addedAt": "2026-11-19T13:27:39.058895+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/19/what-is-a-nuclear-briefcase-spotted-at-the-apec-summit?traffic_source=rss"
-  },
-  {
-    "id": "27ddc2888c54",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T11:38",
-    "headline": "Trump claims Iran is developing bioweapons: Is there any evidence?",
-    "excerpt": "Trump threatens to &#039;wipe out&#039; Iran in case of attack as Tehran&#039;s capabilities remain unclear.",
-    "category": "Other",
-    "location": "Tehran",
-    "addedAt": "2026-11-19T13:27:39.058944+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/19/trump-claims-iran-is-developing-bioweapons-is-there-any-evidence?traffic_source=rss"
   }
 ]
