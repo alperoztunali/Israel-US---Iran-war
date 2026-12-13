@@ -1,5 +1,126 @@
 [
   {
+    "id": "f87a1cb1a024",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T06:28",
+    "headline": "What the Houthis really want",
+    "excerpt": "The ideology of the group reveals its endgame in the Yemen war.",
+    "category": "Other",
+    "location": "Yemen",
+    "addedAt": "2026-12-13T07:01:09.924721+00:00",
+    "link": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss"
+  },
+  {
+    "id": "aefe53aed8eb",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T06:25",
+    "headline": "Hezbollah supporters protest in Lebanon for 12th straight day",
+    "excerpt": "Hezbollah supporters staged protests in Lebanon for a 12th consecutive day, clashing with security forces.",
+    "category": "Movement",
+    "location": "Lebanon",
+    "addedAt": "2026-12-13T07:01:09.924758+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss"
+  },
+  {
+    "id": "742f37fe1407",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T06:24",
+    "headline": "Israel’s new government seals the exclusion of Palestinian citizens",
+    "excerpt": "It is now clear that whatever concessions Palestinians make they will not be allowed access to power in Israel.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-13T07:01:09.924787+00:00",
+    "link": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss"
+  },
+  {
+    "id": "3eb29f0dddb8",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T06:06",
+    "headline": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
+    "excerpt": "US Ambassador to Israel, Mike Huckabee claimed Palestinians commit more violence than Israelis in the occupied West Bank",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-13T07:01:09.924810+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss"
+  },
+  {
+    "id": "4c89730dec64",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T03:25",
+    "headline": "Trump says Milwaukee mosque shooting ‘terrible thing’",
+    "excerpt": "Clash occurs outside Islamic Dawah Center when far-right influencer drives past protesters who denounce fatal attack.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-13T07:01:09.924841+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss"
+  },
+  {
+    "id": "067e86cb81f1",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T02:51",
+    "headline": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
+    "excerpt": "Thousands of Israelis took to the streets of Tel Aviv to protest Gadi Eisenkot’s government.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-13T07:01:09.924870+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss"
+  },
+  {
+    "id": "f8aabe6a7c11",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T02:15",
+    "headline": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
+    "excerpt": "Attendees demand accountability for Jacky Liang Jiecai&#039;s attackers and reforms to better protect immigrant families.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-13T07:01:09.924898+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss"
+  },
+  {
+    "id": "199ab74b018f",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T01:18",
+    "headline": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+    "excerpt": "A gunman livestreamed a deadly attack on a Milwaukee mosque despite Kick’s ban on violent extremism.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-13T07:01:09.924930+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss"
+  },
+  {
+    "id": "86fce318f5c5",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T00:28",
+    "headline": "Israelis hold rival rallies for and against Eisenkot’s new government",
+    "excerpt": "Thousands-strong demonstrations take place at the end of Gadi Eisenkot&#039;s second full day as Israel&#039;s new prime minister.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-13T07:01:09.924957+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss"
+  },
+  {
+    "id": "fc86c1e96222",
+    "source": "Al Jazeera",
+    "date": "2026-12-13T00:00",
+    "headline": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen",
+    "excerpt": "Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.",
+    "category": "Other",
+    "location": "Tehran",
+    "addedAt": "2026-12-13T07:01:09.924978+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
+  },
+  {
+    "id": "f26535edff61",
+    "source": "Al Jazeera",
+    "date": "2026-12-12T23:54",
+    "headline": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
+    "excerpt": "Israel’s ex-National Security Minister Itamar Ben-Gvir was sprayed by a water cannon at anti-Eisenkot protests.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-13T07:01:09.925001+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss"
+  },
+  {
     "id": "ad23e1cbfe31",
     "source": "Al Jazeera",
     "date": "2026-12-12T16:58",
@@ -5377,126 +5498,5 @@
     "location": "Tehran",
     "addedAt": "2026-11-19T13:27:39.058944+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/19/trump-claims-iran-is-developing-bioweapons-is-there-any-evidence?traffic_source=rss"
-  },
-  {
-    "id": "706397245b8e",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T11:09",
-    "headline": "Denmark parliament approves security deal with Greenland and US",
-    "excerpt": "All 109 Danish lawmakers present approved the deal, easing tensions over Trump&#039;s desire to annex the Arctic island.",
-    "category": "Diplomatic",
-    "location": "Unknown",
-    "addedAt": "2026-11-19T13:27:39.058984+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/19/denmark-parliament-approves-security-deal-with-greenland-and-us?traffic_source=rss"
-  },
-  {
-    "id": "40611ca0abdb",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T10:05",
-    "headline": "‘Displacement by design’: Trump’s Gaza peace plan a failure, aid groups say",
-    "excerpt": "With two million Palestinians confined to an area of less than 130sq km, UN-backed Gaza peace plan has collapsed.",
-    "category": "Other",
-    "location": "Gaza",
-    "addedAt": "2026-11-19T13:27:39.059020+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/19/displacement-by-design-trumps-gaza-peace-plan-a-failure-aid-groups-say?traffic_source=rss"
-  },
-  {
-    "id": "ae6e8e14a081",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T10:03",
-    "headline": "Trump calls for nuclear arms reduction at APEC summit",
-    "excerpt": "Trump calls for nuclear arms reduction at APEC summit",
-    "category": "Diplomatic",
-    "location": "Unknown",
-    "addedAt": "2026-11-19T13:27:39.059050+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/19/trump-calls-for-nuclear-arms-reduction-at-apec-summit?traffic_source=rss"
-  },
-  {
-    "id": "c9d9281b8fbb",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T09:16",
-    "headline": "North Korea expanding uranium enrichment facility, UN nuclear watchdog says",
-    "excerpt": "North Korea can produce both highly enriched uranium and weapons-grade plutonium at its facilities, according to IAEA.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-19T13:27:39.059090+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/19/north-korea-expanding-uranium-enrichment-facility-un-nuclear-watchdog-says?traffic_source=rss"
-  },
-  {
-    "id": "b8caddc5e416",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T08:19",
-    "headline": "Saudi-led coalition intercepts Houthi missiles targeting Riyadh and south",
-    "excerpt": "Material damage was reported after ​debris fell following the latest Houthi strikes launched towards Saudi Arabia.",
-    "category": "Missile/Drone",
-    "location": "Saudi Arabia",
-    "addedAt": "2026-11-19T13:27:39.059114+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/19/saudi-led-coalition-intercepts-houthi-missiles-targeting-riyadh-and-south?traffic_source=rss"
-  },
-  {
-    "id": "4870c1ac56be",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T07:52",
-    "headline": "Why is Pete Hegseth strengthening US military ties with Venezuela?",
-    "excerpt": "Hegseth&#039;s new military deal with Venezuela raises questions about US influence, regional security and Maduro&#039;s removal.",
-    "category": "Diplomatic",
-    "location": "Unknown",
-    "addedAt": "2026-11-19T13:27:39.059159+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/19/why-is-pete-hegseth-strengthening-us-military-ties-with-venezuela?traffic_source=rss"
-  },
-  {
-    "id": "39f99bf7d44b",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T02:10",
-    "headline": "ICJ to rule on Rohingya genocide case against Myanmar",
-    "excerpt": "The Gambia accuses Myanmar of genocide following a 2017 military crackdown that displaced at least 730,000 Rohingya.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-19T04:13:23.301997+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/19/icj-to-rule-on-rohingya-genocide-case-against-myanmar?traffic_source=rss"
-  },
-  {
-    "id": "8ceeb7b58445",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T01:48",
-    "headline": "Hegseth unveils new US-Venezuela military deal",
-    "excerpt": "Pete Hegseth has unveiled a new military deal with Venezuela in his first visit since the US capture of Nicolas Maduro.",
-    "category": "Diplomatic",
-    "location": "Unknown",
-    "addedAt": "2026-11-19T04:13:23.302045+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/19/hegseth-unveils-new-us-venezuela-military-deal?traffic_source=rss"
-  },
-  {
-    "id": "d50bc41d5fae",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T01:13",
-    "headline": "Settler rams into Palestinians at multiple locations in central Israel",
-    "excerpt": "At least eight Palestinians were injured after a settler driver was caught on camera running them over.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-11-19T04:13:23.302074+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/19/settler-rams-into-palestinians-at-multiple-locations-in-central-israel?traffic_source=rss"
-  },
-  {
-    "id": "bd386fee63b3",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T00:01",
-    "headline": "Iran war live: Trump says Iran seeks new weapons; Houthis target Riyadh",
-    "excerpt": "Trump claims Iran is seeking to develop biological weapons, as the Saudi-led coalition combats Houthi missiles.",
-    "category": "Missile/Drone",
-    "location": "Iran",
-    "addedAt": "2026-11-19T04:13:23.302097+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/19/iran-war-live-saudi-led-coalition-strikes-yemen-ships-on-fire-in-hormuz?traffic_source=rss"
-  },
-  {
-    "id": "07170b5f3d48",
-    "source": "Al Jazeera",
-    "date": "2026-11-18T23:53",
-    "headline": "Israel uses Gaza swimming video to minimise winter hardships",
-    "excerpt": "Israel shared an Al Jazeera video of Palestinians swimming, to suggest winter storms in Gaza can’t be that bad.",
-    "category": "Naval",
-    "location": "Israel",
-    "addedAt": "2026-11-19T04:13:23.302127+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/18/israel-uses-gaza-swimming-video-to-minimise-winter-hardships?traffic_source=rss"
   }
 ]
