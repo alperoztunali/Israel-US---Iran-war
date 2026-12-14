@@ -1,5 +1,126 @@
 [
   {
+    "id": "444386d0de54",
+    "source": "Al Jazeera",
+    "date": "2026-12-14T09:54",
+    "headline": "UK accuses Russia of cyberattack on energy sector",
+    "excerpt": "London sanctions a unit of Russia&#039;s intelligence service that is dedicated to cyber-operations in response.",
+    "category": "Diplomatic",
+    "location": "Unknown",
+    "addedAt": "2026-12-14T10:34:49.845982+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss"
+  },
+  {
+    "id": "b37dee9e7a9e",
+    "source": "Al Jazeera",
+    "date": "2026-12-14T09:46",
+    "headline": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+    "excerpt": "Al Jazeera maps 54 foreign arrangements in 18 countries signed since the 2023 start of the genocidal war on Gaza.",
+    "category": "Diplomatic",
+    "location": "Israel",
+    "addedAt": "2026-12-14T10:34:49.846025+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss"
+  },
+  {
+    "id": "0827220a1a9e",
+    "source": "Al Jazeera",
+    "date": "2026-12-14T09:20",
+    "headline": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+    "excerpt": "The Iran-backed group has organised nearly two weeks of rallies to keep up pressure on authorities over a weapons case.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-12-14T10:34:49.846064+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss"
+  },
+  {
+    "id": "edd1b4d7e3d7",
+    "source": "Al Jazeera",
+    "date": "2026-12-14T09:07",
+    "headline": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+    "excerpt": "Several Aston Martin staff members reportedly quit in protest after being asked to promote Ondas.",
+    "category": "Missile/Drone",
+    "location": "Israel",
+    "addedAt": "2026-12-14T10:34:49.846083+00:00",
+    "link": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss"
+  },
+  {
+    "id": "3a7b6dcb287e",
+    "source": "Al Jazeera",
+    "date": "2026-12-14T09:06",
+    "headline": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+    "excerpt": "Iran’s IRGC said it launched drones and missiles at a US communications control centre at Kuwait’s Ali al Salem air base",
+    "category": "Missile/Drone",
+    "location": "Iran",
+    "addedAt": "2026-12-14T10:34:49.846102+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss"
+  },
+  {
+    "id": "a518a17f68ec",
+    "source": "Al Jazeera",
+    "date": "2026-12-14T09:02",
+    "headline": "Serbia bolsters security at military facilities following deadly blast",
+    "excerpt": "Officials are investigating what caused the explosion at an arms factory and have not ruled out sabotage.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-14T10:34:49.846130+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss"
+  },
+  {
+    "id": "fd8e9b25bf97",
+    "source": "Al Jazeera",
+    "date": "2026-12-14T08:44",
+    "headline": "Can you guess how oil, gold and the dollar moved in 2026?",
+    "excerpt": "Economists predicted cheap oil, cooling inflation and rate cuts, but the US-Israel war on Iran delivered the opposite.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-12-14T10:34:49.846156+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss"
+  },
+  {
+    "id": "2825cc3c221c",
+    "source": "Al Jazeera",
+    "date": "2026-12-14T08:34",
+    "headline": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
+    "excerpt": "Settlers are attacking Palestinian graves and cemeteries in the occupied West Bank.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-14T10:34:49.846191+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss"
+  },
+  {
+    "id": "f332f807a316",
+    "source": "Al Jazeera",
+    "date": "2026-12-14T07:32",
+    "headline": "Is the Trump administration abandoning Lebanon?",
+    "excerpt": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.",
+    "category": "Other",
+    "location": "Lebanon",
+    "addedAt": "2026-12-14T10:34:49.846218+00:00",
+    "link": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss"
+  },
+  {
+    "id": "1c2b690c4c9f",
+    "source": "Al Jazeera",
+    "date": "2026-12-14T06:54",
+    "headline": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst",
+    "excerpt": "BCCI sets out media guidelines for players and officials after Gautam Gambhir&#039;s attack on critics at news conference.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-14T10:34:49.846258+00:00",
+    "link": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss"
+  },
+  {
+    "id": "6bc433b19924",
+    "source": "Al Jazeera",
+    "date": "2026-12-14T05:35",
+    "headline": "Iran claims drone attack on Kuwaiti airbase",
+    "excerpt": "Kuwait&#039;s Foreign Ministry condemns &#039;repeated, criminal Iranian attacks&#039; on the country.",
+    "category": "Missile/Drone",
+    "location": "Iran",
+    "addedAt": "2026-12-14T10:34:49.846271+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss"
+  },
+  {
     "id": "bc09702609cd",
     "source": "Al Jazeera",
     "date": "2026-12-13T22:00",
@@ -5377,126 +5498,5 @@
     "location": "Qatar",
     "addedAt": "2026-11-20T10:33:27.588765+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/20/searching-for-the-next-messi-at-the-under-17-world-cup?traffic_source=rss"
-  },
-  {
-    "id": "8191755f7c3c",
-    "source": "Al Jazeera",
-    "date": "2026-11-20T09:54",
-    "headline": "Russia unleashes retaliatory barrage on Kyiv bridges",
-    "excerpt": "The attack follows Putin&#039;s pledge of &#039;painful&#039; response to Ukraine&#039;s attack on symbolic Crimean bridge.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-20T10:33:27.588804+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/20/russia-unleashes-retaliatory-barrage-on-kyiv-bridges?traffic_source=rss"
-  },
-  {
-    "id": "6a1f41f88f19",
-    "source": "Al Jazeera",
-    "date": "2026-11-20T08:56",
-    "headline": "Russia’s day-long attack on Kyiv damages embassies",
-    "excerpt": "Russia’s day-long attack on Kyiv damages embassies",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-20T10:33:27.588834+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/20/russias-day-long-attack-on-kyiv-damages-embassies?traffic_source=rss"
-  },
-  {
-    "id": "f146462cbd1c",
-    "source": "Al Jazeera",
-    "date": "2026-11-20T06:20",
-    "headline": "‘We don’t want our future decided by the military’: Young Germans protest",
-    "excerpt": "Ahead of Friday&#039;s nationwide rallies, German teenagers explain why they are resisting conscription.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-20T10:33:27.588867+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/20/we-dont-want-our-future-decided-by-the-military-young-germans-protest?traffic_source=rss"
-  },
-  {
-    "id": "f36b5e3afb8f",
-    "source": "Al Jazeera",
-    "date": "2026-11-20T06:03",
-    "headline": "US maritime agency warned Iran blockade was adding to rising Gulf premiums",
-    "excerpt": "US Maritime Administration acknowledged naval blockade&#039;s impact on insurance premiums and cargo capacity, memo shows.",
-    "category": "Naval",
-    "location": "Iran",
-    "addedAt": "2026-11-20T10:33:27.588887+00:00",
-    "link": "https://www.aljazeera.com/economy/2026/11/20/us-maritime-agency-warned-iran-blockade-was-adding-to-rising-gulf-premiums?traffic_source=rss"
-  },
-  {
-    "id": "4bc74e514c8f",
-    "source": "Al Jazeera",
-    "date": "2026-11-20T05:01",
-    "headline": "Gaza Civil Defence struggles to rescue lives as vehicles break down",
-    "excerpt": "More than 85 percent of Gaza Civil Defence vehicles are out of service as crews struggle to reach trapped people.",
-    "category": "Other",
-    "location": "Gaza",
-    "addedAt": "2026-11-20T10:33:27.588914+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/20/gaza-civil-defence-struggles-to-rescue-lives-as-vehicles-fall-into-disrepair?traffic_source=rss"
-  },
-  {
-    "id": "021503b65d22",
-    "source": "Al Jazeera",
-    "date": "2026-11-20T05:00",
-    "headline": "Contaminated petrol leaves Yemeni drivers struggling to make ends meet",
-    "excerpt": "Drivers in Houthi-controlled areas face rising fuel prices and costly repairs as contaminated petrol damages their cars.",
-    "category": "Other",
-    "location": "Yemen",
-    "addedAt": "2026-11-20T10:33:27.588938+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/20/contaminated-petrol-leaves-yemeni-drivers-struggling-to-make-ends-meet?traffic_source=rss"
-  },
-  {
-    "id": "4bf256e181f5",
-    "source": "Al Jazeera",
-    "date": "2026-11-20T00:31",
-    "headline": "Haiti police say 34 gang members killed in capital raid",
-    "excerpt": "Haitian police say at least 34 gang members were killed in an operation in the capital city of Port-au-Prince.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-11-20T02:40:03.458566+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/20/haiti-police-say-34-gang-members-killed-in-capital-raid?traffic_source=rss"
-  },
-  {
-    "id": "5ecedd568b80",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T23:58",
-    "headline": "Iran war live: Houthis escalate attacks on Saudi capital",
-    "excerpt": "Houthi missile fire has rocked Riyadh&#039;s financial centre as the Iran war leaves &#039;lasting marks&#039; on global energy.",
-    "category": "Missile/Drone",
-    "location": "Iran",
-    "addedAt": "2026-11-20T02:40:03.458603+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/19/iran-war-live-houthis-escalate-attacks-on-saudi-capital?traffic_source=rss"
-  },
-  {
-    "id": "2bd91c1fd093",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T23:09",
-    "headline": "Six killed in suspected gas explosion at Georgia apartment building",
-    "excerpt": "Georgian Interior Minister Sulkhan Tamazashvili said rescuers had recovered six bodies from the wreckage.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-11-20T02:40:03.458639+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/19/six-killed-in-suspected-gas-explosion-at-georgia-apartment-building?traffic_source=rss"
-  },
-  {
-    "id": "9c4ca1cb737d",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T22:58",
-    "headline": "Mosque torched in Israel sparks political backlash against Netanyahu",
-    "excerpt": "A mosque in al-Dahi, a Palestinian Arab village in northern Israel, was set on fire in a suspected arson attack.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-20T02:40:03.458674+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/19/aje-onl-nf_mosque-torched-in-israel-sparks-political-backlash-191126?traffic_source=rss"
-  },
-  {
-    "id": "27ec134aaaa6",
-    "source": "Al Jazeera",
-    "date": "2026-11-19T21:39",
-    "headline": "Haiti police say at least 34 suspected gang members killed in raid",
-    "excerpt": "Police say the raid targeted the Martissant area, located on a key route out of Port-au-Prince held by gangs since 2021.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-11-20T02:40:03.458704+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/19/haiti-police-say-at-least-34-suspected-gang-members-killed-in-raid?traffic_source=rss"
   }
 ]
