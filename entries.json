@@ -1,5 +1,82 @@
 [
   {
+    "id": "d5cee5fe5948",
+    "source": "Al Jazeera",
+    "date": "2026-12-17T20:11",
+    "headline": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
+    "excerpt": "Cristiano Ronaldo has come under fire after a viral video showed him appearing to mock a stadium steward in Saudi Arabia",
+    "category": "Other",
+    "location": "Saudi Arabia",
+    "addedAt": "2026-12-17T20:30:04.303465+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss"
+  },
+  {
+    "id": "20e3bfeca643",
+    "source": "Al Jazeera",
+    "date": "2026-12-17T19:44",
+    "headline": "Iran attacks most tankers in single day since start of war",
+    "excerpt": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-12-17T20:30:04.303496+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss"
+  },
+  {
+    "id": "e184d9c10203",
+    "source": "Al Jazeera",
+    "date": "2026-12-17T19:22",
+    "headline": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+    "excerpt": "Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-17T20:30:04.303517+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss"
+  },
+  {
+    "id": "fa93acc30c40",
+    "source": "Al Jazeera",
+    "date": "2026-12-17T18:17",
+    "headline": "Qatar grant aims to ease Gaza’s fuel crisis",
+    "excerpt": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-17T20:30:04.303539+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss"
+  },
+  {
+    "id": "2761433c44bc",
+    "source": "Al Jazeera",
+    "date": "2026-12-17T18:07",
+    "headline": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+    "excerpt": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
+    "category": "Airstrike",
+    "location": "Iran",
+    "addedAt": "2026-12-17T20:30:04.303552+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss"
+  },
+  {
+    "id": "aa65a13a1c4c",
+    "source": "Al Jazeera",
+    "date": "2026-12-17T17:37",
+    "headline": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+    "excerpt": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+    "category": "Casualties",
+    "location": "Israel",
+    "addedAt": "2026-12-17T20:30:04.303568+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss"
+  },
+  {
+    "id": "ef5ac51b6b4d",
+    "source": "Al Jazeera",
+    "date": "2026-12-17T16:42",
+    "headline": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+    "excerpt": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-17T20:30:04.303588+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss"
+  },
+  {
     "id": "b257650460aa",
     "source": "Al Jazeera",
     "date": "2026-12-17T15:43",
@@ -5421,82 +5498,5 @@
     "location": "Unknown",
     "addedAt": "2026-11-23T12:02:59.422243+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/zelenskyy-says-ukraine-behind-attacks-on-russian-ships-near-libya?traffic_source=rss"
-  },
-  {
-    "id": "97c9bd760d9a",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T09:30",
-    "headline": "‘Environmental crimes’: Israel blamed for toxic pollution in 99% of Gaza",
-    "excerpt": "A new report by UK-based charity Oxfam shows how Israel’s destruction of Gaza has created a ‘toxic wasteland&#039;.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-23T12:02:59.422272+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/23/environmental-crimes-israel-blamed-for-toxic-pollution-in-99-of-gaza?traffic_source=rss"
-  },
-  {
-    "id": "59dd2f19f5f8",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T07:37",
-    "headline": "Zelenskyy says Ukraine was behind drone attacks on Russian ships off Libya",
-    "excerpt": "President Zelenskyy says Ukrainian forces sank the Russian warship Merkury in an &quot;exemplary&quot; sea drone operation.",
-    "category": "Missile/Drone",
-    "location": "Unknown",
-    "addedAt": "2026-11-23T12:02:59.422288+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/23/zelenskyy-says-ukraine-behind-drone-attacks-on-russian-ships-near-libya?traffic_source=rss"
-  },
-  {
-    "id": "989ac9d36687",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T01:51",
-    "headline": "Libya’s military says ‘fully prepared’ after Benghazi attacks",
-    "excerpt": "Libyan military says Benghazi port is ‘under control’ and it is ‘fully prepared’ to respond to threats.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-23T02:48:45.644083+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/libyas-military-says-fully-prepared-after-benghazi-attacks?traffic_source=rss"
-  },
-  {
-    "id": "47a744749f03",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T01:43",
-    "headline": "Israeli forces continue house demolitions in southern Lebanon",
-    "excerpt": "Israeli forces continue house demolitions in southern Lebanon",
-    "category": "Movement",
-    "location": "Israel",
-    "addedAt": "2026-11-23T02:48:45.644127+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/israeli-forces-continue-house-demolitions-in-southern-lebanon?traffic_source=rss"
-  },
-  {
-    "id": "bac7eb8b4ad7",
-    "source": "Al Jazeera",
-    "date": "2026-11-22T23:59",
-    "headline": "Iran war live: Tankers set ablaze in Hormuz as IRGC warns of unrest threat",
-    "excerpt": "Iran&#039;s navy claims tankers contravening its rules were set ablaze, while the IRGC said &#039;enemies&#039; sought to stoke unrest.",
-    "category": "Naval",
-    "location": "Iran",
-    "addedAt": "2026-11-23T02:48:45.644159+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/22/iran-war-live-tankers-set-ablaze-in-hormuz-as-irgc-warns-of-unrest-threat?traffic_source=rss"
-  },
-  {
-    "id": "7c6f2efeb402",
-    "source": "Al Jazeera",
-    "date": "2026-11-22T22:01",
-    "headline": "Second ship targeted in series of naval drone attacks off Libyan coast",
-    "excerpt": "A second attack has been reported on a commercial vessel flying a Maltese flag off Benghazi.",
-    "category": "Missile/Drone",
-    "location": "Unknown",
-    "addedAt": "2026-11-23T02:48:45.644186+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/22/second-ship-targeted-in-series-of-naval-drone-attacks-off-libyan-coast?traffic_source=rss"
-  },
-  {
-    "id": "a3ce6d17dbd5",
-    "source": "Al Jazeera",
-    "date": "2026-11-22T18:12",
-    "headline": "Civilians killed in RSF drone strikes in Sudan",
-    "excerpt": "Several civilians have been killed and several buildings damaged in drone strikes by Sudan’s Rapid Support Forces.",
-    "category": "Missile/Drone",
-    "location": "Unknown",
-    "addedAt": "2026-11-22T22:07:34.775053+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/22/civilians-killed-in-rsf-drone-strikes-in-sudan?traffic_source=rss"
   }
 ]
