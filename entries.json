@@ -1,5 +1,49 @@
 [
   {
+    "id": "ee4959c75acd",
+    "source": "Al Jazeera",
+    "date": "2026-12-17T22:31",
+    "headline": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+    "excerpt": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+    "category": "Casualties",
+    "location": "Israel",
+    "addedAt": "2026-12-17T23:50:29.543282+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss"
+  },
+  {
+    "id": "4abdff72e27a",
+    "source": "Al Jazeera",
+    "date": "2026-12-17T20:39",
+    "headline": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+    "excerpt": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+    "category": "Casualties",
+    "location": "Israel",
+    "addedAt": "2026-12-17T23:50:29.543319+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss"
+  },
+  {
+    "id": "658fd5dffdc4",
+    "source": "Al Jazeera",
+    "date": "2026-12-17T20:27",
+    "headline": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+    "excerpt": "Amnesty International&#039;s report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+    "category": "Movement",
+    "location": "Unknown",
+    "addedAt": "2026-12-17T23:50:29.543364+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss"
+  },
+  {
+    "id": "bd1ff6b6aba6",
+    "source": "Al Jazeera",
+    "date": "2026-12-17T20:20",
+    "headline": "Iranian FM visits western Africa to build trade and security relations",
+    "excerpt": "Sahel region countries are changing their alliances with Western powers.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-12-17T23:50:29.543397+00:00",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss"
+  },
+  {
     "id": "d5cee5fe5948",
     "source": "Al Jazeera",
     "date": "2026-12-17T20:11",
@@ -5454,49 +5498,5 @@
     "location": "Unknown",
     "addedAt": "2026-11-23T12:02:59.422155+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/23/why-is-bangladeshs-grameen-bank-under-attack?traffic_source=rss"
-  },
-  {
-    "id": "deea4e7dbcc7",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T10:20",
-    "headline": "Occupied West Bank ‘military zones’ become de facto Israeli settler land",
-    "excerpt": "Closed military zones in the occupied West Bank are being seized by settlers as staging posts for pogroms.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-23T12:02:59.422178+00:00",
-    "link": "https://www.aljazeera.com/features/2026/11/23/military-zones-in-occupied-west-bank-become-israeli-settler-outpost-lands?traffic_source=rss"
-  },
-  {
-    "id": "9444783bb9fb",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T09:34",
-    "headline": "At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks",
-    "excerpt": "Mulitple strikes unleashed days after Putin promises a ‘painful’ response to Ukrainian attacks.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-11-23T12:02:59.422198+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/23/death-toll-rises-after-deadly-russian-attacks-on-ukraine?traffic_source=rss"
-  },
-  {
-    "id": "f1e3e905ae3e",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T09:33",
-    "headline": "Gaza turned into ‘toxic wasteland’ by Israel’s war, says new report",
-    "excerpt": "Gaza turned into ‘toxic wasteland’ by Israel’s war, says new report",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-23T12:02:59.422221+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/gaza-turned-into-toxic-wasteland-by-israels-war-says-new-report?traffic_source=rss"
-  },
-  {
-    "id": "fa5f653db69a",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T09:33",
-    "headline": "Zelenskyy says Ukraine behind attacks on Russian ships near Libya",
-    "excerpt": "Ukrainian President Volodymyr Zelenskyy has claimed responsibility for an attack that sank the Russian ship ‘Merkury’.",
-    "category": "Naval",
-    "location": "Unknown",
-    "addedAt": "2026-11-23T12:02:59.422243+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/zelenskyy-says-ukraine-behind-attacks-on-russian-ships-near-libya?traffic_source=rss"
   }
 ]
