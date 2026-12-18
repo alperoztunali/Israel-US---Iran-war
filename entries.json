@@ -1,5 +1,93 @@
 [
   {
+    "id": "cfa62588db12",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T20:47",
+    "headline": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+    "excerpt": "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-18T21:00:05.799321+00:00",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss"
+  },
+  {
+    "id": "dba03074f3c5",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T20:06",
+    "headline": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+    "excerpt": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
+    "category": "Movement",
+    "location": "Israel",
+    "addedAt": "2026-12-18T21:00:05.799359+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss"
+  },
+  {
+    "id": "7138de0b7f49",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T20:06",
+    "headline": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+    "excerpt": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+    "category": "Movement",
+    "location": "Israel",
+    "addedAt": "2026-12-18T21:00:05.799382+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss"
+  },
+  {
+    "id": "b33f0066564b",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T18:50",
+    "headline": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+    "excerpt": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
+    "category": "Diplomatic",
+    "location": "Unknown",
+    "addedAt": "2026-12-18T21:00:05.799412+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss"
+  },
+  {
+    "id": "b7a93c2ef2f4",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T18:46",
+    "headline": "Protesters rally outside Israeli Embassy in Kathmandu",
+    "excerpt": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
+    "category": "Casualties",
+    "location": "Israel",
+    "addedAt": "2026-12-18T21:00:05.799429+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss"
+  },
+  {
+    "id": "b19b6d584cde",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T18:45",
+    "headline": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+    "excerpt": "Special envoy to Iraq and Syria says US seeks to &#039;encourage, assist and usher, not to control&#039; Iraqi government.",
+    "category": "Diplomatic",
+    "location": "Syria",
+    "addedAt": "2026-12-18T21:00:05.799457+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss"
+  },
+  {
+    "id": "6a2d113cae1f",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T18:23",
+    "headline": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+    "excerpt": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
+    "category": "Movement",
+    "location": "Israel",
+    "addedAt": "2026-12-18T21:00:05.799478+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss"
+  },
+  {
+    "id": "f8b7b444aaa6",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T17:38",
+    "headline": "Jerusalem Daily: Gaza baby dies from extreme cold",
+    "excerpt": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-18T21:00:05.799506+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss"
+  },
+  {
     "id": "937bf4133771",
     "source": "Al Jazeera",
     "date": "2026-12-18T16:35",
@@ -5410,93 +5498,5 @@
     "location": "Iran",
     "addedAt": "2026-11-25T03:40:52.788649+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/25/poll-finds-us-voters-want-government-to-end-iran-war-regardless-of-terms?traffic_source=rss"
-  },
-  {
-    "id": "29d23790ea25",
-    "source": "Al Jazeera",
-    "date": "2026-11-25T00:00",
-    "headline": "Iran war live: Saudi-led coalition strikes Yemen’s Hodeidah port",
-    "excerpt": "The Saudi coalition says its forces targeted operational capabilities at Hodeidah port and hit sites in northern Yemen.",
-    "category": "Movement",
-    "location": "Iran",
-    "addedAt": "2026-11-25T03:40:52.788670+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/25/iran-war-live-houthis-threaten-saudi-ports-over-coalitions-hodeidah-order?traffic_source=rss"
-  },
-  {
-    "id": "7d7b5125af28",
-    "source": "Al Jazeera",
-    "date": "2026-11-24T21:14",
-    "headline": "Russian jets spark air raid alert in South Korea",
-    "excerpt": "South Korea’s residents were urged to seek shelter as Russian military jets approached its airspace on Tuesday.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-11-25T03:40:52.788693+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/24/aje-onl-nf_russian-jets-spark-air-raid-alert-in-south-korea-241126?traffic_source=rss"
-  },
-  {
-    "id": "179af7533673",
-    "source": "Al Jazeera",
-    "date": "2026-11-24T19:52",
-    "headline": "Turkish military helicopter crash kills five in western Turkiye",
-    "excerpt": "The Defence Ministry did not elaborate on the cause of the crash, days after another deadly army helicopter accident.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-11-24T20:21:37.262667+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/24/turkish-military-helicopter-crash-kills-five-in-western-turkiye?traffic_source=rss"
-  },
-  {
-    "id": "df37fafa5e07",
-    "source": "Al Jazeera",
-    "date": "2026-11-24T19:22",
-    "headline": "Putin says retaliation ‘inevitable’ after Ukraine hit Russian oil plants",
-    "excerpt": "Ukrainian attacks subsided after Trump&#039;s mid-October declaration of an energy ceasefire, but picked up again afterwards.",
-    "category": "Diplomatic",
-    "location": "Unknown",
-    "addedAt": "2026-11-24T20:21:37.262715+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/24/putin-says-kyiv-hit-russian-oil-plants-despite-trump-plea-vows-retaliation?traffic_source=rss"
-  },
-  {
-    "id": "8bc17bc1dcbf",
-    "source": "Al Jazeera",
-    "date": "2026-11-24T19:02",
-    "headline": "Israel’s Ben-Gvir accused of seeking ‘religious war’ over mosque raids",
-    "excerpt": "Israeli police have confiscated mosque loudspeakers as far-right lawmakers push legislation to restrict call to prayer.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-24T20:21:37.262745+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/24/israels-ben-gvir-accused-of-seeking-religious-war-over-mosque-raids?traffic_source=rss"
-  },
-  {
-    "id": "0e77b20dd373",
-    "source": "Al Jazeera",
-    "date": "2026-11-24T18:47",
-    "headline": "Global landmine casualties hit a five-year high, driven by Myanmar, Syria",
-    "excerpt": "Landmine monitor found 84 percent of deaths caused by landmines were in Southeast Asia.",
-    "category": "Casualties",
-    "location": "Syria",
-    "addedAt": "2026-11-24T20:21:37.262760+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/24/global-landmine-casualties-hit-a-five-year-high-driven-by-myanmar-syria?traffic_source=rss"
-  },
-  {
-    "id": "163412900e09",
-    "source": "Al Jazeera",
-    "date": "2026-11-24T18:20",
-    "headline": "Senior Hamas security official killed in Israeli drone strikes",
-    "excerpt": "A senior Hamas security official has been killed in a series of Israeli strikes across Gaza",
-    "category": "Missile/Drone",
-    "location": "Israel",
-    "addedAt": "2026-11-24T20:21:37.262773+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/24/senior-hamas-security-official-killed-in-israeli-drone-strikes?traffic_source=rss"
-  },
-  {
-    "id": "9bcb7e4d1d0f",
-    "source": "Al Jazeera",
-    "date": "2026-11-24T18:00",
-    "headline": "Colombia at a Crossroads: Searching for peace amid conflict",
-    "excerpt": "A decade after Colombia&#039;s peace accords, former FARC fighter and artist honours killed signatories with a mural.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-11-24T20:21:37.262794+00:00",
-    "link": "https://www.aljazeera.com/video/witness/2026/11/24/colombia-at-a-crossroads-searching-for-peace-amid-conflict?traffic_source=rss"
   }
 ]
