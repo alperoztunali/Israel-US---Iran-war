@@ -1,5 +1,104 @@
 [
   {
+    "id": "3f5445fee63a",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T10:56",
+    "headline": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+    "excerpt": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+    "category": "Movement",
+    "location": "Iraq",
+    "addedAt": "2026-12-18T11:01:33.157828+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss"
+  },
+  {
+    "id": "a923854964de",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T10:35",
+    "headline": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+    "excerpt": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-12-18T11:01:33.157854+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss"
+  },
+  {
+    "id": "fb677a0517e5",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T10:34",
+    "headline": "Ukraine strikes key bridge that connects Russia with Crimea",
+    "excerpt": "Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-18T11:01:33.157872+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
+  },
+  {
+    "id": "ef8cb8b2744c",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T09:12",
+    "headline": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
+    "excerpt": "The former PM bears responsibility for &#039;rampant&#039; post-election violence, says the new government.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-18T11:01:33.157891+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss"
+  },
+  {
+    "id": "9479335b6879",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T07:57",
+    "headline": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+    "excerpt": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
+    "category": "Other",
+    "location": "Tehran",
+    "addedAt": "2026-12-18T11:01:33.157910+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss"
+  },
+  {
+    "id": "6f1373b6504c",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T07:49",
+    "headline": "UN envoys demand accountability over Israeli killing of peacekeepers",
+    "excerpt": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
+    "category": "Casualties",
+    "location": "Israel",
+    "addedAt": "2026-12-18T11:01:33.157926+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss"
+  },
+  {
+    "id": "6fc2928db797",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T07:31",
+    "headline": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
+    "excerpt": "Los Blancos joined Barcelona, Atletico Madrid and defending champions Real Sociedad in the last 16 of the Spanish Cup.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-18T11:01:33.157950+00:00",
+    "link": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss"
+  },
+  {
+    "id": "f6e1fbe8a5af",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T07:30",
+    "headline": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+    "excerpt": "Experts anticipate Israel&#039;s new government may show greater willingness to advance the stalled Gaza peace plan.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-18T11:01:33.157985+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss"
+  },
+  {
+    "id": "fcaddd12c02e",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T07:23",
+    "headline": "US military strike on boat in the Caribbean kills three people",
+    "excerpt": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-18T11:01:33.158002+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss"
+  },
+  {
     "id": "7960fc3808cf",
     "source": "Al Jazeera",
     "date": "2026-12-18T03:53",
@@ -5399,104 +5498,5 @@
     "location": "Saudi Arabia",
     "addedAt": "2026-11-24T20:21:42.271159+00:00",
     "link": "https://www.arabnews.com/corporate-and-sponsored-content/lulu-offers-massive-savings-in-super-friday-campaign-3013909"
-  },
-  {
-    "id": "6fda1732c767",
-    "source": "Arab News",
-    "date": "2026-11-24T18:33",
-    "headline": "Quinones and Reijnders excel as Al-Qadsiah brush aside Shabab Al-Ahli",
-    "excerpt": "RIYADH: After five matches, Al-Qadsiah remain one of two teams in the 2026/27 AFC Champions League Elite to maintain an undefeated record. Draws against Pakhtakor and Al-Sadd may have stalled their start to the competition, but the Eastern Province club have bounced back in stellar fashion, followin",
-    "category": "Other",
-    "location": "Riyadh",
-    "addedAt": "2026-11-24T20:21:42.271192+00:00",
-    "link": "https://www.arabnews.com/football/quinones-and-reijnders-excel-as-al-qadsiah-brush-aside-shabab-al-ahli-3013900"
-  },
-  {
-    "id": "6db0a35b0d92",
-    "source": "Arab News",
-    "date": "2026-11-24T18:22",
-    "headline": "Doughty to Asharq Al-Awsat: Houthi escalation prompted broad punitive measures",
-    "excerpt": "LONDON: British Minister of State for the Middle East Stephen Doughty stressed that the sanctions imposed by his country on Tuesday against the Houthi group are a \"very significant step\" in confronting the group's escalation of attacks inside Yemen and against neighboring countries. He expressed con",
-    "category": "Diplomatic",
-    "location": "Yemen",
-    "addedAt": "2026-11-24T20:21:42.271216+00:00",
-    "link": "https://www.arabnews.com/middle-east/doughty-to-asharq-al-awsat-houthi-escalation-prompted-broad-punitive-measures-3013906"
-  },
-  {
-    "id": "f32c63790d5b",
-    "source": "Arab News",
-    "date": "2026-11-24T18:19",
-    "headline": "Israeli defense minister says Iran developing chemical weapons: local media",
-    "excerpt": "Israeli Defense Minister Israel Katz announced that Iran is allegedly developing chemical weapons. He pledged that Israel would not allow Iran to achieve such capabilities.",
-    "category": "Statement",
-    "location": "Iran",
-    "addedAt": "2026-11-24T20:21:42.271237+00:00",
-    "link": "https://www.arabnews.com/middle-east/israeli-defense-minister-says-iran-developing-chemical-weapons-local-media-3013904"
-  },
-  {
-    "id": "38499ab9b90d",
-    "source": "Al Jazeera",
-    "date": "2026-11-24T07:36",
-    "headline": "Why has Yemen’s offensive against the Houthis in al-Bayda stalled?",
-    "excerpt": "Government forces made early gains in September, but Houthi fighting on multiple fronts has slowed the offensive.",
-    "category": "Movement",
-    "location": "Yemen",
-    "addedAt": "2026-11-24T09:40:46.337476+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/24/why-has-yemens-offensive-against-the-houthis-in-al-bayda-stalled?traffic_source=rss"
-  },
-  {
-    "id": "9017e960e118",
-    "source": "Al Jazeera",
-    "date": "2026-11-24T04:49",
-    "headline": "Car bomb strikes governor’s office in Meta, Colombia",
-    "excerpt": "A car bomb exploded in the city of Villavicencio in Colombia’s Meta Department.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-11-24T09:40:46.337520+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/24/car-bomb-strikes-governors-office-in-meta-colombia?traffic_source=rss"
-  },
-  {
-    "id": "ef41f211b3c7",
-    "source": "Al Jazeera",
-    "date": "2026-11-24T04:35",
-    "headline": "WHO chief visits Cuba as healthcare system deteriorates",
-    "excerpt": "Analysts say fuel shortages blamed on US sanctions are worsening the crisis.",
-    "category": "Diplomatic",
-    "location": "Unknown",
-    "addedAt": "2026-11-24T09:40:46.337558+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/24/who-chief-visits-cuba-as-healthcare-system-deteriorates?traffic_source=rss"
-  },
-  {
-    "id": "addd47b2d5a2",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T23:49",
-    "headline": "Drone attack on Colombia police base injures civilians, including infant",
-    "excerpt": "Far-right President De la Espriella steps up offensive as rebel groups strike back with drone strikes, roadside bombs.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-11-23T23:56:29.559242+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/23/drone-attack-on-colombia-police-base-injures-civilians-including-infant?traffic_source=rss"
-  },
-  {
-    "id": "df73480364c6",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T23:26",
-    "headline": "EU plans sports ban in sweeping new Russia sanctions proposal",
-    "excerpt": "Proposed sanctions aim to curb Russian crypto financing and &#039;propaganda&#039; in sports.",
-    "category": "Diplomatic",
-    "location": "Unknown",
-    "addedAt": "2026-11-23T23:56:29.559292+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/23/eu-plans-sports-ban-in-sweeping-new-russia-sanctions-proposal?traffic_source=rss"
-  },
-  {
-    "id": "ff8863586897",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T21:30",
-    "headline": "US escalates sanctions on Iran, targets ‘shadow banking’ networks",
-    "excerpt": "US Treasury sanctions over two dozen Iranian entities, citing efforts to disrupt Tehran&#039;s global financial activities.",
-    "category": "Diplomatic",
-    "location": "Tehran",
-    "addedAt": "2026-11-23T23:56:29.559330+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/23/us-escalates-sanctions-on-iran-targets-shadow-banking-networks?traffic_source=rss"
   }
 ]
