@@ -1,5 +1,82 @@
 [
   {
+    "id": "7960fc3808cf",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T03:53",
+    "headline": "Israelis block roads in violent anti-government protests",
+    "excerpt": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-18T04:47:43.977156+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss"
+  },
+  {
+    "id": "afd03597e06c",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T03:46",
+    "headline": "Cuba strengthens defences as US military pressure mounts",
+    "excerpt": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
+    "category": "Airstrike",
+    "location": "Unknown",
+    "addedAt": "2026-12-18T04:47:43.977191+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss"
+  },
+  {
+    "id": "840d3294e693",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T03:39",
+    "headline": "Romania says it foiled multiple Russian-linked sabotage attempts",
+    "excerpt": "The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites.",
+    "category": "Missile/Drone",
+    "location": "Oman",
+    "addedAt": "2026-12-18T04:47:43.977212+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss"
+  },
+  {
+    "id": "cdb4e1ce74be",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T01:28",
+    "headline": "Canada suggests Iran link to Toronto shootings, offers few details",
+    "excerpt": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+    "category": "Other",
+    "location": "Tehran",
+    "addedAt": "2026-12-18T04:47:43.977239+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss"
+  },
+  {
+    "id": "1f2cb23d72cc",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T00:07",
+    "headline": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+    "excerpt": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+    "category": "Diplomatic",
+    "location": "Gaza",
+    "addedAt": "2026-12-18T04:47:43.977260+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
+  },
+  {
+    "id": "2266a71c5c27",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T00:00",
+    "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+    "excerpt": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-12-18T04:47:43.977280+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss"
+  },
+  {
+    "id": "3f5f423501d1",
+    "source": "Al Jazeera",
+    "date": "2026-12-17T23:28",
+    "headline": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+    "excerpt": "In an onstage interview, the Canadian leader warned it was possible to see &#039;urban centres and others being shut off&#039;.",
+    "category": "Statement",
+    "location": "Unknown",
+    "addedAt": "2026-12-18T04:47:43.977314+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss"
+  },
+  {
     "id": "ee4959c75acd",
     "source": "Al Jazeera",
     "date": "2026-12-17T22:31",
@@ -5421,82 +5498,5 @@
     "location": "Tehran",
     "addedAt": "2026-11-23T23:56:29.559330+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/23/us-escalates-sanctions-on-iran-targets-shadow-banking-networks?traffic_source=rss"
-  },
-  {
-    "id": "25b38c9b5bdf",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T21:19",
-    "headline": "Israel’s southern Syria incursion triggers fear and destruction",
-    "excerpt": "Families in Koya have been shot at, had their homes set on fire, and been forced to flee after Israeli incursions.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-23T23:56:29.559366+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/israels-southern-syria-incursion-triggers-fear-and-destruction?traffic_source=rss"
-  },
-  {
-    "id": "b141444a7064",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T20:41",
-    "headline": "Iran flogs singer Parastoo Ahmadi for performing without headscarf",
-    "excerpt": "Ahmadi and four production team members also face two-year bans on travel and artistic activity.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-23T23:56:29.559395+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/23/iran-flogs-singer-parastoo-ahmadi-for-performing-without-headscarf?traffic_source=rss"
-  },
-  {
-    "id": "ae83e280d666",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T20:26",
-    "headline": "Iran hits US bases and civilian sites in the Gulf after a lull",
-    "excerpt": "Tehran has ramped up attacks in recent days as the US naval blockade and sanctions campaign hurt the country.",
-    "category": "Naval",
-    "location": "Tehran",
-    "addedAt": "2026-11-23T23:56:29.559422+00:00",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/11/23/iran-hits-us-bases-and-civilian-sites-in-the-gulf-after-a-lull?traffic_source=rss"
-  },
-  {
-    "id": "0cc279f3a40e",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T19:20",
-    "headline": "Russia threatens ‘hostile’ Estonia with ‘open war’",
-    "excerpt": "Moscow accuses Tallinn of &#039;hostile actions&#039; citing border closure and claiming it is allowing Ukraine to launch attacks.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-23T23:56:29.559463+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/23/russia-threatens-hostile-estonia-with-open-war?traffic_source=rss"
-  },
-  {
-    "id": "f2bdbcfec42a",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T11:10",
-    "headline": "Ukraine claims drone strikes on Russian ships off Libya: What do we know?",
-    "excerpt": "A series of drone strikes on Russian vessels in Libyan and Finnish territories fuels fears of Ukraine war&#039;s spread.",
-    "category": "Missile/Drone",
-    "location": "Unknown",
-    "addedAt": "2026-11-23T12:02:59.422089+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/23/russian-ships-hit-by-drones-off-libya-coast-what-do-we-know?traffic_source=rss"
-  },
-  {
-    "id": "9b0c78f92e57",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T10:57",
-    "headline": "Lebanese families return to ruins after Israeli attacks in south",
-    "excerpt": "In southern Lebanon’s Nabatieh, displaced families have been returning to ruins and widespread destruction.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-23T12:02:59.422127+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/23/lebanese-families-return-to-ruins-after-israeli-attacks-in-south?traffic_source=rss"
-  },
-  {
-    "id": "28b80cb9b4c7",
-    "source": "Al Jazeera",
-    "date": "2026-11-23T10:22",
-    "headline": "Why is Bangladesh’s Grameen Bank under attack?",
-    "excerpt": "Leading financial institution has found itself at centre of tensions amid violence by Sheikh Hasina supporters.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-23T12:02:59.422155+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/23/why-is-bangladeshs-grameen-bank-under-attack?traffic_source=rss"
   }
 ]
