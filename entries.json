@@ -1,5 +1,60 @@
 [
   {
+    "id": "25d9179c02ff",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T19:28",
+    "headline": "Jerusalem’s Latin Patriarch visits Gaza City",
+    "excerpt": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-19T19:38:28.450510+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss"
+  },
+  {
+    "id": "9b65bc5ebf56",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T17:20",
+    "headline": "Gaza family mourns mother and daughter killed in Israeli strike",
+    "excerpt": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+    "category": "Casualties",
+    "location": "Israel",
+    "addedAt": "2026-12-19T19:38:28.450543+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss"
+  },
+  {
+    "id": "4d5bd949a03e",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T17:19",
+    "headline": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+    "excerpt": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+    "category": "Airstrike",
+    "location": "Yemen",
+    "addedAt": "2026-12-19T19:38:28.450559+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
+  },
+  {
+    "id": "0808380fcb18",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T16:46",
+    "headline": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+    "excerpt": "Protesters gathered at Israel’s London embassy to protest Israel&#039;s amended death penalty law.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-19T19:38:28.450583+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss"
+  },
+  {
+    "id": "ba64e81a8836",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T15:45",
+    "headline": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+    "excerpt": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+    "category": "Casualties",
+    "location": "Israel",
+    "addedAt": "2026-12-19T19:38:28.450597+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss"
+  },
+  {
     "id": "b5bf50c1a40c",
     "source": "Al Jazeera",
     "date": "2026-12-19T15:11",
@@ -5443,60 +5498,5 @@
     "location": "Qatar",
     "addedAt": "2026-11-26T04:48:39.362030+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/fifa-turns-to-influencers-to-promote-u17-world-cup?traffic_source=rss"
-  },
-  {
-    "id": "61f27add2746",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T02:03",
-    "headline": "Kim Jong Un says North Korea should widen deployment of tactical nukes",
-    "excerpt": "North Korean leader warns attempts to deny country&#039;s nuclear status will be seen as &quot;an open declaration of war&quot;.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-26T04:48:39.362071+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/26/kim-jong-un-says-north-korea-should-widen-deployment-of-tactical-nukes?traffic_source=rss"
-  },
-  {
-    "id": "75cd1781a052",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T01:39",
-    "headline": "Ukraine attacks Russian military base, says five planes struck",
-    "excerpt": "The Ukrainian General Staff says its forces struck an airbase in the Nizhny Novgorod region east of Moscow.",
-    "category": "Movement",
-    "location": "Unknown",
-    "addedAt": "2026-11-26T04:48:39.362109+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/26/ukraine-attacks-russian-military-base-says-five-planes-struck?traffic_source=rss"
-  },
-  {
-    "id": "aab356a9a153",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T01:08",
-    "headline": "Judges recommend prosecutors end corruption case against Netanyahu",
-    "excerpt": "Israeli judges have ruled there is little prospect Benjamin Netanyahu will be convicted of corruption.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-26T04:48:39.362137+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/judges-recommend-prosecutors-end-corruption-case-against-netanyahu?traffic_source=rss"
-  },
-  {
-    "id": "97eaddc964e9",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T00:51",
-    "headline": "ISIL blamed for multiple suicide attacks in Syria",
-    "excerpt": "ISIL suicide attack kills two in an assault on a security post in northeastern Syria.",
-    "category": "Other",
-    "location": "Syria",
-    "addedAt": "2026-11-26T04:48:39.362158+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/isil-blamed-for-multiple-suicide-attacks-in-syria?traffic_source=rss"
-  },
-  {
-    "id": "b52abb868864",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T00:41",
-    "headline": "Two Syrian security personnel killed in ISIL suicide attack",
-    "excerpt": "Syrian forces say the attack in northeastern Syria&#039;s city of Hasakah involved four assailants who were all killed.",
-    "category": "Casualties",
-    "location": "Syria",
-    "addedAt": "2026-11-26T04:48:39.362177+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/26/two-syrian-security-personnel-killed-in-isil-suicide-attack?traffic_source=rss"
   }
 ]
