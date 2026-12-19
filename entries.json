@@ -1,5 +1,27 @@
 [
   {
+    "id": "8c5e7cc8e5bd",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T04:06",
+    "headline": "Hezbollah supporters launch fireworks toward govt headquarters",
+    "excerpt": "Hezbollah supporters launch fireworks toward govt headquarters",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-19T05:38:13.720649+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss"
+  },
+  {
+    "id": "11aab468bed6",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T00:43",
+    "headline": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+    "excerpt": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
+    "category": "Airstrike",
+    "location": "Unknown",
+    "addedAt": "2026-12-19T05:38:13.720680+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss"
+  },
+  {
     "id": "6c3ab4e55129",
     "source": "Al Jazeera",
     "date": "2026-12-19T00:00",
@@ -5476,27 +5498,5 @@
     "location": "Unknown",
     "addedAt": "2026-11-25T22:48:41.905154+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/25/ecuador-and-us-review-joint-military-operations-official-says?traffic_source=rss"
-  },
-  {
-    "id": "654a20cbbe2f",
-    "source": "Al Jazeera",
-    "date": "2026-11-25T13:04",
-    "headline": "‘Second home’: Why Israel is celebrating Jensen Huang’s return to Nvidia",
-    "excerpt": "Israel&#039;s tech sector and economy have strong ties to chip giant Nvidia, which invests billions of dollars.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-25T13:33:16.625764+00:00",
-    "link": "https://www.aljazeera.com/features/2026/11/25/second-home-why-israel-is-celebrating-jensen-huangs-return-to-nvidia?traffic_source=rss"
-  },
-  {
-    "id": "c648ce8bfe8d",
-    "source": "Al Jazeera",
-    "date": "2026-11-25T12:19",
-    "headline": "Russian strikes on Ukraine cause power outages in five regions",
-    "excerpt": "A Ukrainian official says attacks on Zaporizhia and Dnipropetrovsk regions damaged a number of energy sites.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-25T13:33:16.625821+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/25/russian-strikes-on-ukraine-cause-power-outages-in-five-regions?traffic_source=rss"
   }
 ]
