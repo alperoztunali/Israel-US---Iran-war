@@ -1,5 +1,82 @@
 [
   {
+    "id": "6c3ab4e55129",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T00:00",
+    "headline": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+    "excerpt": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
+    "category": "Other",
+    "location": "Tehran",
+    "addedAt": "2026-12-19T00:20:57.158661+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss"
+  },
+  {
+    "id": "7c3974fb618b",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T23:55",
+    "headline": "Canada’s commitment to international law stops at Palestine",
+    "excerpt": "A new tribunal report lays bare the extent of Canadian complicity in Israel&#039;s crimes, past and present.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-19T00:20:57.158704+00:00",
+    "link": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss"
+  },
+  {
+    "id": "2e7363bf5bcf",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T23:24",
+    "headline": "Drones hit three ships off Romania, leaving one captain missing",
+    "excerpt": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+    "category": "Missile/Drone",
+    "location": "Oman",
+    "addedAt": "2026-12-19T00:20:57.158726+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
+  },
+  {
+    "id": "41474f391b67",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T22:59",
+    "headline": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+    "excerpt": "Mourners gathered at a Brooklyn funeral home to remember &quot;Jacky&quot; Liang Jie Cai, Chinese chef killed in a subway assault.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-19T00:20:57.158750+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss"
+  },
+  {
+    "id": "2699a7465a48",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T22:43",
+    "headline": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+    "excerpt": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+    "category": "Diplomatic",
+    "location": "Unknown",
+    "addedAt": "2026-12-19T00:20:57.158777+00:00",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss"
+  },
+  {
+    "id": "c25b20c4b77e",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T21:34",
+    "headline": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+    "excerpt": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.",
+    "category": "Movement",
+    "location": "Lebanon",
+    "addedAt": "2026-12-19T00:20:57.158798+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss"
+  },
+  {
+    "id": "67c630b235fc",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T21:29",
+    "headline": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+    "excerpt": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-19T00:20:57.158829+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss"
+  },
+  {
     "id": "cfa62588db12",
     "source": "Al Jazeera",
     "date": "2026-12-18T20:47",
@@ -5421,82 +5498,5 @@
     "location": "Unknown",
     "addedAt": "2026-11-25T13:33:16.625821+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/25/russian-strikes-on-ukraine-cause-power-outages-in-five-regions?traffic_source=rss"
-  },
-  {
-    "id": "a2eb5f091c1d",
-    "source": "Al Jazeera",
-    "date": "2026-11-25T11:58",
-    "headline": "Overnight RSF drone attacks kill 19 in Sudan",
-    "excerpt": "The attacks on Blue Nile state also wounded at least 20 people – in a drone war that is quickly escalating.",
-    "category": "Missile/Drone",
-    "location": "Unknown",
-    "addedAt": "2026-11-25T13:33:16.625847+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/25/overnight-rsf-drone-attacks-kill-19-in-sudan?traffic_source=rss"
-  },
-  {
-    "id": "f3ef02250a46",
-    "source": "Al Jazeera",
-    "date": "2026-11-25T11:50",
-    "headline": "Fire breaks out following drone strikes on a residential area in Al Damazin",
-    "excerpt": "Flames seen engulfing a house in Sudan’s Blue Nile state, following a large-scale drone strike carried out by the RSF.",
-    "category": "Missile/Drone",
-    "location": "Unknown",
-    "addedAt": "2026-11-25T13:33:16.625870+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/25/fire-breaks-out-following-drone-strikes-on-a-residential-area-in-al-damazin?traffic_source=rss"
-  },
-  {
-    "id": "4d2f95864488",
-    "source": "Al Jazeera",
-    "date": "2026-11-25T11:24",
-    "headline": "Israeli strike kills Hamas official, his wife and children",
-    "excerpt": "The air strike hit their Gaza apartment amid escalating Israeli attacks, the Interior Ministry says.",
-    "category": "Airstrike",
-    "location": "Israel",
-    "addedAt": "2026-11-25T13:33:16.625883+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/25/israeli-strike-kills-hamas-official-his-wife-and-children?traffic_source=rss"
-  },
-  {
-    "id": "7ff30d910cbc",
-    "source": "Al Jazeera",
-    "date": "2026-11-25T02:44",
-    "headline": "Pakistani astronaut launches into space aboard Chinese rocket",
-    "excerpt": "Pakistani astronaut Muhammad Zeeshan Ali has launched into space aboard a Chinese rocket.",
-    "category": "Missile/Drone",
-    "location": "Unknown",
-    "addedAt": "2026-11-25T03:40:52.788564+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/25/pakistani-astronaut-launches-into-space-aboard-chinese-rocket?traffic_source=rss"
-  },
-  {
-    "id": "1a1070263161",
-    "source": "Al Jazeera",
-    "date": "2026-11-25T01:30",
-    "headline": "Israel’s Eisenkot secures first coalition partner in bid to form government",
-    "excerpt": "The Yashar party says it agreed to sign a coalition pact with Israel&#039;s Our Home party, led by Avigdor Lieberman.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-25T03:40:52.788607+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/25/israels-eisenkot-secures-first-coalition-partner-in-bid-to-form-government?traffic_source=rss"
-  },
-  {
-    "id": "2942b19a6a63",
-    "source": "Al Jazeera",
-    "date": "2026-11-25T01:21",
-    "headline": "Iran whips singer Parastoo Ahmadi 74 times over YouTube concert",
-    "excerpt": "Iranian authorities have lashed singer Parastoo Ahmadi over a 2024 performance streamed live on YouTube.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-25T03:40:52.788629+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/25/iran-whips-singer-parastoo-ahmadi-74-times-over-youtube-concert?traffic_source=rss"
-  },
-  {
-    "id": "ccf31b9bca97",
-    "source": "Al Jazeera",
-    "date": "2026-11-25T01:14",
-    "headline": "Poll finds US voters want government to end Iran war regardless of terms",
-    "excerpt": "New survey finds that 55 percent of voters, including 80 percent of Democrats, want war brought to an end immediately.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-25T03:40:52.788649+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/25/poll-finds-us-voters-want-government-to-end-iran-war-regardless-of-terms?traffic_source=rss"
   }
 ]
