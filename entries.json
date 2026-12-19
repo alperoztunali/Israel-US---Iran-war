@@ -1,5 +1,71 @@
 [
   {
+    "id": "8fda5763f6ac",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T21:10",
+    "headline": "Three survivors rescued after US boat strike in Pacific",
+    "excerpt": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
+    "category": "Naval",
+    "location": "Unknown",
+    "addedAt": "2026-12-19T22:34:38.618058+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss"
+  },
+  {
+    "id": "1aad3b0fab6a",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T20:56",
+    "headline": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+    "excerpt": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-19T22:34:38.618134+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss"
+  },
+  {
+    "id": "210e4b2eea59",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T20:52",
+    "headline": "Israel imposes sweeping movement restrictions across West Bank",
+    "excerpt": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-19T22:34:38.618175+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss"
+  },
+  {
+    "id": "ef14b80fcb56",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T20:24",
+    "headline": "Spain’s rail operator hit by cyberattack, compromising personal data",
+    "excerpt": "Renfe hasn&#039;t confirmed how many customers have been affected but has asked website users to take precautions.",
+    "category": "Statement",
+    "location": "Unknown",
+    "addedAt": "2026-12-19T22:34:38.618223+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss"
+  },
+  {
+    "id": "82ebe4d822e2",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T20:02",
+    "headline": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+    "excerpt": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+    "category": "Casualties",
+    "location": "Yemen",
+    "addedAt": "2026-12-19T22:34:38.618254+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
+  },
+  {
+    "id": "d42d7c05068c",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T19:53",
+    "headline": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+    "excerpt": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-19T22:34:38.618294+00:00",
+    "link": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss"
+  },
+  {
     "id": "25d9179c02ff",
     "source": "Al Jazeera",
     "date": "2026-12-19T19:28",
@@ -5432,71 +5498,5 @@
     "location": "Qatar",
     "addedAt": "2026-11-26T14:52:04.873574+00:00",
     "link": "https://www.aljazeera.com/video/centre-stage/2026/11/26/are-we-ready-to-live-longer-centre-stage?traffic_source=rss"
-  },
-  {
-    "id": "41a3d0434330",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T13:23",
-    "headline": "Jordan Parliament debates ‘antiterror’ law after deadly Karak church attack",
-    "excerpt": "House votes to refer draft amendments to the 2006 Anti-Terrorism Law to its Legal Committee for review.",
-    "category": "Casualties",
-    "location": "Jordan",
-    "addedAt": "2026-11-26T14:52:04.873606+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/26/jordan-parliament-debates-antiterror-law-after-deadly-karak-church-attack?traffic_source=rss"
-  },
-  {
-    "id": "997350f18187",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T13:02",
-    "headline": "Film shows testimonies of international doctors amid Gaza genocide",
-    "excerpt": "A documentary shows footage from international doctors who bore witness to the collapse of the Gaza&#039;s medical system.",
-    "category": "Other",
-    "location": "Gaza",
-    "addedAt": "2026-11-26T14:52:04.873640+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/film-shows-testimonies-of-international-doctors-amid-gaza-genocide?traffic_source=rss"
-  },
-  {
-    "id": "bae4c39fbbda",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T12:31",
-    "headline": "FIFA says personal and business information stolen in cyberattack",
-    "excerpt": "No files from the abandoned FIFA Forward Enterprise project were accessed, according to media reports.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-26T14:52:04.873682+00:00",
-    "link": "https://www.aljazeera.com/sports/2026/11/26/fifa-says-personal-and-business-information-stolen-in-cyberattack?traffic_source=rss"
-  },
-  {
-    "id": "9a6037505e82",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T12:10",
-    "headline": "‘Symbolic’: Why did UK sanction Yemen’s Houthis amid attacks on Saudi?",
-    "excerpt": "UK sanctions Iran-backed group and its leaders, accusing them of undermining stability in the Middle East.",
-    "category": "Diplomatic",
-    "location": "Iran",
-    "addedAt": "2026-11-26T14:52:04.873715+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/26/symbolic-why-did-uk-sanction-yemens-houthis-amid-attacks-on-saudi?traffic_source=rss"
-  },
-  {
-    "id": "af7ebe7b3781",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T11:23",
-    "headline": "Iraq denies reports of troop movements towards Kurdish region",
-    "excerpt": "Government says there is &#039;no truth&#039; to media reports that Iraqi army units were moving towards the Kurdistan region.",
-    "category": "Other",
-    "location": "Iraq",
-    "addedAt": "2026-11-26T14:52:04.873756+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/26/iraq-denies-reports-of-troop-movements-towards-kurdish-region?traffic_source=rss"
-  },
-  {
-    "id": "1fed87505dd5",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T03:00",
-    "headline": "FIFA turns to influencers to promote U17 World Cup",
-    "excerpt": "FIFA has enlisted social media influencers to promote the Under-17 World Cup in Qatar.",
-    "category": "Other",
-    "location": "Qatar",
-    "addedAt": "2026-11-26T04:48:39.362030+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/fifa-turns-to-influencers-to-promote-u17-world-cup?traffic_source=rss"
   }
 ]
