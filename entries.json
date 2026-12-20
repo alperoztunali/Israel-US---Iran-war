@@ -1,5 +1,93 @@
 [
   {
+    "id": "bb9f52c66a9b",
+    "source": "Al Jazeera",
+    "date": "2026-12-20T01:12",
+    "headline": "Why are US servicemen leaving the military?",
+    "excerpt": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-12-20T01:27:56.375295+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss"
+  },
+  {
+    "id": "a846feac10d0",
+    "source": "Al Jazeera",
+    "date": "2026-12-20T01:00",
+    "headline": "Iraqi militias protest government disarmament order",
+    "excerpt": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+    "category": "Other",
+    "location": "Iraq",
+    "addedAt": "2026-12-20T01:27:56.375335+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss"
+  },
+  {
+    "id": "52d6bceef9e1",
+    "source": "Al Jazeera",
+    "date": "2026-12-20T00:54",
+    "headline": "Jordan to execute three men for deadly church attack, state media say",
+    "excerpt": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+    "category": "Casualties",
+    "location": "Jordan",
+    "addedAt": "2026-12-20T01:27:56.375356+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss"
+  },
+  {
+    "id": "02f26ccb0ad0",
+    "source": "Al Jazeera",
+    "date": "2026-12-20T00:05",
+    "headline": "Cuban president warns of ‘Hell on Earth’ if US invades",
+    "excerpt": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-20T01:27:56.375390+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
+  },
+  {
+    "id": "1a498bf03918",
+    "source": "Al Jazeera",
+    "date": "2026-12-20T00:04",
+    "headline": "Anti-govt protests erupt in Israel",
+    "excerpt": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-20T01:27:56.375426+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss"
+  },
+  {
+    "id": "5890a1ef0eb1",
+    "source": "Al Jazeera",
+    "date": "2026-12-20T00:00",
+    "headline": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+    "excerpt": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+    "category": "Casualties",
+    "location": "Tehran",
+    "addedAt": "2026-12-20T01:27:56.375449+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss"
+  },
+  {
+    "id": "6e2189e462dd",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T23:46",
+    "headline": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+    "excerpt": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-20T01:27:56.375473+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss"
+  },
+  {
+    "id": "ff9eeb8f32f3",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T23:44",
+    "headline": "Iran claims the US is arming dissidents. Is it true?",
+    "excerpt": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+    "category": "Statement",
+    "location": "Iran",
+    "addedAt": "2026-12-20T01:27:56.375504+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss"
+  },
+  {
     "id": "8fda5763f6ac",
     "source": "Al Jazeera",
     "date": "2026-12-19T21:10",
@@ -5410,93 +5498,5 @@
     "location": "Israel",
     "addedAt": "2026-11-26T23:37:02.558201+00:00",
     "link": "https://www.aljazeera.com/news/2026/11/26/why-are-winter-rains-forcing-palestinians-in-gaza-to-flee-again?traffic_source=rss"
-  },
-  {
-    "id": "9289c2fd74f2",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T19:09",
-    "headline": "Judge strikes down Trump’s latest restrictions on US birthright citizenship",
-    "excerpt": "After a Supreme Court ruling against it, the Trump administration had tried a narrower set of restrictions.",
-    "category": "Naval",
-    "location": "Unknown",
-    "addedAt": "2026-11-26T23:37:02.558228+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/26/judge-strikes-down-trumps-latest-restrictions-on-us-birthright-citizenship?traffic_source=rss"
-  },
-  {
-    "id": "47f3a950c21c",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T18:30",
-    "headline": "Kushner explains the ‘good thing’ about Gaza’s destruction",
-    "excerpt": "Jared Kushner says the “good thing” about Israel’s genocidal war on Gaza is that it can be built into “something new”.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-26T23:37:02.558252+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/kushner-explains-the-good-thing-about-gazas-destruction?traffic_source=rss"
-  },
-  {
-    "id": "2eaf792bb86b",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T18:07",
-    "headline": "Guinea-Bissau military leaders delay presidential election until 2028",
-    "excerpt": "Military leaders say presidential and legislative poll scheduled for December 6 will now take place in November 2028.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-26T23:37:02.558285+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years?traffic_source=rss"
-  },
-  {
-    "id": "733944387a38",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T17:38",
-    "headline": "Netanyahu’s corruption trial: Is it really all over?",
-    "excerpt": "Court recommendations put the Israeli leader&#039;s trial, political future and efforts to evade prosecution back in focus.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-26T23:37:02.558309+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/26/netanyahus-corruption-trial-is-it-really-all-over?traffic_source=rss"
-  },
-  {
-    "id": "7afefee91800",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T17:32",
-    "headline": "Syrian children continue learning amid the ruins of war in Idlib",
-    "excerpt": "Syria reopened a semi destroyed school in Idlib province",
-    "category": "Other",
-    "location": "Syria",
-    "addedAt": "2026-11-26T23:37:02.558326+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/26/syrian-children-continue-learning-amid-the-ruins-of-war-in-idlib?traffic_source=rss"
-  },
-  {
-    "id": "66df25678ac2",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T14:17",
-    "headline": "Can Trump continue with Iran war despite funding restrictions?",
-    "excerpt": "A Congress budget bill could serve as a pressure tactic on Trump to end the war but could also trigger a shutdown.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-26T14:52:04.873481+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/26/can-trump-continue-with-iran-war-despite-funding-restrictions?traffic_source=rss"
-  },
-  {
-    "id": "0a60ed661ed6",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T14:10",
-    "headline": "How an oil feud is deepening rift between Baghdad and Iraq’s Kurdish region",
-    "excerpt": "Prime Minister al-Zaidi&#039;s move to take control of border crossings and oilfields has drawn a sharp response from Erbil.",
-    "category": "Other",
-    "location": "Iraq",
-    "addedAt": "2026-11-26T14:52:04.873540+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/26/how-an-oil-feud-is-deepening-rift-between-baghdad-and-iraqs-kurdish-region?traffic_source=rss"
-  },
-  {
-    "id": "e4530b4ef0fa",
-    "source": "Al Jazeera",
-    "date": "2026-11-26T13:29",
-    "headline": "Are we ready to live longer? | Centre Stage",
-    "excerpt": "Dr Slim Slama of Qatar Foundation&#039;s WISH talks to Al Jazeera about the future of healthcare.",
-    "category": "Diplomatic",
-    "location": "Qatar",
-    "addedAt": "2026-11-26T14:52:04.873574+00:00",
-    "link": "https://www.aljazeera.com/video/centre-stage/2026/11/26/are-we-ready-to-live-longer-centre-stage?traffic_source=rss"
   }
 ]
