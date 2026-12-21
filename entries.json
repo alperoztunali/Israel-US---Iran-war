@@ -1,5 +1,93 @@
 [
   {
+    "id": "c7a4251a6207",
+    "source": "Al Jazeera",
+    "date": "2026-12-21T13:40",
+    "headline": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+    "excerpt": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+    "category": "Movement",
+    "location": "Unknown",
+    "addedAt": "2026-12-21T15:58:57.152325+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss"
+  },
+  {
+    "id": "ce3d7e06098c",
+    "source": "Al Jazeera",
+    "date": "2026-12-21T13:13",
+    "headline": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+    "excerpt": "Observers label Eisenkot&#039;s visit a photo op, but the stakes are high amid falling US support for Israel.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-21T15:58:57.152367+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss"
+  },
+  {
+    "id": "cd4553f17bc0",
+    "source": "Al Jazeera",
+    "date": "2026-12-21T12:12",
+    "headline": "French FM enters Gaza, calls on Israel to lift blockade",
+    "excerpt": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-21T15:58:57.152390+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss"
+  },
+  {
+    "id": "aa98b04a7c40",
+    "source": "Al Jazeera",
+    "date": "2026-12-21T12:12",
+    "headline": "North Korea’s growing nuclear and missile arsenal, visualised",
+    "excerpt": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-21T15:58:57.152410+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss"
+  },
+  {
+    "id": "8f06ca7b42f0",
+    "source": "Al Jazeera",
+    "date": "2026-12-21T11:59",
+    "headline": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+    "excerpt": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
+    "category": "Casualties",
+    "location": "Lebanon",
+    "addedAt": "2026-12-21T15:58:57.152424+00:00",
+    "link": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss"
+  },
+  {
+    "id": "af53cc1fad97",
+    "source": "Al Jazeera",
+    "date": "2026-12-21T10:51",
+    "headline": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+    "excerpt": "President&#039;s visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
+    "category": "Other",
+    "location": "Lebanon",
+    "addedAt": "2026-12-21T15:58:57.152452+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss"
+  },
+  {
+    "id": "fd1741e5a50a",
+    "source": "Al Jazeera",
+    "date": "2026-12-21T10:14",
+    "headline": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi",
+    "excerpt": "Arefeh Azimi, 13, was not wearing the mandatory headscarf when she ran onto the pitch during a football match.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-12-21T15:58:57.152474+00:00",
+    "link": "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss"
+  },
+  {
+    "id": "93a980e71e90",
+    "source": "Al Jazeera",
+    "date": "2026-12-21T10:11",
+    "headline": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
+    "excerpt": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
+    "category": "Casualties",
+    "location": "Uae",
+    "addedAt": "2026-12-21T15:58:57.152500+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss"
+  },
+  {
     "id": "ecacd3312551",
     "source": "Al Jazeera",
     "date": "2026-12-21T04:47",
@@ -5410,93 +5498,5 @@
     "location": "Unknown",
     "addedAt": "2026-11-28T21:45:21.621222+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss"
-  },
-  {
-    "id": "51e6ae54ddd5",
-    "source": "Al Jazeera",
-    "date": "2026-11-28T18:48",
-    "headline": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-    "excerpt": "Prime ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
-    "category": "Naval",
-    "location": "Israel",
-    "addedAt": "2026-11-28T21:45:21.621257+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss"
-  },
-  {
-    "id": "00629bec46dc",
-    "source": "Al Jazeera",
-    "date": "2026-11-28T18:27",
-    "headline": "US civil rights group challenges ICE subpoenas as attack on speech",
-    "excerpt": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-28T21:45:21.621290+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss"
-  },
-  {
-    "id": "5ac73e2600b1",
-    "source": "Al Jazeera",
-    "date": "2026-11-28T18:06",
-    "headline": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-    "excerpt": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-28T21:45:21.621320+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
-  },
-  {
-    "id": "1181c00597ec",
-    "source": "Al Jazeera",
-    "date": "2026-11-28T17:29",
-    "headline": "Dozens reported killed in series of Myanmar air attacks",
-    "excerpt": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-11-28T21:45:21.621337+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
-  },
-  {
-    "id": "dad3c7b92b45",
-    "source": "Al Jazeera",
-    "date": "2026-11-28T16:43",
-    "headline": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-    "excerpt": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-28T21:45:21.621365+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss"
-  },
-  {
-    "id": "80432ef168ee",
-    "source": "Al Jazeera",
-    "date": "2026-11-28T15:59",
-    "headline": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-    "excerpt": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-11-28T21:45:21.621386+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
-  },
-  {
-    "id": "7cf1d7cadda1",
-    "source": "Al Jazeera",
-    "date": "2026-11-28T13:42",
-    "headline": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-    "excerpt": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
-    "category": "Missile/Drone",
-    "location": "Tehran",
-    "addedAt": "2026-11-28T14:04:39.983502+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
-  },
-  {
-    "id": "5f0f5ee1648b",
-    "source": "Al Jazeera",
-    "date": "2026-11-28T13:32",
-    "headline": "Putin unveils new nuclear submarine",
-    "excerpt": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-28T14:04:39.983540+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss"
   }
 ]
