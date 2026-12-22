@@ -1,5 +1,104 @@
 [
   {
+    "id": "e2c6dea5e159",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T10:54",
+    "headline": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+    "excerpt": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq&#039;s prime minister orders an investigation.",
+    "category": "Casualties",
+    "location": "Tehran",
+    "addedAt": "2026-12-22T11:12:44.262712+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
+  },
+  {
+    "id": "10386484017b",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T10:24",
+    "headline": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+    "excerpt": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-22T11:12:44.262766+00:00",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss"
+  },
+  {
+    "id": "76eb5c5da457",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T10:18",
+    "headline": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+    "excerpt": "Spokesman for Iran&#039;s foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
+    "category": "Other",
+    "location": "Tehran",
+    "addedAt": "2026-12-22T11:12:44.262795+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss"
+  },
+  {
+    "id": "a54d756f1338",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T09:51",
+    "headline": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+    "excerpt": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-22T11:12:44.262817+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss"
+  },
+  {
+    "id": "680070634b21",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T09:07",
+    "headline": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+    "excerpt": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
+    "category": "Other",
+    "location": "Yemen",
+    "addedAt": "2026-12-22T11:12:44.262839+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss"
+  },
+  {
+    "id": "6bf3b177e062",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T08:14",
+    "headline": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+    "excerpt": "Iran&#039;s Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.",
+    "category": "Missile/Drone",
+    "location": "Iran",
+    "addedAt": "2026-12-22T11:12:44.262855+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss"
+  },
+  {
+    "id": "33df359292b6",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T07:02",
+    "headline": "Are Israel’s far-right media outlets and Nation State Law under attack?",
+    "excerpt": "PM Eisenkot denies plans to repeal the law or shut down far-right media outlets following accusations by Netanyahu.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-22T11:12:44.262880+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss"
+  },
+  {
+    "id": "70a62f90e480",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T05:30",
+    "headline": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+    "excerpt": "In its first full week, Israel&#039;s new government pledged restraint. But arrests, settlement approvals, killings carry on.",
+    "category": "Diplomatic",
+    "location": "Israel",
+    "addedAt": "2026-12-22T11:12:44.262908+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss"
+  },
+  {
+    "id": "d88090e93b28",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T05:00",
+    "headline": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+    "excerpt": "Israel&#039;s new prime minister faces the challenge of repairing a relationship strained by US political divisions.",
+    "category": "Naval",
+    "location": "Israel",
+    "addedAt": "2026-12-22T11:12:44.262929+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss"
+  },
+  {
     "id": "276535a07935",
     "source": "Al Jazeera",
     "date": "2026-12-22T02:26",
@@ -5399,104 +5498,5 @@
     "location": "Qatar",
     "addedAt": "2026-11-30T01:38:35.432008+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss"
-  },
-  {
-    "id": "f0c07380f29a",
-    "source": "Al Jazeera",
-    "date": "2026-11-29T20:16",
-    "headline": "Eisenkot plays down prospect of forming unity government with Netanyahu",
-    "excerpt": "Two hold a &#039;businesslike&#039; meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-30T01:38:35.432045+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss"
-  },
-  {
-    "id": "0b21908e7d9b",
-    "source": "Al Jazeera",
-    "date": "2026-11-29T19:32",
-    "headline": "Where things stand after Eisenkot-Netanyahu coalition talks",
-    "excerpt": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
-    "category": "Diplomatic",
-    "location": "Israel",
-    "addedAt": "2026-11-30T01:38:35.432078+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss"
-  },
-  {
-    "id": "8c806056b64e",
-    "source": "Al Jazeera",
-    "date": "2026-11-29T19:14",
-    "headline": "Saudi-led coalition urges Houthis to return to negotiations",
-    "excerpt": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
-    "category": "Diplomatic",
-    "location": "Yemen",
-    "addedAt": "2026-11-29T19:33:47.511321+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss"
-  },
-  {
-    "id": "eea106a4ff69",
-    "source": "Al Jazeera",
-    "date": "2026-11-29T18:08",
-    "headline": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
-    "excerpt": "World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.",
-    "category": "Other",
-    "location": "Qatar",
-    "addedAt": "2026-11-29T19:33:47.511392+00:00",
-    "link": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss"
-  },
-  {
-    "id": "cef31c8ac792",
-    "source": "Al Jazeera",
-    "date": "2026-11-29T17:32",
-    "headline": "Myanmar air raids kill at least 70 civilians, including children",
-    "excerpt": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-29T19:33:47.511439+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss"
-  },
-  {
-    "id": "d220179159c8",
-    "source": "Al Jazeera",
-    "date": "2026-11-29T17:20",
-    "headline": "Israeli politician vows to build Jewish temple at Al-Aqsa",
-    "excerpt": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-29T19:33:47.511471+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss"
-  },
-  {
-    "id": "d4000b9d758d",
-    "source": "Al Jazeera",
-    "date": "2026-11-29T17:10",
-    "headline": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
-    "excerpt": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
-    "category": "Naval",
-    "location": "Israel",
-    "addedAt": "2026-11-29T19:33:47.511498+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss"
-  },
-  {
-    "id": "565ecf3b86a5",
-    "source": "Al Jazeera",
-    "date": "2026-11-29T16:45",
-    "headline": "Why the families of Mexico’s disappeared search its prisons for answers",
-    "excerpt": "Advocates say some 130,000 people have gone missing in Mexico over the last 20 years. Can closure be achieved?",
-    "category": "Other",
-    "location": "Red Sea",
-    "addedAt": "2026-11-29T19:33:47.511542+00:00",
-    "link": "https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss"
-  },
-  {
-    "id": "713664a491bd",
-    "source": "Al Jazeera",
-    "date": "2026-11-29T15:58",
-    "headline": "Israeli settlers assault Spanish journalist as troops stand by",
-    "excerpt": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
-    "category": "Movement",
-    "location": "Israel",
-    "addedAt": "2026-11-29T19:33:47.511571+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss"
   }
 ]
