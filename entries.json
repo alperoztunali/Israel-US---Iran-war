@@ -1,5 +1,126 @@
 [
   {
+    "id": "85205c1a2aa0",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T17:15",
+    "headline": "Israeli attacks kill five Palestinians across Gaza",
+    "excerpt": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
+    "category": "Airstrike",
+    "location": "Israel",
+    "addedAt": "2026-12-22T18:00:18.021562+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss"
+  },
+  {
+    "id": "0b3697d5dca5",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T16:35",
+    "headline": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+    "excerpt": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.",
+    "category": "Missile/Drone",
+    "location": "Tehran",
+    "addedAt": "2026-12-22T18:00:18.021589+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss"
+  },
+  {
+    "id": "08b83593e882",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T15:50",
+    "headline": "Fifth baby dies from cold as Israel restricts aid to Gaza",
+    "excerpt": "Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-22T18:00:18.021614+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss"
+  },
+  {
+    "id": "1ac0da8e6ff8",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T15:06",
+    "headline": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+    "excerpt": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
+    "category": "Missile/Drone",
+    "location": "Yemen",
+    "addedAt": "2026-12-22T18:00:18.021632+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss"
+  },
+  {
+    "id": "f74eadbb7a84",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T14:58",
+    "headline": "Grieving families receive bodies of miners killed in India blast",
+    "excerpt": "Families have been receiving the bodies of coal miners killed in an explosion at India’s Chinakuri mine on December 13.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-22T18:00:18.021655+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss"
+  },
+  {
+    "id": "cfc8876dad92",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T14:37",
+    "headline": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+    "excerpt": "New research into Israeli parliamentary debates reveals the domestic politics behind Eisenkot’s diplomatic offensive.",
+    "category": "Diplomatic",
+    "location": "Israel",
+    "addedAt": "2026-12-22T18:00:18.021683+00:00",
+    "link": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss"
+  },
+  {
+    "id": "413817751709",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T13:45",
+    "headline": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+    "excerpt": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
+    "category": "Diplomatic",
+    "location": "Iran",
+    "addedAt": "2026-12-22T18:00:18.021702+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss"
+  },
+  {
+    "id": "8f32ae697176",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T13:36",
+    "headline": "Israeli students shave heads in solidarity with detained Palestinian",
+    "excerpt": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-22T18:00:18.021734+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss"
+  },
+  {
+    "id": "0b3079bf0481",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T13:36",
+    "headline": "Israeli drone strike kills three in central Gaza",
+    "excerpt": "At least three separate Israeli attacks have killed five people across Gaza since dawn on Tuesday.",
+    "category": "Missile/Drone",
+    "location": "Israel",
+    "addedAt": "2026-12-22T18:00:18.021761+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss"
+  },
+  {
+    "id": "9bd3fbd97361",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T13:31",
+    "headline": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+    "excerpt": "Critics say the visit&#039;s aim is &#039;whitewashing&#039; the image of Israel&#039;s new government as Gaza faces continued attacks.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-22T18:00:18.021792+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss"
+  },
+  {
+    "id": "c526b19fa8b3",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T13:00",
+    "headline": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+    "excerpt": "Israel&#039;s new prime minister refuses to halt Gaza attacks before Florida talks as daily killings rise.",
+    "category": "Casualties",
+    "location": "Israel",
+    "addedAt": "2026-12-22T18:00:18.021806+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss"
+  },
+  {
     "id": "e2c6dea5e159",
     "source": "Al Jazeera",
     "date": "2026-12-22T10:54",
@@ -5377,126 +5498,5 @@
     "location": "Egypt",
     "addedAt": "2026-11-30T10:39:03.549063+00:00",
     "link": "https://www.arabnews.com/finance/investments-under-egypts-golden-licenses-total-449m-official-reveals-3014569"
-  },
-  {
-    "id": "eb1ffbba71b2",
-    "source": "Arab News",
-    "date": "2026-11-30T08:55",
-    "headline": "Malaysia PM postpones Bangladesh visit over host’s political unrest",
-    "excerpt": "Malaysia’s Prime Minister Anwar Ibrahim has postponed his visit to Bangladesh due to the political unrest surrounding Sheikh Hasina’s planned return. Tensions in Bangladesh have risen as the former prime minister intends to return from exile.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-30T10:39:03.549100+00:00",
-    "link": "https://www.arabnews.com/world/malaysia-pm-postpones-bangladesh-visit-over-hosts-political-unrest-3014573"
-  },
-  {
-    "id": "cd4af8f1c6c5",
-    "source": "Arab News",
-    "date": "2026-11-30T08:20",
-    "headline": "University of Hafr Al Batin team qualifies for Global Prize for Innovation in Water",
-    "excerpt": "Hafr Al-Batin, Saudi Arabia: A research team from the University of Hafr Al Batin has qualified to compete for the Global Prize for Innovation in Water (GPIW 2026) with AeroCRNS, one of 72 projects selected worldwide. The competition is scheduled for December 15 and 16, 2026, at Rabigh Water Oasis. ",
-    "category": "Other",
-    "location": "Saudi Arabia",
-    "addedAt": "2026-11-30T10:39:03.549128+00:00",
-    "link": "https://www.arabnews.com/saudi-arabia/university-of-hafr-al-batin-team-qualifies-for-global-prize-for-innovation-in-water-3014568"
-  },
-  {
-    "id": "a2b1824bb25e",
-    "source": "Arab News",
-    "date": "2026-11-30T07:42",
-    "headline": "Palestinian designer Dana Riad celebrates Fashion Trust Arabia win",
-    "excerpt": "DUBAI: Dana Riad, the Palestinian fashion and multidisciplinary designer based in Qatar who took home the Eveningwear Award at the Fashion Trust Arabia Awards 2026 this weekend in Doha, took to Instagram to thank FTA co-chair Sheikha Al-Mayassa bint Hamad bin Khalifa Al-Thani for her support. “Thank",
-    "category": "Other",
-    "location": "Qatar",
-    "addedAt": "2026-11-30T10:39:03.549161+00:00",
-    "link": "https://www.arabnews.com/fashion/palestinian-designer-dana-riad-celebrates-fashion-trust-arabia-win-3014553"
-  },
-  {
-    "id": "9776b173a815",
-    "source": "Arab News",
-    "date": "2026-11-30T07:16",
-    "headline": "Diriyah Biennale Foundation Launches 'JAX Makers' Platform",
-    "excerpt": "RIYADH: Saudi Arabia's Diriyah Biennale Foundation has launched JAX Makers, a new cultural storytelling platform that documents the creative community in JAX District. Spanning film, architecture, design, media, art, and music, the series traces the journeys, experiences, and creative practices shap",
-    "category": "Other",
-    "location": "Saudi Arabia",
-    "addedAt": "2026-11-30T10:39:03.549187+00:00",
-    "link": "https://www.arabnews.com/lifestyle/diriyah-biennale-foundation-launches-jax-makers-platform-3014562"
-  },
-  {
-    "id": "856da009d38e",
-    "source": "Arab News",
-    "date": "2026-11-30T07:12",
-    "headline": "After UNIFIL: a pragmatic US approach in Lebanon",
-    "excerpt": "In the wake of the US midterm elections, which delivered a sweeping victory for the Democrats, attention has turned to President Donald Trump’s next moves on Lebanon. The country remains a major concern, with its future closely tied to developments over Iran’s nuclear programme and the wider Middle ",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-30T10:39:03.549216+00:00",
-    "link": "https://www.arabnews.com/middle-east/after-unifil-a-pragmatic-us-approach-in-lebanon-3014561"
-  },
-  {
-    "id": "83f84b841aa5",
-    "source": "Arab News",
-    "date": "2026-11-30T07:09",
-    "headline": "Saudi Heritage Commission adds 7,882 urban assets to national register",
-    "excerpt": "RIYADH: The Saudi Heritage Commission has announced the addition of 7,882 new assets to the National Urban Heritage Register, bringing the total to 67,468. The move is part of the commission's ongoing efforts to identify and document urban heritage assets and strengthen their presence in the nationa",
-    "category": "Statement",
-    "location": "Riyadh",
-    "addedAt": "2026-11-30T10:39:03.549247+00:00",
-    "link": "https://www.arabnews.com/lifestyle/saudi-heritage-commission-adds-7882-urban-assets-to-national-register-3014560"
-  },
-  {
-    "id": "dd9cc2566cee",
-    "source": "Al Jazeera",
-    "date": "2026-11-30T00:02",
-    "headline": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
-    "excerpt": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-30T01:38:35.431847+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
-  },
-  {
-    "id": "d2dcca0707d0",
-    "source": "Al Jazeera",
-    "date": "2026-11-30T00:00",
-    "headline": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
-    "excerpt": "Araghchi says &#039;no new development&#039; in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
-    "category": "Diplomatic",
-    "location": "Tehran",
-    "addedAt": "2026-11-30T01:38:35.431894+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss"
-  },
-  {
-    "id": "8b23ce9f5ff0",
-    "source": "Al Jazeera",
-    "date": "2026-11-29T23:08",
-    "headline": "Formula 1 fans say it’s ‘worthwhile spending the money’",
-    "excerpt": "Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.",
-    "category": "Other",
-    "location": "Qatar",
-    "addedAt": "2026-11-30T01:38:35.431935+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss"
-  },
-  {
-    "id": "b743a881d8c4",
-    "source": "Al Jazeera",
-    "date": "2026-11-29T21:14",
-    "headline": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-    "excerpt": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-11-30T01:38:35.431973+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss"
-  },
-  {
-    "id": "893a2e304672",
-    "source": "Al Jazeera",
-    "date": "2026-11-29T20:55",
-    "headline": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
-    "excerpt": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix.",
-    "category": "Other",
-    "location": "Qatar",
-    "addedAt": "2026-11-30T01:38:35.432008+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss"
   }
 ]
