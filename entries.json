@@ -1,5 +1,126 @@
 [
   {
+    "id": "0e39ba24ab0e",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T21:31",
+    "headline": "Father tries to build a life in Spain after Israel killed his wife and son",
+    "excerpt": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
+    "category": "Casualties",
+    "location": "Israel",
+    "addedAt": "2026-12-22T22:56:37.611728+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss"
+  },
+  {
+    "id": "a608d101e1b4",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T21:26",
+    "headline": "Are Hezbollah protests an existential fight?",
+    "excerpt": "“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-22T22:56:37.611771+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss"
+  },
+  {
+    "id": "93474a15493c",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T21:09",
+    "headline": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+    "excerpt": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-22T22:56:37.611793+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss"
+  },
+  {
+    "id": "7eea43c6e814",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T20:57",
+    "headline": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+    "excerpt": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-12-22T22:56:37.611812+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss"
+  },
+  {
+    "id": "78490c1428e7",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T20:27",
+    "headline": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+    "excerpt": "Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-22T22:56:37.611833+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss"
+  },
+  {
+    "id": "a3a748fbf745",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T20:01",
+    "headline": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
+    "excerpt": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-22T22:56:37.611858+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss"
+  },
+  {
+    "id": "f9e1271b34c5",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T19:57",
+    "headline": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+    "excerpt": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-22T22:56:37.611875+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss"
+  },
+  {
+    "id": "ba0503bb4fef",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T19:39",
+    "headline": "Jerusalem Daily: French FM visits Gaza crossing",
+    "excerpt": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-22T22:56:37.611919+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss"
+  },
+  {
+    "id": "bc287a660f7f",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T19:30",
+    "headline": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+    "excerpt": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-22T22:56:37.611942+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss"
+  },
+  {
+    "id": "c7a4b2a8345d",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T19:15",
+    "headline": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+    "excerpt": "The ICC pushes to shift financial systems away from the US dollar to protect the court&#039;s work.",
+    "category": "Diplomatic",
+    "location": "Unknown",
+    "addedAt": "2026-12-22T22:56:37.611967+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss"
+  },
+  {
+    "id": "814bc701d5de",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T18:47",
+    "headline": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+    "excerpt": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK&#039;s consent laws.",
+    "category": "Other",
+    "location": "Oman",
+    "addedAt": "2026-12-22T22:56:37.611987+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss"
+  },
+  {
     "id": "85205c1a2aa0",
     "source": "Al Jazeera",
     "date": "2026-12-22T17:15",
@@ -5377,126 +5498,5 @@
     "location": "Israel",
     "addedAt": "2026-11-30T10:38:58.130749+00:00",
     "link": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss"
-  },
-  {
-    "id": "688ad6365602",
-    "source": "Al Jazeera",
-    "date": "2026-11-30T09:54",
-    "headline": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
-    "excerpt": "The former president is accused of orchestrating years-long &#039;war on drugs&#039; that rights groups say killed 30,000 people.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-11-30T10:38:58.130786+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss"
-  },
-  {
-    "id": "18fac69fa766",
-    "source": "Al Jazeera",
-    "date": "2026-11-30T09:43",
-    "headline": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
-    "excerpt": "Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis.",
-    "category": "Movement",
-    "location": "Yemen",
-    "addedAt": "2026-11-30T10:38:58.130811+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss"
-  },
-  {
-    "id": "3320c6540f59",
-    "source": "Al Jazeera",
-    "date": "2026-11-30T08:44",
-    "headline": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
-    "excerpt": "Sharif’s talks with Putin aim to turn warmer political ties into trade, amid US sanctions and Afghan tensions.",
-    "category": "Diplomatic",
-    "location": "Unknown",
-    "addedAt": "2026-11-30T10:38:58.130841+00:00",
-    "link": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss"
-  },
-  {
-    "id": "dc647e05d494",
-    "source": "Al Jazeera",
-    "date": "2026-11-30T05:41",
-    "headline": "Yemen leader vows to continue military operations ‘until Houthis defeated’",
-    "excerpt": "Yemen&#039;s Rashad al-Alimi gives updates on ongoing military operations across Marib, Taiz, Saada and Hodeidah.",
-    "category": "Other",
-    "location": "Yemen",
-    "addedAt": "2026-11-30T10:38:58.130868+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss"
-  },
-  {
-    "id": "effc53390319",
-    "source": "Arab News",
-    "date": "2026-11-30T10:38",
-    "headline": "Saudi wholesale and retail operating revenues index rises 4% in Q3",
-    "excerpt": "RIYADH: Saudi Arabia’s wholesale and retail trade operating revenues index rose 4 percent year on year in the third quarter of 2026, with motor vehicle sales and repair recording the strongest increase, official data showed. The General Authority for Statistics said the general operating revenues in",
-    "category": "Statement",
-    "location": "Saudi Arabia",
-    "addedAt": "2026-11-30T10:39:03.548864+00:00",
-    "link": "https://www.arabnews.com/business/saudi-wholesale-and-retail-operating-revenues-index-rises-4-in-q3-3014555"
-  },
-  {
-    "id": "bec6ccda7406",
-    "source": "Arab News",
-    "date": "2026-11-30T10:14",
-    "headline": "Saudi construction sector grows 4.9% in Q2, contributes 7.48% to GDP, ministry says",
-    "excerpt": "In the second quarter of 2026, Saudi Arabia's construction sector grew by 4.9%, contributing 7.48% to the national GDP. The ministry reported the issuance of 13,307 residential construction permits and awarded 14 major projects worth over SR20.6 billion, reflecting the sector's integral role in the ",
-    "category": "Other",
-    "location": "Saudi Arabia",
-    "addedAt": "2026-11-30T10:39:03.548910+00:00",
-    "link": "https://www.arabnews.com/business/saudi-construction-sector-grows-49-in-q2-contributes-748-to-gdp-ministry-says-3014584"
-  },
-  {
-    "id": "79d984bf8692",
-    "source": "Arab News",
-    "date": "2026-11-30T10:05",
-    "headline": "GCC corporate profits hit record $78.3bn in Q3 on energy gains",
-    "excerpt": "RIYADH: Gulf-listed companies reported record net profits of $78.3 billion in the third quarter of 2026, up 19 percent from a year earlier, as energy and telecom earnings offset weakness across several other sectors, an analysis showed. According to the latest report by Kamco Invest, Saudi-listed co",
-    "category": "Other",
-    "location": "Riyadh",
-    "addedAt": "2026-11-30T10:39:03.548957+00:00",
-    "link": "https://www.arabnews.com/business/gcc-corporate-profits-hit-record-783bn-in-q3-on-energy-gains-3014564"
-  },
-  {
-    "id": "c8e1884c6fcc",
-    "source": "Arab News",
-    "date": "2026-11-30T09:37",
-    "headline": "Dozens killed as lorry slams into bus in India",
-    "excerpt": "A devastating collision involving a truck and a passenger bus in Madhya Pradesh, India, resulted in at least 26 fatalities. The truck, carrying gravel, overturned onto the bus, trapping passengers.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-11-30T10:39:03.548981+00:00",
-    "link": "https://www.arabnews.com/world/dozens-killed-as-lorry-slams-into-bus-in-india-3014582"
-  },
-  {
-    "id": "00890a6a47f8",
-    "source": "Arab News",
-    "date": "2026-11-30T09:08",
-    "headline": "Iran calls seized Starlink equipment ‘lawful spoils’, does not address reported military use",
-    "excerpt": "Iran claims that the Starlink equipment seized from Washington is considered ‘lawful spoils’ and did not confirm its military use. Iran’s Foreign Ministry did not address allegations of Starlink supporting drone operations against US bases.",
-    "category": "Missile/Drone",
-    "location": "Iran",
-    "addedAt": "2026-11-30T10:39:03.549000+00:00",
-    "link": "https://www.arabnews.com/middle-east/iran-calls-seized-starlink-equipment-lawful-spoils-does-not-address-reported-military-use-3014574"
-  },
-  {
-    "id": "8d3b89bf7452",
-    "source": "Arab News",
-    "date": "2026-11-30T09:04",
-    "headline": "6 best-dressed stars at the Fashion Trust Arabia Awards 2026",
-    "excerpt": "Stars from the worlds of fashion, film, music and sport descended on Doha’s Museum of Islamic Art this weekend for the eighth annual Fashion Trust Arabia Awards. Here are six standout looks from the night.",
-    "category": "Other",
-    "location": "Doha",
-    "addedAt": "2026-11-30T10:39:03.549029+00:00",
-    "link": "https://www.arabnews.com/the-six/6-best-dressed-stars-at-the-fashion-trust-arabia-awards-2026-3014576"
-  },
-  {
-    "id": "ae800805ec76",
-    "source": "Arab News",
-    "date": "2026-11-30T09:00",
-    "headline": "Investments under Egypt’s Golden Licenses total $449m, official reveals",
-    "excerpt": "RIYADH: Investments in projects awarded Egypt’s Golden Licenses have reached around 24.5 billion Egyptian pounds ($448.94 million), while the government continues to review new applications, a senior official said. In an interview with Asharq Bloomberg on the sidelines of the second Al-Ahram Hebdo F",
-    "category": "Statement",
-    "location": "Egypt",
-    "addedAt": "2026-11-30T10:39:03.549063+00:00",
-    "link": "https://www.arabnews.com/finance/investments-under-egypts-golden-licenses-total-449m-official-reveals-3014569"
   }
 ]
