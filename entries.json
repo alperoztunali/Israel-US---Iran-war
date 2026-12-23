@@ -1,5 +1,104 @@
 [
   {
+    "id": "d364d3e57278",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T17:00",
+    "headline": "Is NATO still fit for purpose? Military chief on a changing threat",
+    "excerpt": "NATO&#039;s military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-23T17:30:16.646767+00:00",
+    "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss"
+  },
+  {
+    "id": "10899fad905a",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T16:38",
+    "headline": "People in Lebanon adapt to protests and road closures",
+    "excerpt": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
+    "category": "Other",
+    "location": "Lebanon",
+    "addedAt": "2026-12-23T17:30:16.646801+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss"
+  },
+  {
+    "id": "3c45d3dd5bc2",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T16:34",
+    "headline": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+    "excerpt": "Masked settler attacks, home demolitions and &#039;Greater Jerusalem&#039; settlement plans squeeze West Bank Palestinians.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-23T17:30:16.646830+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss"
+  },
+  {
+    "id": "a638a8f4c5cf",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T16:12",
+    "headline": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+    "excerpt": "The country is the third to boycott next year&#039;s competition after Ireland and the Netherlands.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-23T17:30:16.646850+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss"
+  },
+  {
+    "id": "ff539e61af27",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T15:43",
+    "headline": "Iran’s strategy for a wider war and building economic resilience",
+    "excerpt": "Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions.",
+    "category": "Diplomatic",
+    "location": "Tehran",
+    "addedAt": "2026-12-23T17:30:16.646872+00:00",
+    "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss"
+  },
+  {
+    "id": "420263420695",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T14:16",
+    "headline": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+    "excerpt": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-23T17:30:16.646893+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss"
+  },
+  {
+    "id": "63123ce70af8",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T13:53",
+    "headline": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
+    "excerpt": "Analysts say the selective implementation of Trump’s peace plan is entrenching Israel’s occupation.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-23T17:30:16.646916+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss"
+  },
+  {
+    "id": "eadb29fad964",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T13:47",
+    "headline": "French students from Jewish schools ‘volunteered at Israeli bases’",
+    "excerpt": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-23T17:30:16.646948+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss"
+  },
+  {
+    "id": "d9f936387ff1",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T13:27",
+    "headline": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+    "excerpt": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
+    "category": "Other",
+    "location": "Beirut",
+    "addedAt": "2026-12-23T17:30:16.646971+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss"
+  },
+  {
     "id": "e47f2a9e4e3b",
     "source": "Al Jazeera",
     "date": "2026-12-23T09:22",
@@ -5399,104 +5498,5 @@
     "location": "Gaza",
     "addedAt": "2026-12-03T13:29:42.987037+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/mother-grieves-drowned-child-amid-flooding-in-gaza?traffic_source=rss"
-  },
-  {
-    "id": "345382778325",
-    "source": "Al Jazeera",
-    "date": "2026-12-03T11:26",
-    "headline": "Sudan welcomes UAE’s Quad exit, calls for end to ‘interference’ in affairs",
-    "excerpt": "Sudan says Abu Dhabi’s withdrawal would allow Khartoum to engage more positively with the group&#039;s remaining members.",
-    "category": "Movement",
-    "location": "Abu Dhabi",
-    "addedAt": "2026-12-03T13:29:42.987076+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs?traffic_source=rss"
-  },
-  {
-    "id": "dbc7aea86c4e",
-    "source": "Al Jazeera",
-    "date": "2026-12-03T10:46",
-    "headline": "Can Iran break the US economic blockade using the regional ECO group?",
-    "excerpt": "Iran eyes stronger economic ties with neighbours via ECO to offset maritime trade disruptions caused by US restrictions.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-12-03T13:29:42.987109+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss"
-  },
-  {
-    "id": "c9781630c990",
-    "source": "Al Jazeera",
-    "date": "2026-12-03T09:21",
-    "headline": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
-    "excerpt": "Thousands of tents have been flooded, forcing families to flee their shelters as harsh weather continues.",
-    "category": "Other",
-    "location": "Gaza",
-    "addedAt": "2026-12-03T13:29:42.987146+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss"
-  },
-  {
-    "id": "84ad792d58d3",
-    "source": "Al Jazeera",
-    "date": "2026-12-03T08:29",
-    "headline": "Sudan her focus, claims UAE’s Nusseibeh, as she remains in UN chief race",
-    "excerpt": "As Sudan’s war shadows her bid, Nusseibeh tells Al Jazeera she will put the conflict &#039;at centre&#039; of her work if elected.",
-    "category": "Other",
-    "location": "Uae",
-    "addedAt": "2026-12-03T13:29:42.987187+00:00",
-    "link": "https://www.aljazeera.com/features/2026/12/3/lana-nusseibehs-un-bid-puts-sudan-war-and-independence-at-heart-of-un-power?traffic_source=rss"
-  },
-  {
-    "id": "b8af0aa83965",
-    "source": "Al Jazeera",
-    "date": "2026-12-02T10:36",
-    "headline": "Nvidia’s Huang denies sharing secrets: Key takeaways from Congress hearing",
-    "excerpt": "Jensen Huang denies allegations of knowingly leaking Nvidia secrets amid US-China tensions over chip technology access.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-02T11:07:53.811705+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss"
-  },
-  {
-    "id": "50998c5a402a",
-    "source": "Al Jazeera",
-    "date": "2026-12-02T10:10",
-    "headline": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
-    "excerpt": "Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.",
-    "category": "Other",
-    "location": "Gaza",
-    "addedAt": "2026-12-02T11:07:53.811744+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss"
-  },
-  {
-    "id": "56ddb6c77e3a",
-    "source": "Al Jazeera",
-    "date": "2026-12-02T09:08",
-    "headline": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
-    "excerpt": "At least three people died in the overnight strikes, one of Kyiv&#039;s biggest assaults in the nearly five-year war.",
-    "category": "Missile/Drone",
-    "location": "Unknown",
-    "addedAt": "2026-12-02T11:07:53.811768+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss"
-  },
-  {
-    "id": "c6c1c8dc8fc4",
-    "source": "Al Jazeera",
-    "date": "2026-12-02T08:59",
-    "headline": "UAE withdraws from Quad group set up to end war in Sudan",
-    "excerpt": "The four-country Quad ⁠group set up to end the war in Sudan also included the US, Saudi Arabia, and Egypt.",
-    "category": "Other",
-    "location": "Saudi Arabia",
-    "addedAt": "2026-12-02T11:07:53.811793+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss"
-  },
-  {
-    "id": "013a1303d2eb",
-    "source": "Al Jazeera",
-    "date": "2026-12-02T08:33",
-    "headline": "Jerusalem bishop fears ‘religious war’ after church attacks",
-    "excerpt": "A bishop in Jerusalem is warning that Israeli settlers are threatening ‘religious war’ against Christians.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-02T11:07:53.811831+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss"
   }
 ]
