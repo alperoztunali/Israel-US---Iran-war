@@ -1,5 +1,137 @@
 [
   {
+    "id": "e47f2a9e4e3b",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T09:22",
+    "headline": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+    "excerpt": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-23T10:26:20.962779+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
+  },
+  {
+    "id": "4a68f9f10cbb",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T08:42",
+    "headline": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
+    "excerpt": "The expansion of anti-boycott legislation has been pushed by the Israeli government.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-23T10:26:20.962819+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss"
+  },
+  {
+    "id": "aecf8ba025b8",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T08:33",
+    "headline": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+    "excerpt": "Holy Family Church offers refuge and traditions for Gaza Christians facing war&#039;s devastation this Christmas season.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-23T10:26:20.962844+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss"
+  },
+  {
+    "id": "5ad74647ced4",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T07:55",
+    "headline": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+    "excerpt": "The Christmas tree in Beirut’s Martyrs’ Square was set ablaze amid ongoing protests, prompting an emergency response",
+    "category": "Other",
+    "location": "Beirut",
+    "addedAt": "2026-12-23T10:26:20.962871+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss"
+  },
+  {
+    "id": "a3a1b2d63448",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T07:55",
+    "headline": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+    "excerpt": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-12-23T10:26:20.962895+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss"
+  },
+  {
+    "id": "decfacc7bd04",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T07:23",
+    "headline": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+    "excerpt": "Buying US LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
+    "category": "Other",
+    "location": "Qatar",
+    "addedAt": "2026-12-23T10:26:20.962923+00:00",
+    "link": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss"
+  },
+  {
+    "id": "c445bef6a3de",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T07:05",
+    "headline": "Pakistan launches deadly air raids on Afghanistan",
+    "excerpt": "Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-23T10:26:20.962943+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss"
+  },
+  {
+    "id": "330416855c8c",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T06:49",
+    "headline": "US military kills two people in strike on alleged drug boat in Caribbean",
+    "excerpt": "Rights groups say US&#039;s continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-23T10:26:20.962978+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss"
+  },
+  {
+    "id": "9c0247049fe9",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T06:43",
+    "headline": "Mexican fisherman says SpaceX is hurting his catch",
+    "excerpt": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-23T10:26:20.962996+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss"
+  },
+  {
+    "id": "c62622753ba4",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T06:18",
+    "headline": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+    "excerpt": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
+    "category": "Other",
+    "location": "Syria",
+    "addedAt": "2026-12-23T10:26:20.963017+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss"
+  },
+  {
+    "id": "a253399b36ca",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T06:07",
+    "headline": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
+    "excerpt": "Coordinated roadblocks lead to near-total paralysis of traffic in the capital, shutting bridges and highways.",
+    "category": "Other",
+    "location": "Lebanon",
+    "addedAt": "2026-12-23T10:26:20.963041+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss"
+  },
+  {
+    "id": "ea033b85d492",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T05:14",
+    "headline": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+    "excerpt": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-23T10:26:20.963057+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss"
+  },
+  {
     "id": "2d3e7dbe7511",
     "source": "Al Jazeera",
     "date": "2026-12-23T01:49",
@@ -5366,137 +5498,5 @@
     "location": "Israel",
     "addedAt": "2026-12-02T11:07:53.811831+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss"
-  },
-  {
-    "id": "948591ea8e90",
-    "source": "Al Jazeera",
-    "date": "2026-12-02T07:42",
-    "headline": "Gaza storm live: Enclave facing worsening humanitarian situation",
-    "excerpt": "A winter storm deepens Gaza&#039;s crisis, leaving displaced families struggling with tents amid relentless war impacts.",
-    "category": "Other",
-    "location": "Gaza",
-    "addedAt": "2026-12-02T11:07:53.811858+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss"
-  },
-  {
-    "id": "f0570499235a",
-    "source": "Al Jazeera",
-    "date": "2026-12-02T06:51",
-    "headline": "Baghdad, Erbil reach agreement on three of four longstanding issues",
-    "excerpt": "A joint committee will oversee the implementation of the agreement and follow up on the unresolved issues.",
-    "category": "Diplomatic",
-    "location": "Baghdad",
-    "addedAt": "2026-12-02T11:07:53.811881+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss"
-  },
-  {
-    "id": "d83cb832190f",
-    "source": "Al Jazeera",
-    "date": "2026-12-02T06:28",
-    "headline": "Israeli forces launch West Bank settlements operation after church attacks",
-    "excerpt": "The operation targeting &#039;flashpoints of violence&#039; comes a day after Israeli settlers attacked two Christian churches.",
-    "category": "Movement",
-    "location": "Israel",
-    "addedAt": "2026-12-02T11:07:53.811908+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss"
-  },
-  {
-    "id": "5651183b9c42",
-    "source": "Al Jazeera",
-    "date": "2026-12-02T06:02",
-    "headline": "Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
-    "excerpt": "Iran&#039;s currency has hit an all-time low while people struggle to cope with the rising cost of basic goods.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-12-02T11:07:53.811933+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered?traffic_source=rss"
-  },
-  {
-    "id": "7b4f5e4d994d",
-    "source": "Al Jazeera",
-    "date": "2026-12-01T11:28",
-    "headline": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
-    "excerpt": "Former adviser to Bashar al-Assad wanted by France over alleged role in chemical weapons attacks in Syria in 2013.",
-    "category": "Other",
-    "location": "Lebanon",
-    "addedAt": "2026-12-01T12:19:20.005347+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss"
-  },
-  {
-    "id": "24aa755e4320",
-    "source": "Al Jazeera",
-    "date": "2026-12-01T11:15",
-    "headline": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
-    "excerpt": "The strikes hit just after President Zelenskyy put cities on high alert, and roads and bridges are closed.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-01T12:19:20.005406+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss"
-  },
-  {
-    "id": "00684dc8c401",
-    "source": "Al Jazeera",
-    "date": "2026-12-01T10:55",
-    "headline": "Palestine weekly: Israel kills Gaza officials; settlers run amok",
-    "excerpt": "Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-01T12:19:20.005442+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss"
-  },
-  {
-    "id": "4e8161ce3898",
-    "source": "Al Jazeera",
-    "date": "2026-12-01T09:43",
-    "headline": "Israeli settlers target churches in attacks on Palestinian villages",
-    "excerpt": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-01T12:19:20.005475+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss"
-  },
-  {
-    "id": "0d1d453ce5cc",
-    "source": "Al Jazeera",
-    "date": "2026-12-01T09:17",
-    "headline": "UN investigation says Israel committed war crimes in Lebanon",
-    "excerpt": "Report details violations including intentional killings, enforced disappearances and the razing of whole villages.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-01T12:19:20.005506+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss"
-  },
-  {
-    "id": "d5adc19cd660",
-    "source": "Al Jazeera",
-    "date": "2026-12-01T07:53",
-    "headline": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
-    "excerpt": "The US military says it killed six people in a strike on a suspected drug trafficking boat in the Caribbean Sea.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-12-01T12:19:20.005544+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss"
-  },
-  {
-    "id": "0f48a04250d4",
-    "source": "Al Jazeera",
-    "date": "2026-12-01T07:49",
-    "headline": "Israel’s Eisenkot speaks with Trump amid push to form government",
-    "excerpt": "The former military chief discusses Iran in first known conversation with the US president.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-12-01T12:19:20.005581+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss"
-  },
-  {
-    "id": "8333dc96648d",
-    "source": "Al Jazeera",
-    "date": "2026-12-01T06:44",
-    "headline": "An Iran-US deal is still possible",
-    "excerpt": "But it needs concerted international effort and persuasion to materialise.",
-    "category": "Diplomatic",
-    "location": "Iran",
-    "addedAt": "2026-12-01T12:19:20.005617+00:00",
-    "link": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss"
   }
 ]
