@@ -1,5 +1,104 @@
 [
   {
+    "id": "2d3e7dbe7511",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T01:49",
+    "headline": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+    "excerpt": "US president says there is no immediate plan for military action on Iran after meeting Israel&#039;s new prime minister.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-12-23T03:14:31.626723+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss"
+  },
+  {
+    "id": "e639ce37d9c9",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T01:48",
+    "headline": "Anti-Eisenkot government protests in Israel",
+    "excerpt": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-23T03:14:31.626771+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss"
+  },
+  {
+    "id": "f4cb9070f563",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T01:20",
+    "headline": "Eisenkot thanks ‘best friend of Israel’ Trump",
+    "excerpt": "Israel&#039;s new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump&#039;s support.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-23T03:14:31.626811+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss"
+  },
+  {
+    "id": "677ae3ba48b8",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T01:08",
+    "headline": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+    "excerpt": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
+    "category": "Casualties",
+    "location": "Lebanon",
+    "addedAt": "2026-12-23T03:14:31.626841+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss"
+  },
+  {
+    "id": "1238af8f19c9",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T00:47",
+    "headline": "SpaceX completes historic double-catch of orbital rocket",
+    "excerpt": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-23T03:14:31.626867+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss"
+  },
+  {
+    "id": "671d32227a0f",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T00:18",
+    "headline": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+    "excerpt": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-23T03:14:31.626903+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
+  },
+  {
+    "id": "9ceadc465d79",
+    "source": "Al Jazeera",
+    "date": "2026-12-23T00:00",
+    "headline": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+    "excerpt": "Iran&#039;s IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a &#039;harsh response&#039;.",
+    "category": "Casualties",
+    "location": "Iran",
+    "addedAt": "2026-12-23T03:14:31.626927+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss"
+  },
+  {
+    "id": "83ca2ac03b5e",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T22:55",
+    "headline": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+    "excerpt": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-23T03:14:31.626967+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss"
+  },
+  {
+    "id": "93385d1563d5",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T22:36",
+    "headline": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+    "excerpt": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+    "category": "Missile/Drone",
+    "location": "Saudi Arabia",
+    "addedAt": "2026-12-23T03:14:31.626990+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss"
+  },
+  {
     "id": "0e39ba24ab0e",
     "source": "Al Jazeera",
     "date": "2026-12-22T21:31",
@@ -5399,104 +5498,5 @@
     "location": "Iran",
     "addedAt": "2026-12-01T12:19:20.005617+00:00",
     "link": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss"
-  },
-  {
-    "id": "e1753612fd4e",
-    "source": "Al Jazeera",
-    "date": "2026-12-01T06:30",
-    "headline": "Cosmetics a luxury for Palestinians in Gaza as shortages bite",
-    "excerpt": "As prices soar and supplies dwindle, women in Gaza struggle to afford cosmetics once part of their daily routines.",
-    "category": "Other",
-    "location": "Gaza",
-    "addedAt": "2026-12-01T12:19:20.005648+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/1/cosmetics-a-luxury-for-palestinians-in-gaza-as-shortages-bite?traffic_source=rss"
-  },
-  {
-    "id": "67e41d663ad0",
-    "source": "Al Jazeera",
-    "date": "2026-11-30T22:21",
-    "headline": "See how World Cup stadium was transformed into a new venue",
-    "excerpt": "Doha’s Al Janoub Stadium is set to make sporting history",
-    "category": "Other",
-    "location": "Doha",
-    "addedAt": "2026-11-30T23:43:46.452258+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss"
-  },
-  {
-    "id": "ebf708ac974d",
-    "source": "Al Jazeera",
-    "date": "2026-11-30T19:50",
-    "headline": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-    "excerpt": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-30T23:43:46.452299+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
-  },
-  {
-    "id": "f15f9e54669d",
-    "source": "Al Jazeera",
-    "date": "2026-11-30T18:30",
-    "headline": "Bolivia deploys army nationwide amid strike over diesel price hike",
-    "excerpt": "Bolivia&#039;s ⁠transport unions announce that the strike will be indefinite and ⁠nationwide.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-11-30T23:43:46.452333+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss"
-  },
-  {
-    "id": "81b379c757f1",
-    "source": "Al Jazeera",
-    "date": "2026-11-30T18:30",
-    "headline": "Can Eisenkot break Israel’s political deadlock?",
-    "excerpt": "The prime minister-designate faces a December 6 deadline to form a coalition.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-11-30T23:43:46.452352+00:00",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss"
-  },
-  {
-    "id": "51644a4fd788",
-    "source": "Al Jazeera",
-    "date": "2026-11-30T18:19",
-    "headline": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
-    "excerpt": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-30T23:43:46.452380+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss"
-  },
-  {
-    "id": "907e3d36bf46",
-    "source": "Al Jazeera",
-    "date": "2026-11-30T18:13",
-    "headline": "Board of Peace officials due to brief Trump on Gaza stabilization force",
-    "excerpt": "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force.",
-    "category": "Diplomatic",
-    "location": "Israel",
-    "addedAt": "2026-11-30T23:43:46.452407+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss"
-  },
-  {
-    "id": "882b3c011c10",
-    "source": "Al Jazeera",
-    "date": "2026-11-30T17:44",
-    "headline": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
-    "excerpt": "Together leader Naftali Bennet left Abu Dhabi with understanding UAE could back a unity gov&#039;t with Israeli PM Netanyahu.",
-    "category": "Diplomatic",
-    "location": "Israel",
-    "addedAt": "2026-11-30T23:43:46.452431+00:00",
-    "link": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report?traffic_source=rss"
-  },
-  {
-    "id": "1f9ccdbb319c",
-    "source": "Al Jazeera",
-    "date": "2026-11-30T10:15",
-    "headline": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
-    "excerpt": "Israel, with US support, pushes to end UNIFIL&#039;s mandate, but officials worry about vacuum in southern Lebanon.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-11-30T10:38:58.130749+00:00",
-    "link": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss"
   }
 ]
