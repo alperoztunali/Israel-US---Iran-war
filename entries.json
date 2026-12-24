@@ -1,5 +1,71 @@
 [
   {
+    "id": "cf20a159324c",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T20:30",
+    "headline": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+    "excerpt": "Palestinians mark a muted Christmas Eve under occupation.",
+    "category": "Other",
+    "location": "Jerusalem",
+    "addedAt": "2026-12-24T21:53:12.470394+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss"
+  },
+  {
+    "id": "8626d3991a2b",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T19:36",
+    "headline": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+    "excerpt": "Iraqi army reports &#039;explosion&#039; in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+    "category": "Casualties",
+    "location": "Iraq",
+    "addedAt": "2026-12-24T21:53:12.470425+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss"
+  },
+  {
+    "id": "8f890a05296f",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T19:28",
+    "headline": "Three killed, several injured in Damascus taxi explosion",
+    "excerpt": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
+    "category": "Casualties",
+    "location": "Damascus",
+    "addedAt": "2026-12-24T21:53:12.470446+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss"
+  },
+  {
+    "id": "83114fed2889",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T18:38",
+    "headline": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+    "excerpt": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+    "category": "Other",
+    "location": "Lebanon",
+    "addedAt": "2026-12-24T21:53:12.470475+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss"
+  },
+  {
+    "id": "fabb27e23725",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T18:01",
+    "headline": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+    "excerpt": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-24T21:53:12.470498+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss"
+  },
+  {
+    "id": "f04211859d6d",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T17:38",
+    "headline": "Yemen’s children take on the burden of feeding families as war rages",
+    "excerpt": "Yemen&#039;s war and economic struggles drive children into labour markets, becoming lifelines for their families.",
+    "category": "Other",
+    "location": "Yemen",
+    "addedAt": "2026-12-24T21:53:12.470527+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss"
+  },
+  {
     "id": "fa7aa666c46f",
     "source": "Al Jazeera",
     "date": "2026-12-24T16:04",
@@ -5432,71 +5498,5 @@
     "location": "Unknown",
     "addedAt": "2026-12-05T22:59:12.746771+00:00",
     "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss"
-  },
-  {
-    "id": "e3c8c2af4110",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T19:17",
-    "headline": "Nine killed in Baloch separatist attack on Pakistan mine",
-    "excerpt": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-12-05T22:59:12.746796+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss"
-  },
-  {
-    "id": "5d3ddc9fcb74",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T17:15",
-    "headline": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-    "excerpt": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-05T22:59:12.746851+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss"
-  },
-  {
-    "id": "1bfcf0df4228",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T15:33",
-    "headline": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-    "excerpt": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
-    "category": "Airstrike",
-    "location": "Iran",
-    "addedAt": "2026-12-05T16:55:38.650635+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss"
-  },
-  {
-    "id": "04f10a7cce8b",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T15:20",
-    "headline": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-    "excerpt": "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.",
-    "category": "Diplomatic",
-    "location": "Tehran",
-    "addedAt": "2026-12-05T16:55:38.650687+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss"
-  },
-  {
-    "id": "ac45465f5ad5",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T14:54",
-    "headline": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
-    "excerpt": "The legislation could cut prison terms for those convicted in the January 2023 attacks on the government.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-05T16:55:38.650736+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss"
-  },
-  {
-    "id": "4fcd9b51cb6d",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T14:15",
-    "headline": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-    "excerpt": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen",
-    "category": "Naval",
-    "location": "Yemen",
-    "addedAt": "2026-12-05T16:55:38.650767+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss"
   }
 ]
