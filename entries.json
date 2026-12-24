@@ -1,5 +1,104 @@
 [
   {
+    "id": "fa7aa666c46f",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T16:04",
+    "headline": "Two Indian crew missing after tankers struck off Oman coast",
+    "excerpt": "Iran&#039;s military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-12-24T16:46:39.831222+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss"
+  },
+  {
+    "id": "a09e3b66e049",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T15:55",
+    "headline": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+    "excerpt": "Jerusalem&#039;s Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
+    "category": "Statement",
+    "location": "Jerusalem",
+    "addedAt": "2026-12-24T16:46:39.831268+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss"
+  },
+  {
+    "id": "8c81ce358009",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T15:00",
+    "headline": "Three killed, seven injured in car explosion in Syria’s Damascus",
+    "excerpt": "Syria&#039;s Internal Security Forces say blast took place &#039;in a taxi&#039; in the Mezzeh district.",
+    "category": "Casualties",
+    "location": "Syria",
+    "addedAt": "2026-12-24T16:46:39.831294+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss"
+  },
+  {
+    "id": "799e09ec1e4c",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T14:36",
+    "headline": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+    "excerpt": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-24T16:46:39.831315+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss"
+  },
+  {
+    "id": "1dfff429e01f",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T13:54",
+    "headline": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+    "excerpt": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-12-24T16:46:39.831343+00:00",
+    "link": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss"
+  },
+  {
+    "id": "3dad0186260f",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T13:00",
+    "headline": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+    "excerpt": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-24T16:46:39.831374+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss"
+  },
+  {
+    "id": "2bf24b117d7e",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T12:00",
+    "headline": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+    "excerpt": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-24T16:46:39.831408+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss"
+  },
+  {
+    "id": "3e327e132338",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T11:43",
+    "headline": "Turkiye begins transfer of Russian S-400 missile systems",
+    "excerpt": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-24T16:46:39.831437+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss"
+  },
+  {
+    "id": "bac4dbe8de8a",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T10:46",
+    "headline": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+    "excerpt": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
+    "category": "Casualties",
+    "location": "Israel",
+    "addedAt": "2026-12-24T16:46:39.831457+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss"
+  },
+  {
     "id": "cfad56a0e3ab",
     "source": "Al Jazeera",
     "date": "2026-12-24T08:46",
@@ -5399,104 +5498,5 @@
     "location": "Yemen",
     "addedAt": "2026-12-05T16:55:38.650767+00:00",
     "link": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss"
-  },
-  {
-    "id": "a503c3418230",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T14:15",
-    "headline": "Jerusalem Daily: 22,000 tents flooded in Gaza",
-    "excerpt": "Winter storms have left thousands of tents uninhabitable in Gaza, with nearly a million Palestinians at risk of flooding",
-    "category": "Other",
-    "location": "Gaza",
-    "addedAt": "2026-12-05T16:55:38.650799+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss"
-  },
-  {
-    "id": "e77568c774ef",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T12:50",
-    "headline": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
-    "excerpt": "Shortage of vaccines and medication worsens Influenza outbreak.",
-    "category": "Casualties",
-    "location": "Iran",
-    "addedAt": "2026-12-05T16:55:38.650831+00:00",
-    "link": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss"
-  },
-  {
-    "id": "9a14451b97df",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T12:44",
-    "headline": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
-    "excerpt": "Qatar’s prime minister has defended diplomacy as an act of courage, urging continued dialogue to resolve conflicts.",
-    "category": "Other",
-    "location": "Qatar",
-    "addedAt": "2026-12-05T16:55:38.650871+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss"
-  },
-  {
-    "id": "2b973e47ebed",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T12:31",
-    "headline": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
-    "excerpt": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
-    "category": "Airstrike",
-    "location": "Yemen",
-    "addedAt": "2026-12-05T16:55:38.650905+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss"
-  },
-  {
-    "id": "c15d30440369",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T11:55",
-    "headline": "Five killed, foreign nationals seized: Can Pakistan protect its mines?",
-    "excerpt": "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-12-05T16:55:38.650939+00:00",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss"
-  },
-  {
-    "id": "aab0a0d959a4",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T11:29",
-    "headline": "US F-16 aircraft downed near Hormuz: What happened and how?",
-    "excerpt": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
-    "category": "Airstrike",
-    "location": "Iran",
-    "addedAt": "2026-12-05T16:55:38.650959+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss"
-  },
-  {
-    "id": "3d29573b4200",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T11:11",
-    "headline": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
-    "excerpt": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
-    "category": "Other",
-    "location": "Qatar",
-    "addedAt": "2026-12-05T16:55:38.650996+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss"
-  },
-  {
-    "id": "3522a8827021",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T05:28",
-    "headline": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
-    "excerpt": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
-    "category": "Missile/Drone",
-    "location": "Unknown",
-    "addedAt": "2026-12-05T07:52:07.928001+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
-  },
-  {
-    "id": "21876d505a33",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T04:16",
-    "headline": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-    "excerpt": "US President Trump confirmed an F-16 pilot was safely rescued after the fighter jet crashed off the coast of Oman.",
-    "category": "Airstrike",
-    "location": "Strait Of Hormuz",
-    "addedAt": "2026-12-05T07:52:07.928036+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss"
   }
 ]
