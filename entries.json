@@ -1,5 +1,104 @@
 [
   {
+    "id": "cfad56a0e3ab",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T08:46",
+    "headline": "Suicide attack kills several at funeral in Pakistan",
+    "excerpt": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-24T09:27:21.674974+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss"
+  },
+  {
+    "id": "9c743b3dc69e",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T08:25",
+    "headline": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+    "excerpt": "President Zelenskyy lauds Ukraine&#039;s FP-7 missile success as a pivotal advancement in the nation&#039;s defence capabilities.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-24T09:27:21.675006+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss"
+  },
+  {
+    "id": "4ec086edb940",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T08:22",
+    "headline": "Church vandalised ahead of Christmas in Syria",
+    "excerpt": "Church vandalised ahead of Christmas in Syria",
+    "category": "Other",
+    "location": "Syria",
+    "addedAt": "2026-12-24T09:27:21.675025+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss"
+  },
+  {
+    "id": "b1a825403feb",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T08:04",
+    "headline": "The Arab world must tame the panther of identity",
+    "excerpt": "From Morocco to Iraq, the struggle for recognition exposes the need for a common civic identity.",
+    "category": "Other",
+    "location": "Iraq",
+    "addedAt": "2026-12-24T09:27:21.675042+00:00",
+    "link": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss"
+  },
+  {
+    "id": "41078a583f70",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T07:41",
+    "headline": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
+    "excerpt": "At least 52 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province.",
+    "category": "Airstrike",
+    "location": "Unknown",
+    "addedAt": "2026-12-24T09:27:21.675055+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss"
+  },
+  {
+    "id": "51a11460d61a",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T06:29",
+    "headline": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+    "excerpt": "Gaza reading campaign gives children space to express themselves, reconnect with learning and find moments of joy.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-24T09:27:21.675083+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss"
+  },
+  {
+    "id": "e173b4c38e53",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T05:45",
+    "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+    "excerpt": "Trump calls the 48-hour truce a step towards peace and urges both sides to &#039;fully honour their commitments&#039;.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-24T09:27:21.675099+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
+  },
+  {
+    "id": "fe95f7a28a46",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T04:36",
+    "headline": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+    "excerpt": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.",
+    "category": "Missile/Drone",
+    "location": "Saudi Arabia",
+    "addedAt": "2026-12-24T09:27:21.675118+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+  },
+  {
+    "id": "f31cec0e1b44",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T03:46",
+    "headline": "Finland shoots down flying object, probes suspected airspace violation",
+    "excerpt": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-24T09:27:21.675134+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss"
+  },
+  {
     "id": "08a8674a2cf9",
     "source": "Al Jazeera",
     "date": "2026-12-24T02:10",
@@ -5399,104 +5498,5 @@
     "location": "Strait Of Hormuz",
     "addedAt": "2026-12-05T07:52:07.928036+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss"
-  },
-  {
-    "id": "b28938e0b3dd",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T03:10",
-    "headline": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
-    "excerpt": "The separatist Balochistan Liberation Front (BLF) claims responsibility for the attack.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-12-05T07:52:07.928065+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss"
-  },
-  {
-    "id": "d5057a808b84",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T02:14",
-    "headline": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-    "excerpt": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
-    "category": "Airstrike",
-    "location": "Strait Of Hormuz",
-    "addedAt": "2026-12-05T07:52:07.928086+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss"
-  },
-  {
-    "id": "b4c561203430",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T01:21",
-    "headline": "Rights group urges probe into suspected Israeli looting of property in Gaza",
-    "excerpt": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-05T07:52:07.928117+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss"
-  },
-  {
-    "id": "92634a41b6a7",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T00:00",
-    "headline": "Iran war live: Tehran claims another F-16 shot down US F-16 jet near Hormuz",
-    "excerpt": "Iran&#039;s military command says data from its air defence systems shows another F-16 shot down US F-16 jet near Hormuz.",
-    "category": "Airstrike",
-    "location": "Tehran",
-    "addedAt": "2026-12-05T07:52:07.928137+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
-  },
-  {
-    "id": "ad8b861693dc",
-    "source": "Al Jazeera",
-    "date": "2026-12-04T23:47",
-    "headline": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
-    "excerpt": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-05T00:03:14.240712+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss"
-  },
-  {
-    "id": "a3b4ba71a1a6",
-    "source": "Al Jazeera",
-    "date": "2026-12-04T21:30",
-    "headline": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
-    "excerpt": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
-    "category": "Other",
-    "location": "Gaza",
-    "addedAt": "2026-12-05T00:03:14.240749+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss"
-  },
-  {
-    "id": "3d7215488d6c",
-    "source": "Al Jazeera",
-    "date": "2026-12-04T21:12",
-    "headline": "Colombia arrests three linked to bombing attacks on media outlets",
-    "excerpt": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-12-05T00:03:14.240770+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss"
-  },
-  {
-    "id": "0187ebc4b9e2",
-    "source": "Al Jazeera",
-    "date": "2026-12-04T21:04",
-    "headline": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
-    "excerpt": "The government’s willingness to challenge Hezbollah is growing, but enforcing its decisions remains a test.",
-    "category": "Other",
-    "location": "Lebanon",
-    "addedAt": "2026-12-05T00:03:14.240796+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss"
-  },
-  {
-    "id": "eca724598cb8",
-    "source": "Al Jazeera",
-    "date": "2026-12-04T20:21",
-    "headline": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
-    "excerpt": "Intense negotiations to form a coalition government continue.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-05T00:03:14.240820+00:00",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss"
   }
 ]
