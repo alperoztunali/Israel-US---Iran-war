@@ -1,5 +1,148 @@
 [
   {
+    "id": "41fb09771ced",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T15:10",
+    "headline": "Finland says it likely shot down an armed Russian cruise missile",
+    "excerpt": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-25T16:46:01.448983+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+  },
+  {
+    "id": "1f234fa24464",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T14:29",
+    "headline": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+    "excerpt": "The pope also decries the threat of AI and people&#039;s &#039;thirst for profit and success&#039; instead of building together.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-25T16:46:01.449030+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
+  },
+  {
+    "id": "3379df7f5e20",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T13:23",
+    "headline": "Russia says ceasefire holding as both sides report thousands of violations",
+    "excerpt": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-25T16:46:01.449058+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
+  },
+  {
+    "id": "1d47c11e64aa",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T12:05",
+    "headline": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+    "excerpt": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
+    "category": "Casualties",
+    "location": "Israel",
+    "addedAt": "2026-12-25T16:46:01.449082+00:00",
+    "link": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss"
+  },
+  {
+    "id": "13b44e8f99a0",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T12:05",
+    "headline": "Sudan accuses RSF of launching attacks from Ethiopia",
+    "excerpt": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
+    "category": "Airstrike",
+    "location": "Unknown",
+    "addedAt": "2026-12-25T16:46:01.449105+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss"
+  },
+  {
+    "id": "738e455dfa03",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T11:32",
+    "headline": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+    "excerpt": "Gaza&#039;s small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-25T16:46:01.449141+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss"
+  },
+  {
+    "id": "e00e195c03ca",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T11:17",
+    "headline": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+    "excerpt": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-25T16:46:01.449171+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
+  },
+  {
+    "id": "1cfb3fa5687b",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T10:48",
+    "headline": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+    "excerpt": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-25T16:46:01.449216+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
+  },
+  {
+    "id": "c9a096e6be6d",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T10:37",
+    "headline": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+    "excerpt": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-25T16:46:01.449244+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss"
+  },
+  {
+    "id": "77bc6e239579",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T10:04",
+    "headline": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+    "excerpt": "Sudan&#039;s army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+    "category": "Airstrike",
+    "location": "Unknown",
+    "addedAt": "2026-12-25T16:46:01.449266+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss"
+  },
+  {
+    "id": "1f1c2e7016c6",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T09:54",
+    "headline": "Israel finds its military most likely killed captive soldier in Gaza",
+    "excerpt": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+    "category": "Airstrike",
+    "location": "Israel",
+    "addedAt": "2026-12-25T16:46:01.449279+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss"
+  },
+  {
+    "id": "e5128a032777",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T09:28",
+    "headline": "The language of Jesus, on the lips of Syria’s children",
+    "excerpt": "In Syria&#039;s mountains, Christians and Muslims are striving to keep their shared language alive.",
+    "category": "Other",
+    "location": "Syria",
+    "addedAt": "2026-12-25T16:46:01.449308+00:00",
+    "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss"
+  },
+  {
+    "id": "9746c6bf3d2a",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T09:00",
+    "headline": "Syrians celebrate Christmas amid instability",
+    "excerpt": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
+    "category": "Other",
+    "location": "Syria",
+    "addedAt": "2026-12-25T16:46:01.449331+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss"
+  },
+  {
     "id": "178d2c4691b8",
     "source": "Al Jazeera",
     "date": "2026-12-25T07:47",
@@ -5355,148 +5498,5 @@
     "location": "Unknown",
     "addedAt": "2026-12-06T13:05:02.854478+00:00",
     "link": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss"
-  },
-  {
-    "id": "ce9dfb326fe6",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T12:19",
-    "headline": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
-    "excerpt": "Attacks near Oman&#039;s Khasab have surged since October, with Iranian craft reportedly hiding among smugglers&#039; speedboats.",
-    "category": "Naval",
-    "location": "Iran",
-    "addedAt": "2026-12-06T13:05:02.854524+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss"
-  },
-  {
-    "id": "2ecf99e8f3d0",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T11:50",
-    "headline": "New Yorkers demand justice after Chinese chef dies from subway attack",
-    "excerpt": "New Yorkers demand justice after Chinese chef dies from subway attack",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-06T13:05:02.854563+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss"
-  },
-  {
-    "id": "95d50da7f53b",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T11:33",
-    "headline": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
-    "excerpt": "Busch is a vocal supporter of Israel and previously advocated for recognising Jerusalem as Israel&#039;s capital.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-06T13:05:02.854601+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss"
-  },
-  {
-    "id": "b54a9b40327b",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T10:25",
-    "headline": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
-    "excerpt": "President urges protesters to show restraint after Hezbollah calls for &#039;open-ended&#039; demonstrations.",
-    "category": "Other",
-    "location": "Lebanon",
-    "addedAt": "2026-12-06T13:05:02.854635+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss"
-  },
-  {
-    "id": "2dea01e2b95a",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T10:23",
-    "headline": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-    "excerpt": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.",
-    "category": "Airstrike",
-    "location": "Iran",
-    "addedAt": "2026-12-06T13:05:02.854657+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss"
-  },
-  {
-    "id": "42a007fc29d3",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T09:54",
-    "headline": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
-    "excerpt": "Russia&#039;s Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-06T13:05:02.854686+00:00",
-    "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss"
-  },
-  {
-    "id": "491a35bba198",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T07:14",
-    "headline": "Israeli settlers are targeting West Bank workers to cripple civilian life",
-    "excerpt": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-06T13:05:02.854725+00:00",
-    "link": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss"
-  },
-  {
-    "id": "a221655a2cff",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T06:17",
-    "headline": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-    "excerpt": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-12-06T13:05:02.854746+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss"
-  },
-  {
-    "id": "7bbffcac19c1",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T02:28",
-    "headline": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-    "excerpt": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-12-06T03:51:54.286081+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss"
-  },
-  {
-    "id": "ea59c8684b9b",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T02:19",
-    "headline": "Grenade injures Lebanese security forces during Hezbollah protests",
-    "excerpt": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-12-06T03:51:54.286132+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss"
-  },
-  {
-    "id": "f1478636da76",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T02:00",
-    "headline": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
-    "excerpt": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-06T03:51:54.286162+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss"
-  },
-  {
-    "id": "1e7d8f25c19b",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T01:04",
-    "headline": "New Yorkers march to honour Chinese chef killed in subway attack",
-    "excerpt": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-12-06T03:51:54.286184+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss"
-  },
-  {
-    "id": "d185531cccf8",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T00:00",
-    "headline": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
-    "excerpt": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country&#039;s highest court.",
-    "category": "Naval",
-    "location": "Iran",
-    "addedAt": "2026-12-06T03:51:54.286203+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss"
   }
 ]
