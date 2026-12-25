@@ -1,5 +1,60 @@
 [
   {
+    "id": "90b48f839d61",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T01:19",
+    "headline": "Gaza’s Christians mark fourth Christmas amid genocide",
+    "excerpt": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
+    "category": "Other",
+    "location": "Gaza",
+    "addedAt": "2026-12-25T02:17:00.488601+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss"
+  },
+  {
+    "id": "30323096ff50",
+    "source": "Al Jazeera",
+    "date": "2026-12-25T00:00",
+    "headline": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+    "excerpt": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-12-25T02:17:00.488649+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
+  },
+  {
+    "id": "7e863afde258",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T23:37",
+    "headline": "In call with Macron, Iranian president rejects cyberattack accusations",
+    "excerpt": "French president urges Tehran to stop &#039;hostile actions&#039; as Paris blames the IRGC for hacks on supermarket fridges.",
+    "category": "Other",
+    "location": "Tehran",
+    "addedAt": "2026-12-25T02:17:00.488685+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
+  },
+  {
+    "id": "2b44a8241afd",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T23:28",
+    "headline": "Libya’s eastern commander hands military command to son in succession move",
+    "excerpt": "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+    "category": "Movement",
+    "location": "Unknown",
+    "addedAt": "2026-12-25T02:17:00.488726+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss"
+  },
+  {
+    "id": "0a4495c27b1c",
+    "source": "Al Jazeera",
+    "date": "2026-12-24T19:36",
+    "headline": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+    "excerpt": "Iraqi army reports &#039;explosion&#039; in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+    "category": "Casualties",
+    "location": "Iraq",
+    "addedAt": "2026-12-25T02:17:00.488775+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss"
+  },
+  {
     "id": "cf20a159324c",
     "source": "Al Jazeera",
     "date": "2026-12-24T20:30",
@@ -5443,60 +5498,5 @@
     "location": "Unknown",
     "addedAt": "2026-12-05T22:59:12.746588+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss"
-  },
-  {
-    "id": "8b28bdd319a4",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T20:06",
-    "headline": "Is Iran’s influence weakening in Iraq?",
-    "excerpt": "Drive for state control of oil and arms rises tension with Tehran.",
-    "category": "Other",
-    "location": "Tehran",
-    "addedAt": "2026-12-05T22:59:12.746624+00:00",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss"
-  },
-  {
-    "id": "6eecb4e60443",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T19:56",
-    "headline": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
-    "excerpt": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-05T22:59:12.746662+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss"
-  },
-  {
-    "id": "deaa9f55a6e2",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T19:42",
-    "headline": "December 6 deadline looms for Israel’s government: Where do things stand?",
-    "excerpt": "Eisenkot is expected to tell Israel’s president he has a government. Ultra-Orthodox and Arab parties hold its fate.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-12-05T22:59:12.746703+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss"
-  },
-  {
-    "id": "018efb55d028",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T19:34",
-    "headline": "Doha Forum 2026: Can global trust be rebuilt?",
-    "excerpt": "Nearly 7,000 delegates from 126 countries gather at the Doha Forum amid Middle East wars and tensions.",
-    "category": "Other",
-    "location": "Doha",
-    "addedAt": "2026-12-05T22:59:12.746734+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss"
-  },
-  {
-    "id": "5663adc31cd7",
-    "source": "Al Jazeera",
-    "date": "2026-12-05T19:24",
-    "headline": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
-    "excerpt": "Hasan’s execution was the US military’s first by firing squad since 1945.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-05T22:59:12.746771+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss"
   }
 ]
