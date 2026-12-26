@@ -1,5 +1,104 @@
 [
   {
+    "id": "db9debda80ac",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T07:30",
+    "headline": "At least 14 people killed in retirement home fire in southern Brazil",
+    "excerpt": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-26T08:42:13.295148+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
+  },
+  {
+    "id": "a5e13b69bbee",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T07:22",
+    "headline": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+    "excerpt": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
+    "category": "Movement",
+    "location": "Beirut",
+    "addedAt": "2026-12-26T08:42:13.295189+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss"
+  },
+  {
+    "id": "700803477743",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T07:00",
+    "headline": "Humiliation is a pillar of Zionism",
+    "excerpt": "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-26T08:42:13.295220+00:00",
+    "link": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss"
+  },
+  {
+    "id": "69c814265136",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T06:26",
+    "headline": "War and inflation define uncertain future prospects for Iranians",
+    "excerpt": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-12-26T08:42:13.295240+00:00",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss"
+  },
+  {
+    "id": "f2881012277b",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T06:13",
+    "headline": "17 people killed in landslides and floods in Ecuador",
+    "excerpt": "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-26T08:42:13.295260+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss"
+  },
+  {
+    "id": "3a1acc153749",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T06:09",
+    "headline": "Government versus Hezbollah: Can Lebanon’s political system change?",
+    "excerpt": "The Lebanese political system could once again be in a period of transition, analysts say.",
+    "category": "Other",
+    "location": "Lebanon",
+    "addedAt": "2026-12-26T08:42:13.295292+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss"
+  },
+  {
+    "id": "a0c51928742f",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T05:16",
+    "headline": "US warship spotted near Cuba as military tensions escalate",
+    "excerpt": "US Navy warship Hershel &quot;Woody&quot; Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
+    "category": "Naval",
+    "location": "Unknown",
+    "addedAt": "2026-12-26T08:42:13.295315+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
+  },
+  {
+    "id": "0525f0813033",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T05:01",
+    "headline": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+    "excerpt": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-26T08:42:13.295349+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss"
+  },
+  {
+    "id": "9305eab7b1e3",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T04:53",
+    "headline": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+    "excerpt": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-26T08:42:13.295374+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss"
+  },
+  {
     "id": "7e549e067839",
     "source": "Al Jazeera",
     "date": "2026-12-26T01:27",
@@ -5399,104 +5498,5 @@
     "location": "Israel",
     "addedAt": "2026-12-07T02:47:23.956924+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss"
-  },
-  {
-    "id": "8dd17ad13d60",
-    "source": "Al Jazeera",
-    "date": "2026-12-07T01:14",
-    "headline": "Israeli opposition leader Eisenkot forms a government. What’s next?",
-    "excerpt": "The Knesset meets this week to vote on Eisenkot&#039;s government, which could mark the end of Netanyahu&#039;s political career.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-07T02:47:23.956966+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss"
-  },
-  {
-    "id": "fabe1f624ed9",
-    "source": "Al Jazeera",
-    "date": "2026-12-07T00:40",
-    "headline": "US military launches another boat strike in Caribbean Sea, killing two",
-    "excerpt": "The death toll from Donald Trump&#039;s boat-strike campaign has risen to more than 250 since its launch in September 2025.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-07T02:47:23.957005+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss"
-  },
-  {
-    "id": "6969bce5873d",
-    "source": "Al Jazeera",
-    "date": "2026-12-07T00:00",
-    "headline": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-    "excerpt": "US military says the fighter jet was shot down due to &#039;incorrect targeting&#039; by another US aircraft.",
-    "category": "Airstrike",
-    "location": "Iran",
-    "addedAt": "2026-12-07T02:47:23.957027+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss"
-  },
-  {
-    "id": "fb6ed2928d89",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T23:36",
-    "headline": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
-    "excerpt": "A preliminary US assessment supports Iran&#039;s claim that another US aircraft targeted the fighter jet.",
-    "category": "Airstrike",
-    "location": "Iran",
-    "addedAt": "2026-12-07T02:47:23.957056+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss"
-  },
-  {
-    "id": "7e62bbb5e0d5",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T22:19",
-    "headline": "Qatar PM says Middle East security must come from within the region",
-    "excerpt": "Sheikh Mohammed says restoring Palestinians&#039; rights is key to regional stability and normalisation with Israel.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-07T02:47:23.957089+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss"
-  },
-  {
-    "id": "7892967ee241",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T22:07",
-    "headline": "Qatar’s PM says ending violence against Palestinians is a priority",
-    "excerpt": "Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.",
-    "category": "Statement",
-    "location": "Qatar",
-    "addedAt": "2026-12-07T02:47:23.957136+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss"
-  },
-  {
-    "id": "65acd154ed34",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T21:17",
-    "headline": "Five children killed as landslide buries family home in Ecuador",
-    "excerpt": "Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-12-07T02:47:23.957168+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss"
-  },
-  {
-    "id": "38e3a7a57b91",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T21:14",
-    "headline": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
-    "excerpt": "Qatar’s Prime Minister praised US President Donald Trump’s willingness to engage with adversaries.",
-    "category": "Other",
-    "location": "Qatar",
-    "addedAt": "2026-12-07T02:47:23.957204+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss"
-  },
-  {
-    "id": "65f5d6af3e70",
-    "source": "Al Jazeera",
-    "date": "2026-12-06T21:05",
-    "headline": "Eisenkot announces new government in Israel",
-    "excerpt": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
-    "category": "Statement",
-    "location": "Israel",
-    "addedAt": "2026-12-06T21:18:48.087027+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss"
   }
 ]
