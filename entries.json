@@ -1,5 +1,49 @@
 [
   {
+    "id": "d08d841c8496",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T21:44",
+    "headline": "Halal butchery in France faces online Islamophobic attacks",
+    "excerpt": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-26T23:03:16.136445+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss"
+  },
+  {
+    "id": "a789c3621133",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T21:37",
+    "headline": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+    "excerpt": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-26T23:03:16.136488+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss"
+  },
+  {
+    "id": "7a43e25a352a",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T21:25",
+    "headline": "Poland and Finland report new Russian military airspace violations",
+    "excerpt": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-26T23:03:16.136519+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+  },
+  {
+    "id": "3ad07bd6474c",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T20:22",
+    "headline": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+    "excerpt": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+    "category": "Other",
+    "location": "Iraq",
+    "addedAt": "2026-12-26T23:03:16.136538+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss"
+  },
+  {
     "id": "4b16dcbc348d",
     "source": "Al Jazeera",
     "date": "2026-12-26T18:44",
@@ -5454,49 +5498,5 @@
     "location": "Unknown",
     "addedAt": "2026-12-08T02:53:48.334375+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss"
-  },
-  {
-    "id": "3064d411fe29",
-    "source": "Al Jazeera",
-    "date": "2026-12-07T21:14",
-    "headline": "Israeli cruise ship faces pro-Palestinian protests in Italy",
-    "excerpt": "An Israeli cruise ship carrying around 1,500 tourists was met with rival chants and protests in Catania, Italy.",
-    "category": "Missile/Drone",
-    "location": "Israel",
-    "addedAt": "2026-12-08T02:53:48.334399+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss"
-  },
-  {
-    "id": "22db5f22cc81",
-    "source": "Al Jazeera",
-    "date": "2026-12-07T21:11",
-    "headline": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-    "excerpt": "A political and legal battle is playing out on the streets of Beirut as Lebanon seeks to end Hezbollah&#039;s influence.",
-    "category": "Other",
-    "location": "Lebanon",
-    "addedAt": "2026-12-08T02:53:48.334440+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss"
-  },
-  {
-    "id": "f78b5204035f",
-    "source": "Al Jazeera",
-    "date": "2026-12-07T12:33",
-    "headline": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
-    "excerpt": "Pakistan points to Indian interference, but analysts say the attack exposes a deeper crisis rooted in Balochistan.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-12-07T12:56:41.594258+00:00",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss"
-  },
-  {
-    "id": "d9ef7bc98b72",
-    "source": "Al Jazeera",
-    "date": "2026-12-07T12:15",
-    "headline": "Eisenkot’s party says he is open to new Israeli-US attack on Iran",
-    "excerpt": "The Yashar party has denied accusations that its leader would oppose a continuation of the war against Iran.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-12-07T12:56:41.594312+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss"
   }
 ]
