@@ -1,5 +1,60 @@
 [
   {
+    "id": "5f0db371f58a",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T13:13",
+    "headline": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+    "excerpt": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
+    "category": "Casualties",
+    "location": "Israel",
+    "addedAt": "2026-12-26T15:19:54.931904+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
+  },
+  {
+    "id": "f0acd7201969",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T12:38",
+    "headline": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+    "excerpt": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+    "category": "Airstrike",
+    "location": "Iran",
+    "addedAt": "2026-12-26T15:19:54.931934+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss"
+  },
+  {
+    "id": "8b1459e7843a",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T12:17",
+    "headline": "As the US threatens Cuba, what are the possible scenarios?",
+    "excerpt": "Analysts say the possibility of US military action against the communist-led country in the near future is &#039;very real&#039;.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-26T15:19:54.931980+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss"
+  },
+  {
+    "id": "7782ae17ba38",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T09:35",
+    "headline": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+    "excerpt": "USS Hershel &#039;Woody&#039; Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
+    "category": "Naval",
+    "location": "Unknown",
+    "addedAt": "2026-12-26T15:19:54.932011+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
+  },
+  {
+    "id": "8f0c37d8f993",
+    "source": "Al Jazeera",
+    "date": "2026-12-26T09:08",
+    "headline": "Chad says 56 soldiers killed in Boko Haram attack",
+    "excerpt": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
+    "category": "Airstrike",
+    "location": "Unknown",
+    "addedAt": "2026-12-26T15:19:54.932028+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+  },
+  {
     "id": "db9debda80ac",
     "source": "Al Jazeera",
     "date": "2026-12-26T07:30",
@@ -5443,60 +5498,5 @@
     "location": "Abu Dhabi",
     "addedAt": "2026-12-07T12:56:41.594552+00:00",
     "link": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss"
-  },
-  {
-    "id": "6b04d3599e1d",
-    "source": "Al Jazeera",
-    "date": "2026-12-07T08:51",
-    "headline": "‘Eisenkot’s new government will be more stable than people think’",
-    "excerpt": "Here’s why Dan Perry believes a new Israeli government will be far more stable than people think.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-07T12:56:41.594587+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkots-new-government-will-be-more-stable-than-people?traffic_source=rss"
-  },
-  {
-    "id": "b4e64b8f2f0f",
-    "source": "Al Jazeera",
-    "date": "2026-12-07T08:07",
-    "headline": "US military attacks LPG tanker in Gulf of Oman",
-    "excerpt": "The US says it ‘disabled’ a ship in the Gulf of Oman.",
-    "category": "Naval",
-    "location": "Oman",
-    "addedAt": "2026-12-07T12:56:41.594616+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss"
-  },
-  {
-    "id": "8ab2c04b5fd7",
-    "source": "Al Jazeera",
-    "date": "2026-12-07T07:47",
-    "headline": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
-    "excerpt": "Analysts say a new Eisenkot-led Israeli government offers a managed occupation, but little else for Palestinians.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-07T12:56:41.594651+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss"
-  },
-  {
-    "id": "3ab9dd63db84",
-    "source": "Al Jazeera",
-    "date": "2026-12-07T01:24",
-    "headline": "Eisenkot wants to be different from Netanyahu",
-    "excerpt": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-07T02:47:23.956871+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss"
-  },
-  {
-    "id": "c89c3a472376",
-    "source": "Al Jazeera",
-    "date": "2026-12-07T01:22",
-    "headline": "Context as Eisenkot says he has formed a new government in Israel",
-    "excerpt": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu&#039;s rule.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-07T02:47:23.956924+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss"
   }
 ]
