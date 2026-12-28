@@ -1,5 +1,148 @@
 [
   {
+    "id": "5e41c92b7fd2",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T18:40",
+    "headline": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+    "excerpt": "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
+    "category": "Airstrike",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T19:14:13.094956+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
+  },
+  {
+    "id": "bb300c189c51",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T18:20",
+    "headline": "Damage and destruction at Cuban site after US strikes",
+    "excerpt": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
+    "category": "Naval",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T19:14:13.094991+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss"
+  },
+  {
+    "id": "98df27d1e3f5",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T18:15",
+    "headline": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+    "excerpt": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in &#039;unintentional&#039; incident.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T19:14:13.095013+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+  },
+  {
+    "id": "3e851a0391fe",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T17:12",
+    "headline": "Major airlines halt flights to Cuba after US air strikes",
+    "excerpt": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
+    "category": "Airstrike",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T19:14:13.095030+00:00",
+    "link": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss"
+  },
+  {
+    "id": "e0cbbfbaae6e",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T16:53",
+    "headline": "A happy memory turned into an obituary: The wedding photos of Gaza",
+    "excerpt": "Gaza photographer captures wedding joy, but some of her photographs later become tributes to husbands killed during war.",
+    "category": "Casualties",
+    "location": "Gaza",
+    "addedAt": "2026-12-28T19:14:13.095046+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss"
+  },
+  {
+    "id": "baa6d43632ab",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T16:45",
+    "headline": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
+    "excerpt": "Al Jazeera’s Malik Traina visits a cafe where tourists are flocking for a front-row seat of the Strait of Hormuz.",
+    "category": "Other",
+    "location": "Strait Of Hormuz",
+    "addedAt": "2026-12-28T19:14:13.095077+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss"
+  },
+  {
+    "id": "50b9daae080e",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T16:39",
+    "headline": "US Congress reacts to Trump’s military attack on Cuba",
+    "excerpt": "Democratic lawmakers accuse president of bypassing Congress, escalating tensions and dragging US into another conflict.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T19:14:13.095107+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss"
+  },
+  {
+    "id": "2ba4ea50d65c",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T16:35",
+    "headline": "US markets dip amid geopolitical tensions and Cuba military strike",
+    "excerpt": "Defence stocks outperform as broader market drops; Lockheed Martin, Northrop Grumman, and RTX see slight gains.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T19:14:13.095143+00:00",
+    "link": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss"
+  },
+  {
+    "id": "9ca28c491ab2",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T16:06",
+    "headline": "Did Cuba’s missiles, drones really pose a threat to the US?",
+    "excerpt": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T19:14:13.095165+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss"
+  },
+  {
+    "id": "43cdf64385e9",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T15:22",
+    "headline": "US launches strike on Cuba: What we know",
+    "excerpt": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T19:14:13.095190+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss"
+  },
+  {
+    "id": "a83862c915de",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T15:04",
+    "headline": "Indian students detained during protest against US strike on Cuba",
+    "excerpt": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T19:14:13.095214+00:00",
+    "link": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss"
+  },
+  {
+    "id": "f2f8d161c3a8",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T14:55",
+    "headline": "Jerusalem Daily: political divisions spill into Israeli classrooms",
+    "excerpt": "A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-28T19:14:13.095237+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss"
+  },
+  {
+    "id": "eaf367170cba",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T14:45",
+    "headline": "Cubans in Miami celebrate US strikes on Cuba",
+    "excerpt": "Cubans in Miami celebrate US strikes on Cuba",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T19:14:13.095256+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss"
+  },
+  {
     "id": "7671f12e7dd4",
     "source": "Al Jazeera",
     "date": "2026-12-28T07:51",
@@ -5355,148 +5498,5 @@
     "location": "Unknown",
     "addedAt": "2026-12-12T02:44:46.733541+00:00",
     "link": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss"
-  },
-  {
-    "id": "c1f982ccf30f",
-    "source": "Al Jazeera",
-    "date": "2026-12-12T00:00",
-    "headline": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-    "excerpt": "Houthi ballistic missiles are downed near Riyadh while fighting rises in Yemen and pressure tightens on besieged Taiz.",
-    "category": "Missile/Drone",
-    "location": "Iran",
-    "addedAt": "2026-12-12T02:44:46.733569+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss"
-  },
-  {
-    "id": "05eb7f10988d",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T23:04",
-    "headline": "At least one killed in shooting at Milwaukee Islamic centre",
-    "excerpt": "At least one person has been killed in a shooting at the Islamic Dawah Center in Milwaukee, Wisconsin.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-12-12T02:44:46.733604+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss"
-  },
-  {
-    "id": "d24784004de6",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T21:15",
-    "headline": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-    "excerpt": "A Russian strike on a municipal bus in Ukraine’s Zaporizhzhia killed 20 people.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-12-12T02:44:46.733668+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
-  },
-  {
-    "id": "0bcb219b8c57",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T21:11",
-    "headline": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
-    "excerpt": "New York Mayor Zohran Mamdani welcomed Benjamin Netanyahu’s departure as Israeli prime minister.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-12T02:44:46.733720+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss"
-  },
-  {
-    "id": "fd18b2331f2e",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T20:32",
-    "headline": "Two dead, including gunman, in shooting at Milwaukee Islamic centre",
-    "excerpt": "US police call shooting &#039;targeted attack&#039; on Muslim community, say gunman had swastika-emblazoned body armour.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-12-12T02:44:46.733750+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss"
-  },
-  {
-    "id": "0a4cab317a35",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T20:31",
-    "headline": "Can Gadi Eisenkot deliver political change in Israel?",
-    "excerpt": "New Israeli prime minister is leading a politically disparate coalition government.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-12T02:44:46.733779+00:00",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss"
-  },
-  {
-    "id": "b063b699c1f2",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T09:13",
-    "headline": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
-    "excerpt": "The cabinet boasts a heavy security profile with a former head of Shin Bet and retired major-general amongst its ranks.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-11T09:22:30.486614+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss"
-  },
-  {
-    "id": "8ff0e42f3fd4",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T08:21",
-    "headline": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
-    "excerpt": "A &#039;seven-minute war&#039; could bring countries to a standstill, leaving governments powerless to intervene.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-11T09:22:30.486661+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss"
-  },
-  {
-    "id": "f57a7579cea8",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T05:20",
-    "headline": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
-    "excerpt": "India-Canada relations in swift repair as PM Carney prioritises trade over New Delhi&#039;s alleged transnational crimes.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-11T09:22:30.486698+00:00",
-    "link": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss"
-  },
-  {
-    "id": "dd2792056dee",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T05:11",
-    "headline": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
-    "excerpt": "Pro-Hezbollah protests entered their 10th day in Beirut, with roadblocks forcing a cabinet meeting postponement.",
-    "category": "Other",
-    "location": "Beirut",
-    "addedAt": "2026-12-11T09:22:30.486726+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss"
-  },
-  {
-    "id": "d82b976951cb",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T05:04",
-    "headline": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
-    "excerpt": "Yemen&#039;s government aims to challenge Houthi control of telecoms with a new $810m Saudi-backed company.",
-    "category": "Other",
-    "location": "Yemen",
-    "addedAt": "2026-12-11T09:22:30.486752+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
-  },
-  {
-    "id": "163550fbe3b3",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T05:04",
-    "headline": "Jerusalem bakers struggle to keep traditional bread heritage alive",
-    "excerpt": "Despite new UNESCO status for traditional sesame bread, many challenges remain for ka&#039;ak al-Quds bakers.",
-    "category": "Other",
-    "location": "Jerusalem",
-    "addedAt": "2026-12-11T09:22:30.486782+00:00",
-    "link": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss"
-  },
-  {
-    "id": "00553d61d005",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T04:59",
-    "headline": "Can Eisenkot match Netanyahu’s closeness to Trump?",
-    "excerpt": "Al Jazeera’s Alan Fisher explains what Gadi Eisenkot’s leadership could mean for US-Israel ties.",
-    "category": "Naval",
-    "location": "Israel",
-    "addedAt": "2026-12-11T09:22:30.486804+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss"
   }
 ]
