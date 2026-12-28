@@ -1,5 +1,49 @@
 [
   {
+    "id": "f6c316541e44",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T00:17",
+    "headline": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+    "excerpt": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+    "category": "Diplomatic",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T01:11:23.058654+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss"
+  },
+  {
+    "id": "4772a2506088",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T00:00",
+    "headline": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+    "excerpt": "Iran says it shot down a US drone and that two oil tankers have caught fire after hitting mines in the Strait of Hormuz.",
+    "category": "Missile/Drone",
+    "location": "Tehran",
+    "addedAt": "2026-12-28T01:11:23.058682+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss"
+  },
+  {
+    "id": "982e44aeba6f",
+    "source": "Al Jazeera",
+    "date": "2026-12-27T23:30",
+    "headline": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+    "excerpt": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T01:11:23.058710+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss"
+  },
+  {
+    "id": "59ed0b71c8b6",
+    "source": "Al Jazeera",
+    "date": "2026-12-27T22:41",
+    "headline": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+    "excerpt": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-28T01:11:23.058733+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss"
+  },
+  {
     "id": "9922ddcf9419",
     "source": "Al Jazeera",
     "date": "2026-12-27T20:50",
@@ -5454,49 +5498,5 @@
     "location": "Iran",
     "addedAt": "2026-12-10T18:19:43.809060+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/qatar-forecasts-5-4bn-budget-deficit-as-iran-war-hits-revenue?traffic_source=rss"
-  },
-  {
-    "id": "5e66c750a32c",
-    "source": "Al Jazeera",
-    "date": "2026-12-10T14:04",
-    "headline": "Lebanon protests live: Hezbollah supporters take to the streets of Beirut",
-    "excerpt": "Hezbollah supporters demonstrate in capital in what they have labelled an &#039;existential&#039; fight against authorities.",
-    "category": "Other",
-    "location": "Lebanon",
-    "addedAt": "2026-12-10T18:19:43.809091+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut?traffic_source=rss"
-  },
-  {
-    "id": "3709f85fdb4b",
-    "source": "Al Jazeera",
-    "date": "2026-12-10T02:36",
-    "headline": "Iraq bans Grand Theft Auto VI",
-    "excerpt": "The country&#039;s media regulator says society and children must be protected from &#039;harmful&#039; content.",
-    "category": "Other",
-    "location": "Iraq",
-    "addedAt": "2026-12-10T03:08:19.644062+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss"
-  },
-  {
-    "id": "fc0e4d275072",
-    "source": "Al Jazeera",
-    "date": "2026-12-10T02:00",
-    "headline": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-    "excerpt": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
-    "category": "Diplomatic",
-    "location": "Uae",
-    "addedAt": "2026-12-10T03:08:19.644093+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss"
-  },
-  {
-    "id": "3895cd1576d6",
-    "source": "Al Jazeera",
-    "date": "2026-12-10T01:16",
-    "headline": "Hezbollah supporters clash with riot police on ninth day of protests",
-    "excerpt": "Hezbollah supporters clashed overnight with riot police near Beirut&#039;s Grand Serail, the official HQ of Lebanon&#039;s PM.",
-    "category": "Other",
-    "location": "Lebanon",
-    "addedAt": "2026-12-10T03:08:19.644114+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss"
   }
 ]
