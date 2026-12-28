@@ -1,5 +1,104 @@
 [
   {
+    "id": "7671f12e7dd4",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T07:51",
+    "headline": "Political earthquake: Serbia elects student-backed professor as president",
+    "excerpt": "Anticorruption candidate Radomir Saicic elected Serbia&#039;s president, ending Aleksandar Vucic’s long grip on power.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T08:14:23.406233+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss"
+  },
+  {
+    "id": "9aa69e7f402c",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T07:20",
+    "headline": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+    "excerpt": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
+    "category": "Other",
+    "location": "Beirut",
+    "addedAt": "2026-12-28T08:14:23.406275+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss"
+  },
+  {
+    "id": "2d746a3f9970",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T07:15",
+    "headline": "US strikes Cuba live: Trump announces Havana port attacks",
+    "excerpt": "US President Donald Trump has said the United States launched a strike against Cuba.",
+    "category": "Statement",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T08:14:23.406302+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+  },
+  {
+    "id": "b0dbebdc0f41",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T07:14",
+    "headline": "Trump says US launched strike against Cuba",
+    "excerpt": "US president says attack destroyed a military facility and a naval shipyard in Cuba&#039;s capital, Havana.",
+    "category": "Naval",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T08:14:23.406322+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+  },
+  {
+    "id": "a4b6f3b71fd9",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T07:12",
+    "headline": "Israeli air strike interrupts live report in eastern Lebanon",
+    "excerpt": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
+    "category": "Airstrike",
+    "location": "Israel",
+    "addedAt": "2026-12-28T08:14:23.406333+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss"
+  },
+  {
+    "id": "a740d6d31d78",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T03:55",
+    "headline": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+    "excerpt": "The US president resumes attacks on the central bank, demanding lower interest rates.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T08:14:23.406366+00:00",
+    "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss"
+  },
+  {
+    "id": "c8dbd4f30a59",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T03:41",
+    "headline": "Japan executes two death-row inmates",
+    "excerpt": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-28T08:14:23.406384+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss"
+  },
+  {
+    "id": "dfd08488e060",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T02:16",
+    "headline": "Three explosions in Beirut’s southern suburbs",
+    "excerpt": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
+    "category": "Other",
+    "location": "Beirut",
+    "addedAt": "2026-12-28T08:14:23.406418+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss"
+  },
+  {
+    "id": "8857207ad14b",
+    "source": "Al Jazeera",
+    "date": "2026-12-28T01:52",
+    "headline": "Three blasts rock Lebanon’s Beirut suburbs",
+    "excerpt": "Lebanese lawmaker says explosions caused by accident at a shoe factory, and there are no deaths or injuries.",
+    "category": "Casualties",
+    "location": "Lebanon",
+    "addedAt": "2026-12-28T08:14:23.406437+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss"
+  },
+  {
     "id": "f6c316541e44",
     "source": "Al Jazeera",
     "date": "2026-12-28T00:17",
@@ -5399,104 +5498,5 @@
     "location": "Israel",
     "addedAt": "2026-12-11T09:22:30.486804+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss"
-  },
-  {
-    "id": "16b39fb41625",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T04:16",
-    "headline": "US House votes again to end war on Iran, with support of four Republicans",
-    "excerpt": "Four Republicans join Democrats in backing the measure as lawmakers also push to cut funding for the war.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-12-11T09:22:30.486835+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss"
-  },
-  {
-    "id": "1fda22ed72c3",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T02:45",
-    "headline": "Netanyahu is out. So what’s next for Palestinians?",
-    "excerpt": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-11T09:22:30.486860+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss"
-  },
-  {
-    "id": "04b2f6272f3a",
-    "source": "Al Jazeera",
-    "date": "2026-12-11T02:23",
-    "headline": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
-    "excerpt": "Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-11T09:22:30.486887+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss"
-  },
-  {
-    "id": "ee33764efd7f",
-    "source": "Al Jazeera",
-    "date": "2026-12-10T17:09",
-    "headline": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
-    "excerpt": "Opposition leader and former military chief Gadi Eisenkot addressed the Israeli Knesset ahead of a confidence vote.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-10T18:19:43.808878+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss"
-  },
-  {
-    "id": "2ca64ecc85b3",
-    "source": "Al Jazeera",
-    "date": "2026-12-10T16:52",
-    "headline": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
-    "excerpt": "Statement came as Knesset set to hold confidence vote on Eisenkot coalition that could end Netanyahu&#039;s tenure.",
-    "category": "Statement",
-    "location": "Israel",
-    "addedAt": "2026-12-10T18:19:43.808932+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss"
-  },
-  {
-    "id": "f700bb2d92ad",
-    "source": "Al Jazeera",
-    "date": "2026-12-10T16:34",
-    "headline": "Iran closes some schools to save energy as Rubio defends US pressure",
-    "excerpt": "US says Tehran is ‘hurting’ as schools, universities shut in at least five provinces amid energy shortages.",
-    "category": "Other",
-    "location": "Tehran",
-    "addedAt": "2026-12-10T18:19:43.808968+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss"
-  },
-  {
-    "id": "1eef093e3537",
-    "source": "Al Jazeera",
-    "date": "2026-12-10T15:43",
-    "headline": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
-    "excerpt": "Memo reveals that sheer military superiority does not always lead to victory, nor can it predict political outcomes.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-12-10T18:19:43.809004+00:00",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss"
-  },
-  {
-    "id": "3e94a2ebcd5c",
-    "source": "Al Jazeera",
-    "date": "2026-12-10T15:41",
-    "headline": "Deadly Russian air strike hits northern Ukraine shopping centre",
-    "excerpt": "A Russian air attack on a shopping centre in the northern Ukrainian city of Chernihiv has killed at least one person.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-12-10T18:19:43.809027+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre?traffic_source=rss"
-  },
-  {
-    "id": "ae9083affd45",
-    "source": "Al Jazeera",
-    "date": "2026-12-10T15:36",
-    "headline": "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue",
-    "excerpt": "Qatar expects a $5.4bn budget deficit in 2027 due to conflicts in the Middle East and the Strait of Hormuz blockade.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-12-10T18:19:43.809060+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/qatar-forecasts-5-4bn-budget-deficit-as-iran-war-hits-revenue?traffic_source=rss"
   }
 ]
