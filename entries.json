@@ -1,5 +1,104 @@
 [
   {
+    "id": "93c6925425ed",
+    "source": "Al Jazeera",
+    "date": "2026-12-29T09:17",
+    "headline": "Seven killed as ethnic violence flares in India’s Manipur",
+    "excerpt": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2026-12-29T09:57:53.801671+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss"
+  },
+  {
+    "id": "0383fe28a868",
+    "source": "Al Jazeera",
+    "date": "2026-12-29T07:42",
+    "headline": "Children in Yemen’s Sanaa live in fear of going to school",
+    "excerpt": "Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children&#039;s lives.",
+    "category": "Airstrike",
+    "location": "Yemen",
+    "addedAt": "2026-12-29T09:57:53.801710+00:00",
+    "link": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss"
+  },
+  {
+    "id": "3989d30bb032",
+    "source": "Al Jazeera",
+    "date": "2026-12-29T07:39",
+    "headline": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+    "excerpt": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-29T09:57:53.801754+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss"
+  },
+  {
+    "id": "acec83040231",
+    "source": "Al Jazeera",
+    "date": "2026-12-29T07:05",
+    "headline": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+    "excerpt": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington&#039;s military actions.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-29T09:57:53.801793+00:00",
+    "link": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss"
+  },
+  {
+    "id": "5972169decea",
+    "source": "Al Jazeera",
+    "date": "2026-12-29T06:37",
+    "headline": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+    "excerpt": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
+    "category": "Naval",
+    "location": "Qatar",
+    "addedAt": "2026-12-29T09:57:53.801820+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss"
+  },
+  {
+    "id": "cdd188b9f6c8",
+    "source": "Al Jazeera",
+    "date": "2026-12-29T06:31",
+    "headline": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+    "excerpt": "Foreign minister&#039;s yearend speech on US-China relations includes criticism of &#039;arbitrary&#039; US attack on Cuba.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-29T09:57:53.801866+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss"
+  },
+  {
+    "id": "6698da7e4d3b",
+    "source": "Al Jazeera",
+    "date": "2026-12-29T05:45",
+    "headline": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+    "excerpt": "Iran&#039;s Foreign Minister Abbas Araghchi calls the US a &#039;significant and urgent threat&#039; to global peace.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-12-29T09:57:53.801893+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss"
+  },
+  {
+    "id": "65f807f4d76b",
+    "source": "Al Jazeera",
+    "date": "2026-12-29T05:22",
+    "headline": "Thousands march in Havana to condemn US military strikes",
+    "excerpt": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-29T09:57:53.801939+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss"
+  },
+  {
+    "id": "8d4b9831afec",
+    "source": "Al Jazeera",
+    "date": "2026-12-29T02:30",
+    "headline": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+    "excerpt": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-29T09:57:53.801980+00:00",
+    "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss"
+  },
+  {
     "id": "ae8b625cb997",
     "source": "Al Jazeera",
     "date": "2026-12-29T02:11",
@@ -5399,104 +5498,5 @@
     "location": "Israel",
     "addedAt": "2026-12-13T22:53:09.693507+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss"
-  },
-  {
-    "id": "f87a1cb1a024",
-    "source": "Al Jazeera",
-    "date": "2026-12-13T06:28",
-    "headline": "What the Houthis really want",
-    "excerpt": "The ideology of the group reveals its endgame in the Yemen war.",
-    "category": "Other",
-    "location": "Yemen",
-    "addedAt": "2026-12-13T07:01:09.924721+00:00",
-    "link": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss"
-  },
-  {
-    "id": "aefe53aed8eb",
-    "source": "Al Jazeera",
-    "date": "2026-12-13T06:25",
-    "headline": "Hezbollah supporters protest in Lebanon for 12th straight day",
-    "excerpt": "Hezbollah supporters staged protests in Lebanon for a 12th consecutive day, clashing with security forces.",
-    "category": "Movement",
-    "location": "Lebanon",
-    "addedAt": "2026-12-13T07:01:09.924758+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss"
-  },
-  {
-    "id": "742f37fe1407",
-    "source": "Al Jazeera",
-    "date": "2026-12-13T06:24",
-    "headline": "Israel’s new government seals the exclusion of Palestinian citizens",
-    "excerpt": "It is now clear that whatever concessions Palestinians make they will not be allowed access to power in Israel.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-13T07:01:09.924787+00:00",
-    "link": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss"
-  },
-  {
-    "id": "3eb29f0dddb8",
-    "source": "Al Jazeera",
-    "date": "2026-12-13T06:06",
-    "headline": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
-    "excerpt": "US Ambassador to Israel, Mike Huckabee claimed Palestinians commit more violence than Israelis in the occupied West Bank",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-13T07:01:09.924810+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss"
-  },
-  {
-    "id": "4c89730dec64",
-    "source": "Al Jazeera",
-    "date": "2026-12-13T03:25",
-    "headline": "Trump says Milwaukee mosque shooting ‘terrible thing’",
-    "excerpt": "Clash occurs outside Islamic Dawah Center when far-right influencer drives past protesters who denounce fatal attack.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-13T07:01:09.924841+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss"
-  },
-  {
-    "id": "067e86cb81f1",
-    "source": "Al Jazeera",
-    "date": "2026-12-13T02:51",
-    "headline": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
-    "excerpt": "Thousands of Israelis took to the streets of Tel Aviv to protest Gadi Eisenkot’s government.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-13T07:01:09.924870+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss"
-  },
-  {
-    "id": "f8aabe6a7c11",
-    "source": "Al Jazeera",
-    "date": "2026-12-13T02:15",
-    "headline": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
-    "excerpt": "Attendees demand accountability for Jacky Liang Jiecai&#039;s attackers and reforms to better protect immigrant families.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-13T07:01:09.924898+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss"
-  },
-  {
-    "id": "199ab74b018f",
-    "source": "Al Jazeera",
-    "date": "2026-12-13T01:18",
-    "headline": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
-    "excerpt": "A gunman livestreamed a deadly attack on a Milwaukee mosque despite Kick’s ban on violent extremism.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-12-13T07:01:09.924930+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss"
-  },
-  {
-    "id": "86fce318f5c5",
-    "source": "Al Jazeera",
-    "date": "2026-12-13T00:28",
-    "headline": "Israelis hold rival rallies for and against Eisenkot’s new government",
-    "excerpt": "Thousands-strong demonstrations take place at the end of Gadi Eisenkot&#039;s second full day as Israel&#039;s new prime minister.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-13T07:01:09.924957+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss"
   }
 ]
