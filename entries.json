@@ -1,5 +1,104 @@
 [
   {
+    "id": "c0b1dc8ed5fc",
+    "source": "Al Jazeera",
+    "date": "2026-12-30T02:59",
+    "headline": "Trump says Rubio holding daily talks with Cuba after US strikes",
+    "excerpt": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
+    "category": "Diplomatic",
+    "location": "Unknown",
+    "addedAt": "2026-12-30T03:40:16.268670+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
+  },
+  {
+    "id": "e18cfc882201",
+    "source": "Al Jazeera",
+    "date": "2026-12-30T02:30",
+    "headline": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+    "excerpt": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+    "category": "Missile/Drone",
+    "location": "Yemen",
+    "addedAt": "2026-12-30T03:40:16.268729+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
+  },
+  {
+    "id": "7aeec14b9c34",
+    "source": "Al Jazeera",
+    "date": "2026-12-30T00:45",
+    "headline": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+    "excerpt": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-30T03:40:16.268781+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss"
+  },
+  {
+    "id": "b523097210b6",
+    "source": "Al Jazeera",
+    "date": "2026-12-30T00:01",
+    "headline": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+    "excerpt": "Border residents weigh security concerns against family ties and livelihoods.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-30T03:40:16.268819+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss"
+  },
+  {
+    "id": "aff93a822394",
+    "source": "Al Jazeera",
+    "date": "2026-12-30T00:00",
+    "headline": "Iran war live: Trump says US ‘not fighting very much, just hanging around’",
+    "excerpt": "US president says Iran &#039;holding out&#039; over Democratic &#039;retribution&#039; threats once the party takes Congress on January 3.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2026-12-30T03:40:16.268858+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss"
+  },
+  {
+    "id": "690f3ec59780",
+    "source": "Al Jazeera",
+    "date": "2026-12-29T23:44",
+    "headline": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+    "excerpt": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-30T03:40:16.268899+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss"
+  },
+  {
+    "id": "3c55b28d0ddc",
+    "source": "Al Jazeera",
+    "date": "2026-12-29T23:42",
+    "headline": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+    "excerpt": "South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-12-30T03:40:16.268935+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
+  },
+  {
+    "id": "25a74da75ade",
+    "source": "Al Jazeera",
+    "date": "2026-12-29T23:24",
+    "headline": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+    "excerpt": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-30T03:40:16.268977+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+  },
+  {
+    "id": "b08cb3ccf5bb",
+    "source": "Al Jazeera",
+    "date": "2026-12-29T23:12",
+    "headline": "Palestinian-American father held in Israel’s Ofer prison without charge",
+    "excerpt": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+    "category": "Movement",
+    "location": "Israel",
+    "addedAt": "2026-12-30T03:40:16.269010+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss"
+  },
+  {
     "id": "e00ef2d71d33",
     "source": "Al Jazeera",
     "date": "2026-12-29T21:44",
@@ -5399,104 +5498,5 @@
     "location": "Unknown",
     "addedAt": "2026-12-16T03:39:27.500981+00:00",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss"
-  },
-  {
-    "id": "d27d47a22faa",
-    "source": "Al Jazeera",
-    "date": "2026-12-16T02:09",
-    "headline": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-    "excerpt": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-12-16T03:39:27.501002+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss"
-  },
-  {
-    "id": "a130dc417bbc",
-    "source": "Al Jazeera",
-    "date": "2026-12-16T02:07",
-    "headline": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
-    "excerpt": "Kataib Hezbollah-linked fighters given 72 hours to move to designated camps and report to government security unit.",
-    "category": "Airstrike",
-    "location": "Iraq",
-    "addedAt": "2026-12-16T03:39:27.501018+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss"
-  },
-  {
-    "id": "b040d9ad3287",
-    "source": "Al Jazeera",
-    "date": "2026-12-16T01:56",
-    "headline": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
-    "excerpt": "The shooting comes less than two weeks after separatists attacked a major mining project in the mineral-rich province.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-16T03:39:27.501050+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss"
-  },
-  {
-    "id": "c961d184499a",
-    "source": "Al Jazeera",
-    "date": "2026-12-16T00:11",
-    "headline": "How is Sudan’s war testing regional alliances?",
-    "excerpt": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-16T03:39:27.501084+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss"
-  },
-  {
-    "id": "da988b713b3b",
-    "source": "Al Jazeera",
-    "date": "2026-12-16T00:00",
-    "headline": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-    "excerpt": "Iran&#039;s security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it.",
-    "category": "Other",
-    "location": "Tehran",
-    "addedAt": "2026-12-16T03:39:27.501111+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss"
-  },
-  {
-    "id": "f16427cf12cc",
-    "source": "Al Jazeera",
-    "date": "2026-12-15T23:38",
-    "headline": "Protesters target British company with links to Israeli arms firm",
-    "excerpt": "Activists smashed windows and sprayed paint on TT Electronics’ office protesting the company’s links with Elbit Systems.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-16T03:39:27.501159+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss"
-  },
-  {
-    "id": "3e49a7af930a",
-    "source": "Al Jazeera",
-    "date": "2026-12-15T23:22",
-    "headline": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
-    "excerpt": "Palestinian VP Hussein al-Sheikh urged Israel to allow aid into Gaza and end settler violence.",
-    "category": "Statement",
-    "location": "Israel",
-    "addedAt": "2026-12-16T03:39:27.501183+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss"
-  },
-  {
-    "id": "a406f7ba4aee",
-    "source": "Al Jazeera",
-    "date": "2026-12-15T22:40",
-    "headline": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
-    "excerpt": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-12-16T03:39:27.501205+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss"
-  },
-  {
-    "id": "f7f9308d4414",
-    "source": "Al Jazeera",
-    "date": "2026-12-15T07:03",
-    "headline": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
-    "excerpt": "The Russian president says sanctions on Moscow have brought &#039;deindustrialisation to Europe&#039;.",
-    "category": "Diplomatic",
-    "location": "Unknown",
-    "addedAt": "2026-12-15T07:59:32.473399+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss"
   }
 ]
