@@ -1,5 +1,104 @@
 [
   {
+    "id": "adb55b8ccaff",
+    "source": "Al Jazeera",
+    "date": "2026-12-31T04:28",
+    "headline": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+    "excerpt": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen&#039;s escalating conflict.",
+    "category": "Other",
+    "location": "Yemen",
+    "addedAt": "2026-12-31T06:28:45.225969+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss"
+  },
+  {
+    "id": "db52f5c29fc3",
+    "source": "Al Jazeera",
+    "date": "2026-12-31T03:05",
+    "headline": "Israeli president condemns racist attacks against Arab minority",
+    "excerpt": "Israeli President, Isaac Herzog, condemned racist attacks against  Palestinian citizens of Israel.",
+    "category": "Other",
+    "location": "Israel",
+    "addedAt": "2026-12-31T06:28:45.226000+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss"
+  },
+  {
+    "id": "27ea3de1248d",
+    "source": "Al Jazeera",
+    "date": "2026-12-31T03:03",
+    "headline": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+    "excerpt": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
+    "category": "Movement",
+    "location": "Lebanon",
+    "addedAt": "2026-12-31T06:28:45.226022+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss"
+  },
+  {
+    "id": "96db50d718fa",
+    "source": "Al Jazeera",
+    "date": "2026-12-31T01:25",
+    "headline": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+    "excerpt": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-31T06:28:45.226053+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss"
+  },
+  {
+    "id": "dd78a0a6c53c",
+    "source": "Al Jazeera",
+    "date": "2026-12-31T00:45",
+    "headline": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+    "excerpt": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+    "category": "Missile/Drone",
+    "location": "Israel",
+    "addedAt": "2026-12-31T06:28:45.226063+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss"
+  },
+  {
+    "id": "8cc191fc1639",
+    "source": "Al Jazeera",
+    "date": "2026-12-31T00:40",
+    "headline": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
+    "excerpt": "Sudanese army source says there are indications Al Jazeera team was deliberately targeted in drone attack on hotel.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-31T06:28:45.226082+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss"
+  },
+  {
+    "id": "04b9fa78c9a4",
+    "source": "Al Jazeera",
+    "date": "2026-12-31T00:06",
+    "headline": "Why does Gadarif matter in Sudan’s war?",
+    "excerpt": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2026-12-31T06:28:45.226109+00:00",
+    "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss"
+  },
+  {
+    "id": "39ad63decbf1",
+    "source": "Al Jazeera",
+    "date": "2026-12-31T00:00",
+    "headline": "Hong Kong lights up skies with its largest-ever drone show",
+    "excerpt": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2026-12-31T06:28:45.226131+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss"
+  },
+  {
+    "id": "f940405cdb93",
+    "source": "Al Jazeera",
+    "date": "2026-12-31T00:00",
+    "headline": "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
+    "excerpt": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+    "category": "Naval",
+    "location": "Iran",
+    "addedAt": "2026-12-31T06:28:45.226146+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
+  },
+  {
     "id": "bb848b58fff3",
     "source": "Al Jazeera",
     "date": "2026-12-30T23:29",
@@ -5399,104 +5498,5 @@
     "location": "Israel",
     "addedAt": "2026-12-17T09:28:47.297236+00:00",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss"
-  },
-  {
-    "id": "1a72b895216e",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T05:40",
-    "headline": "Why are the Houthis targeting Yemen’s coastguard?",
-    "excerpt": "Over a decade of embargoes, blockades and naval raids have not been enough to cut the armed group&#039;s weapons supplies.",
-    "category": "Naval",
-    "location": "Yemen",
-    "addedAt": "2026-12-17T09:28:47.297271+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss"
-  },
-  {
-    "id": "12c6873c0f64",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T05:31",
-    "headline": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
-    "excerpt": "Sworn in this year, 41-year-old PM is viewed by many as ambitious and capable, but political divisions cast a shadow.",
-    "category": "Other",
-    "location": "Iraq",
-    "addedAt": "2026-12-17T09:28:47.297302+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss"
-  },
-  {
-    "id": "bd79bc025a81",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T01:02",
-    "headline": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-    "excerpt": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-12-17T02:51:18.262067+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss"
-  },
-  {
-    "id": "b028343c3dd2",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T00:24",
-    "headline": "Israeli attack on UN troops raises questions over Syria mission",
-    "excerpt": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-12-17T02:51:18.262098+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss"
-  },
-  {
-    "id": "d1d2b338ae1c",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T00:21",
-    "headline": "Outrage after Israeli strike on UN facility in Syria kills four",
-    "excerpt": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-12-17T02:51:18.262115+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss"
-  },
-  {
-    "id": "8869fc864190",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T00:07",
-    "headline": "Another miserable night in Gaza",
-    "excerpt": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
-    "category": "Other",
-    "location": "Gaza",
-    "addedAt": "2026-12-17T02:51:18.262138+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss"
-  },
-  {
-    "id": "77a4f319071c",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T00:00",
-    "headline": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-    "excerpt": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
-    "category": "Casualties",
-    "location": "Iran",
-    "addedAt": "2026-12-17T02:51:18.262153+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss"
-  },
-  {
-    "id": "d7433a571a6e",
-    "source": "Al Jazeera",
-    "date": "2026-12-16T23:57",
-    "headline": "Oil tanker sunk, four crew missing after attack off Djibouti",
-    "excerpt": "UK maritime agency reports &#039;multiple casualties&#039; but does not say who was behind the attack in the key waterway.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-12-17T02:51:18.262175+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss"
-  },
-  {
-    "id": "c26feaf74475",
-    "source": "Al Jazeera",
-    "date": "2026-12-16T22:32",
-    "headline": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-    "excerpt": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
-    "category": "Other",
-    "location": "Beirut",
-    "addedAt": "2026-12-17T02:51:18.262205+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss"
   }
 ]
