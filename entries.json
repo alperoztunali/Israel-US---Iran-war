@@ -1,5 +1,115 @@
 [
   {
+    "id": "482c9c8beed7",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T08:43",
+    "headline": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+    "excerpt": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
+    "category": "Casualties",
+    "location": "Unknown",
+    "addedAt": "2027-01-01T09:50:07.595520+00:00",
+    "link": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss"
+  },
+  {
+    "id": "b76914263d85",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T08:36",
+    "headline": "Israeli attacks in Gaza kill 14, including two children",
+    "excerpt": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
+    "category": "Casualties",
+    "location": "Israel",
+    "addedAt": "2027-01-01T09:50:07.595549+00:00",
+    "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss"
+  },
+  {
+    "id": "da615076dfd3",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T08:12",
+    "headline": "From Havana: Cuba on edge amid fears of another US attack",
+    "excerpt": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+    "category": "Statement",
+    "location": "Unknown",
+    "addedAt": "2027-01-01T09:50:07.595580+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss"
+  },
+  {
+    "id": "b471c629bfb9",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T08:07",
+    "headline": "Iran to host foreign ministers of five nations for regional security talks",
+    "excerpt": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
+    "category": "Diplomatic",
+    "location": "Tehran",
+    "addedAt": "2027-01-01T09:50:07.595602+00:00",
+    "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss"
+  },
+  {
+    "id": "eed0e42f7eed",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T07:10",
+    "headline": "Eisenkot is carrying on Netanyahu’s settlement project",
+    "excerpt": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
+    "category": "Naval",
+    "location": "Israel",
+    "addedAt": "2027-01-01T09:50:07.595635+00:00",
+    "link": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss"
+  },
+  {
+    "id": "25e3a14d6510",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T07:10",
+    "headline": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+    "excerpt": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2027-01-01T09:50:07.595658+00:00",
+    "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss"
+  },
+  {
+    "id": "c1d336b68a12",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T07:06",
+    "headline": "Latin America’s failure to stand together on Cuba emboldens Trump",
+    "excerpt": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2027-01-01T09:50:07.595691+00:00",
+    "link": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss"
+  },
+  {
+    "id": "821c6910bade",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T07:04",
+    "headline": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+    "excerpt": "Ali al-Zaidi&#039;s efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
+    "category": "Other",
+    "location": "Iran",
+    "addedAt": "2027-01-01T09:50:07.595725+00:00",
+    "link": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss"
+  },
+  {
+    "id": "e24f9bc4a47d",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T06:48",
+    "headline": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+    "excerpt": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
+    "category": "Other",
+    "location": "Beirut",
+    "addedAt": "2027-01-01T09:50:07.595753+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss"
+  },
+  {
+    "id": "92514abdce6a",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T02:47",
+    "headline": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+    "excerpt": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2027-01-01T09:50:07.595775+00:00",
+    "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss"
+  },
+  {
     "id": "72e089c20cac",
     "source": "Al Jazeera",
     "date": "2027-01-01T01:34",
@@ -5388,115 +5498,5 @@
     "location": "Israel",
     "addedAt": "2026-12-18T11:01:33.157891+00:00",
     "link": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss"
-  },
-  {
-    "id": "9479335b6879",
-    "source": "Al Jazeera",
-    "date": "2026-12-18T07:57",
-    "headline": "Qatar continuing mediation efforts between US and Iran, prime minister says",
-    "excerpt": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
-    "category": "Other",
-    "location": "Tehran",
-    "addedAt": "2026-12-18T11:01:33.157910+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss"
-  },
-  {
-    "id": "6f1373b6504c",
-    "source": "Al Jazeera",
-    "date": "2026-12-18T07:49",
-    "headline": "UN envoys demand accountability over Israeli killing of peacekeepers",
-    "excerpt": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-12-18T11:01:33.157926+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss"
-  },
-  {
-    "id": "6fc2928db797",
-    "source": "Al Jazeera",
-    "date": "2026-12-18T07:31",
-    "headline": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
-    "excerpt": "Los Blancos joined Barcelona, Atletico Madrid and defending champions Real Sociedad in the last 16 of the Spanish Cup.",
-    "category": "Other",
-    "location": "Unknown",
-    "addedAt": "2026-12-18T11:01:33.157950+00:00",
-    "link": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss"
-  },
-  {
-    "id": "f6e1fbe8a5af",
-    "source": "Al Jazeera",
-    "date": "2026-12-18T07:30",
-    "headline": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
-    "excerpt": "Experts anticipate Israel&#039;s new government may show greater willingness to advance the stalled Gaza peace plan.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-18T11:01:33.157985+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss"
-  },
-  {
-    "id": "fcaddd12c02e",
-    "source": "Al Jazeera",
-    "date": "2026-12-18T07:23",
-    "headline": "US military strike on boat in the Caribbean kills three people",
-    "excerpt": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
-    "category": "Casualties",
-    "location": "Unknown",
-    "addedAt": "2026-12-18T11:01:33.158002+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss"
-  },
-  {
-    "id": "7960fc3808cf",
-    "source": "Al Jazeera",
-    "date": "2026-12-18T03:53",
-    "headline": "Israelis block roads in violent anti-government protests",
-    "excerpt": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
-    "category": "Other",
-    "location": "Israel",
-    "addedAt": "2026-12-18T04:47:43.977156+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss"
-  },
-  {
-    "id": "afd03597e06c",
-    "source": "Al Jazeera",
-    "date": "2026-12-18T03:46",
-    "headline": "Cuba strengthens defences as US military pressure mounts",
-    "excerpt": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
-    "category": "Airstrike",
-    "location": "Unknown",
-    "addedAt": "2026-12-18T04:47:43.977191+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss"
-  },
-  {
-    "id": "840d3294e693",
-    "source": "Al Jazeera",
-    "date": "2026-12-18T03:39",
-    "headline": "Romania says it foiled multiple Russian-linked sabotage attempts",
-    "excerpt": "The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites.",
-    "category": "Missile/Drone",
-    "location": "Oman",
-    "addedAt": "2026-12-18T04:47:43.977212+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss"
-  },
-  {
-    "id": "cdb4e1ce74be",
-    "source": "Al Jazeera",
-    "date": "2026-12-18T01:28",
-    "headline": "Canada suggests Iran link to Toronto shootings, offers few details",
-    "excerpt": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
-    "category": "Other",
-    "location": "Tehran",
-    "addedAt": "2026-12-18T04:47:43.977239+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss"
-  },
-  {
-    "id": "1f2cb23d72cc",
-    "source": "Al Jazeera",
-    "date": "2026-12-18T00:07",
-    "headline": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-    "excerpt": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
-    "category": "Diplomatic",
-    "location": "Gaza",
-    "addedAt": "2026-12-18T04:47:43.977260+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
   }
 ]
