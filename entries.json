@@ -1,5 +1,71 @@
 [
   {
+    "id": "72e089c20cac",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T01:34",
+    "headline": "Nigeria recalls UN ambassador over Cuba remarks",
+    "excerpt": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2027-01-01T02:00:57.506980+00:00",
+    "link": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss"
+  },
+  {
+    "id": "63941a210863",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T00:58",
+    "headline": "Betting on the Cuba strike: What we know",
+    "excerpt": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2027-01-01T02:00:57.507020+00:00",
+    "link": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss"
+  },
+  {
+    "id": "949d58b9b61b",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T00:17",
+    "headline": "US raises tariffs on Canadian autos from 25 to 35 percent",
+    "excerpt": "Trump says Canada has been &#039;ripping us off for years&#039; as he escalates tensions with the US&#039;s neighbour.",
+    "category": "Other",
+    "location": "Unknown",
+    "addedAt": "2027-01-01T02:00:57.507047+00:00",
+    "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+  },
+  {
+    "id": "644ee942deef",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T00:16",
+    "headline": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+    "excerpt": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+    "category": "Diplomatic",
+    "location": "Tehran",
+    "addedAt": "2027-01-01T02:00:57.507075+00:00",
+    "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+  },
+  {
+    "id": "01d092e6d351",
+    "source": "Al Jazeera",
+    "date": "2027-01-01T00:00",
+    "headline": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+    "excerpt": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
+    "category": "Other",
+    "location": "Tehran",
+    "addedAt": "2027-01-01T02:00:57.507104+00:00",
+    "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
+  },
+  {
+    "id": "f06b4315fb05",
+    "source": "Al Jazeera",
+    "date": "2026-12-31T21:17",
+    "headline": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+    "excerpt": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+    "category": "Missile/Drone",
+    "location": "Unknown",
+    "addedAt": "2027-01-01T02:00:57.507127+00:00",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss"
+  },
+  {
     "id": "70f6114aaccd",
     "source": "Al Jazeera",
     "date": "2026-12-31T20:46",
@@ -5432,71 +5498,5 @@
     "location": "Gaza",
     "addedAt": "2026-12-18T04:47:43.977260+00:00",
     "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
-  },
-  {
-    "id": "2266a71c5c27",
-    "source": "Al Jazeera",
-    "date": "2026-12-18T00:00",
-    "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-    "excerpt": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
-    "category": "Naval",
-    "location": "Iran",
-    "addedAt": "2026-12-18T04:47:43.977280+00:00",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss"
-  },
-  {
-    "id": "3f5f423501d1",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T23:28",
-    "headline": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-    "excerpt": "In an onstage interview, the Canadian leader warned it was possible to see &#039;urban centres and others being shut off&#039;.",
-    "category": "Statement",
-    "location": "Unknown",
-    "addedAt": "2026-12-18T04:47:43.977314+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss"
-  },
-  {
-    "id": "ee4959c75acd",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T22:31",
-    "headline": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
-    "excerpt": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-12-17T23:50:29.543282+00:00",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss"
-  },
-  {
-    "id": "4abdff72e27a",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T20:39",
-    "headline": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-    "excerpt": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
-    "category": "Casualties",
-    "location": "Israel",
-    "addedAt": "2026-12-17T23:50:29.543319+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss"
-  },
-  {
-    "id": "658fd5dffdc4",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T20:27",
-    "headline": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-    "excerpt": "Amnesty International&#039;s report examines how US military personnel were relocated from bases to hotels across the Gulf.",
-    "category": "Movement",
-    "location": "Unknown",
-    "addedAt": "2026-12-17T23:50:29.543364+00:00",
-    "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss"
-  },
-  {
-    "id": "bd1ff6b6aba6",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T20:20",
-    "headline": "Iranian FM visits western Africa to build trade and security relations",
-    "excerpt": "Sahel region countries are changing their alliances with Western powers.",
-    "category": "Other",
-    "location": "Iran",
-    "addedAt": "2026-12-17T23:50:29.543397+00:00",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss"
   }
 ]
